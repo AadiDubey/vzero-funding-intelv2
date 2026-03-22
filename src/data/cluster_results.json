@@ -1,0 +1,1830 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "cluster_name": "Cluster 0",
+      "count": 44,
+      "markets": [
+        " Analytics ",
+        " Security ",
+        " Semiconductors ",
+        " Web Hosting ",
+        " Messaging ",
+        " Search ",
+        " Video ",
+        " Cloud Computing ",
+        " Nanotechnology ",
+        " Enterprises "
+      ],
+      "avg_funding": 14916012.125727456,
+      "success_rate": 0.14538011640401655,
+      "avg_rounds": 2.066119623508719,
+      "center_x": 1.290965134978015,
+      "center_y": -0.7953519737977978
+    },
+    {
+      "cluster_id": 1,
+      "cluster_name": "Cluster 1",
+      "count": 82,
+      "markets": [
+        " Social Media ",
+        " Music ",
+        " SaaS ",
+        " Apps ",
+        " Marketplaces ",
+        " Social Network Media ",
+        " Design ",
+        " Big Data ",
+        " Startups ",
+        " Sales and Marketing "
+      ],
+      "avg_funding": 7427472.918340662,
+      "success_rate": 0.05998541198516587,
+      "avg_rounds": 1.7779433286603403,
+      "center_x": -1.082213143596698,
+      "center_y": -0.3370373796065725
+    },
+    {
+      "cluster_id": 2,
+      "cluster_name": "Cluster 2",
+      "count": 11,
+      "markets": [
+        " Software ",
+        " Biotechnology ",
+        " Mobile ",
+        " E-Commerce ",
+        " Curated Web ",
+        " Enterprise Software ",
+        " Health Care ",
+        " Clean Technology ",
+        " Games ",
+        " Hardware + Software "
+      ],
+      "avg_funding": 16646378.699837856,
+      "success_rate": 0.09298461441958926,
+      "avg_rounds": 1.8592773498780912,
+      "center_x": 2.186403150375101,
+      "center_y": 2.166284028603211
+    },
+    {
+      "cluster_id": 3,
+      "cluster_name": "Cluster 3",
+      "count": 10,
+      "markets": [
+        " Technology ",
+        " Online Shopping ",
+        " Communities ",
+        " Cloud Data Services ",
+        " Hospitals ",
+        " Network Security ",
+        " Solar ",
+        " Therapeutics ",
+        " Renewable Energies ",
+        " Trading "
+      ],
+      "avg_funding": 78941446.56814806,
+      "success_rate": 0.06453561116768665,
+      "avg_rounds": 2.1260484701354265,
+      "center_x": 1.7740457361501938,
+      "center_y": -0.5626806346591582
+    },
+    {
+      "cluster_id": 4,
+      "cluster_name": "Cluster 4",
+      "count": 43,
+      "markets": [
+        " Health and Wellness ",
+        " Education ",
+        " Finance ",
+        " Manufacturing ",
+        " Consulting ",
+        " Hospitality ",
+        " Real Estate ",
+        " Fashion ",
+        " News ",
+        " Travel "
+      ],
+      "avg_funding": 15029210.077929571,
+      "success_rate": 0.05454011009996398,
+      "avg_rounds": 1.5366279823530924,
+      "center_x": -0.22911349255189448,
+      "center_y": 1.0332612559720538
+    }
+  ],
+  "scatter_points": [
+    {
+      "market": " Advertising ",
+      "pca_x": 1.7647537792063528,
+      "pca_y": 0.76735128337474,
+      "cluster": 2,
+      "count": 943,
+      "avg_funding": 12657773.195121951,
+      "success_rate": 0.1325556733828208
+    },
+    {
+      "market": " Advertising Platforms ",
+      "pca_x": -0.3139704222079976,
+      "pca_y": -0.41897440692287863,
+      "cluster": 1,
+      "count": 24,
+      "avg_funding": 8573637.041666666,
+      "success_rate": 0.041666666666666664
+    },
+    {
+      "market": " Aerospace ",
+      "pca_x": 0.30845336833932374,
+      "pca_y": 0.32664526733573984,
+      "cluster": 4,
+      "count": 20,
+      "avg_funding": 13085931.0,
+      "success_rate": 0.05
+    },
+    {
+      "market": " Agriculture ",
+      "pca_x": 0.931566219759293,
+      "pca_y": -0.6867770503012401,
+      "cluster": 0,
+      "count": 25,
+      "avg_funding": 12782006.28,
+      "success_rate": 0.12
+    },
+    {
+      "market": " Analytics ",
+      "pca_x": 1.4009825592710596,
+      "pca_y": 0.11811725253798779,
+      "cluster": 0,
+      "count": 563,
+      "avg_funding": 13974011.539964477,
+      "success_rate": 0.0941385435168739
+    },
+    {
+      "market": " Android ",
+      "pca_x": -0.747390903904245,
+      "pca_y": -0.8343373954992328,
+      "cluster": 1,
+      "count": 82,
+      "avg_funding": 3388151.1463414636,
+      "success_rate": 0.10975609756097561
+    },
+    {
+      "market": " App Marketing ",
+      "pca_x": -0.5648184685059168,
+      "pca_y": 0.3331155919658208,
+      "cluster": 4,
+      "count": 25,
+      "avg_funding": 9459537.76,
+      "success_rate": 0.04
+    },
+    {
+      "market": " Apps ",
+      "pca_x": -1.7205951655913516,
+      "pca_y": 0.4394389052358609,
+      "cluster": 1,
+      "count": 193,
+      "avg_funding": 2617691.0984455957,
+      "success_rate": 0.06217616580310881
+    },
+    {
+      "market": " Art ",
+      "pca_x": -2.4798243516318514,
+      "pca_y": 0.299462103487052,
+      "cluster": 1,
+      "count": 23,
+      "avg_funding": 980554.2173913043,
+      "success_rate": 0.043478260869565216
+    },
+    {
+      "market": " Artificial Intelligence ",
+      "pca_x": -1.047763986963425,
+      "pca_y": 0.9125502193133153,
+      "cluster": 4,
+      "count": 20,
+      "avg_funding": 4545228.05,
+      "success_rate": 0.0
+    },
+    {
+      "market": " Auctions ",
+      "pca_x": 0.45305403184753007,
+      "pca_y": -0.7393893332622979,
+      "cluster": 0,
+      "count": 21,
+      "avg_funding": 7785362.380952381,
+      "success_rate": 0.19047619047619047
+    },
+    {
+      "market": " Automotive ",
+      "pca_x": 0.5855070982851499,
+      "pca_y": 0.8128534350735548,
+      "cluster": 4,
+      "count": 163,
+      "avg_funding": 21768257.110429447,
+      "success_rate": 0.06748466257668712
+    },
+    {
+      "market": " B2B ",
+      "pca_x": -1.6936870889474462,
+      "pca_y": -0.7805768271145975,
+      "cluster": 1,
+      "count": 42,
+      "avg_funding": 3663624.5,
+      "success_rate": 0.047619047619047616
+    },
+    {
+      "market": " Banking ",
+      "pca_x": -0.7872048063694442,
+      "pca_y": 2.0226631691419303,
+      "cluster": 4,
+      "count": 37,
+      "avg_funding": 19813171.0,
+      "success_rate": 0.02702702702702703
+    },
+    {
+      "market": " Beauty ",
+      "pca_x": -0.5838043820305547,
+      "pca_y": -0.6009671059583868,
+      "cluster": 1,
+      "count": 28,
+      "avg_funding": 8123483.25,
+      "success_rate": 0.03571428571428571
+    },
+    {
+      "market": " Big Data ",
+      "pca_x": -0.2902988529445166,
+      "pca_y": -0.9228531108593478,
+      "cluster": 1,
+      "count": 132,
+      "avg_funding": 11109531.318181818,
+      "success_rate": 0.05303030303030303
+    },
+    {
+      "market": " Big Data Analytics ",
+      "pca_x": 0.1901434245412415,
+      "pca_y": -0.22649575301677358,
+      "cluster": 1,
+      "count": 46,
+      "avg_funding": 11111755.652173912,
+      "success_rate": 0.021739130434782608
+    },
+    {
+      "market": " Biotechnology ",
+      "pca_x": 4.5504514892772265,
+      "pca_y": 4.624878054800012,
+      "cluster": 2,
+      "count": 3458,
+      "avg_funding": 20089176.903990746,
+      "success_rate": 0.05205320994794679
+    },
+    {
+      "market": " Bitcoin ",
+      "pca_x": -2.9001773982102823,
+      "pca_y": -0.5749254196712021,
+      "cluster": 1,
+      "count": 48,
+      "avg_funding": 4494005.875,
+      "success_rate": 0.0
+    },
+    {
+      "market": " Blogging Platforms ",
+      "pca_x": 0.3420268830230836,
+      "pca_y": -1.5673880846977448,
+      "cluster": 0,
+      "count": 32,
+      "avg_funding": 4447132.9375,
+      "success_rate": 0.15625
+    },
+    {
+      "market": " Brand Marketing ",
+      "pca_x": -0.023941340487057816,
+      "pca_y": -1.5096797431292313,
+      "cluster": 1,
+      "count": 55,
+      "avg_funding": 8706245.145454545,
+      "success_rate": 0.09090909090909091
+    },
+    {
+      "market": " Business Intelligence ",
+      "pca_x": 1.4782278609367714,
+      "pca_y": -0.781938271614257,
+      "cluster": 0,
+      "count": 33,
+      "avg_funding": 9572104.575757576,
+      "success_rate": 0.12121212121212122
+    },
+    {
+      "market": " Business Services ",
+      "pca_x": 0.23653474824318566,
+      "pca_y": 0.7149741226724979,
+      "cluster": 4,
+      "count": 61,
+      "avg_funding": 21672947.590163935,
+      "success_rate": 0.03278688524590164
+    },
+    {
+      "market": " CRM ",
+      "pca_x": -0.6357743462498626,
+      "pca_y": -0.5232098153781894,
+      "cluster": 1,
+      "count": 36,
+      "avg_funding": 7782233.055555556,
+      "success_rate": 0.05555555555555555
+    },
+    {
+      "market": " Career Management ",
+      "pca_x": 0.020250168323842778,
+      "pca_y": -1.12434649796329,
+      "cluster": 0,
+      "count": 24,
+      "avg_funding": 6967009.625,
+      "success_rate": 0.125
+    },
+    {
+      "market": " Chat ",
+      "pca_x": 1.06908570155505,
+      "pca_y": -1.1175518180858721,
+      "cluster": 0,
+      "count": 26,
+      "avg_funding": 8632173.461538462,
+      "success_rate": 0.2692307692307692
+    },
+    {
+      "market": " Clean Energy ",
+      "pca_x": -0.19400725419791642,
+      "pca_y": -0.4969570797458771,
+      "cluster": 1,
+      "count": 23,
+      "avg_funding": 11191237.826086957,
+      "success_rate": 0.043478260869565216
+    },
+    {
+      "market": " Clean Technology ",
+      "pca_x": 2.5147828688472966,
+      "pca_y": 1.9278862694745404,
+      "cluster": 2,
+      "count": 1077,
+      "avg_funding": 32045869.520891365,
+      "success_rate": 0.04828226555246054
+    },
+    {
+      "market": " Cloud Computing ",
+      "pca_x": 0.5941274349953428,
+      "pca_y": -0.7397744417994169,
+      "cluster": 0,
+      "count": 120,
+      "avg_funding": 10607605.458333334,
+      "success_rate": 0.125
+    },
+    {
+      "market": " Cloud Data Services ",
+      "pca_x": 2.3813923466000384,
+      "pca_y": -0.8863697897795169,
+      "cluster": 3,
+      "count": 37,
+      "avg_funding": 49869663.16216216,
+      "success_rate": 0.10810810810810811
+    },
+    {
+      "market": " Cloud Management ",
+      "pca_x": 3.4421610006441026,
+      "pca_y": -1.823752218271327,
+      "cluster": 0,
+      "count": 22,
+      "avg_funding": 21038210.59090909,
+      "success_rate": 0.2727272727272727
+    },
+    {
+      "market": " Collaboration ",
+      "pca_x": 1.0116978062878028,
+      "pca_y": -1.315215114913516,
+      "cluster": 0,
+      "count": 65,
+      "avg_funding": 8383406.36923077,
+      "success_rate": 0.09230769230769231
+    },
+    {
+      "market": " Communities ",
+      "pca_x": -0.09819649145325837,
+      "pca_y": -1.041932762678164,
+      "cluster": 3,
+      "count": 39,
+      "avg_funding": 65335966.897435896,
+      "success_rate": 0.10256410256410256
+    },
+    {
+      "market": " Consulting ",
+      "pca_x": -0.4398158242049775,
+      "pca_y": 2.4356335068919504,
+      "cluster": 4,
+      "count": 452,
+      "avg_funding": 6314062.168141593,
+      "success_rate": 0.03982300884955752
+    },
+    {
+      "market": " Consumer Electronics ",
+      "pca_x": -0.692523272392668,
+      "pca_y": 1.1052284228837186,
+      "cluster": 4,
+      "count": 98,
+      "avg_funding": 16279100.959183674,
+      "success_rate": 0.07142857142857142
+    },
+    {
+      "market": " Consumer Goods ",
+      "pca_x": -1.9602447381002868,
+      "pca_y": 0.8758625313258933,
+      "cluster": 1,
+      "count": 45,
+      "avg_funding": 2903600.288888889,
+      "success_rate": 0.0
+    },
+    {
+      "market": " Consumer Internet ",
+      "pca_x": -0.596413482164413,
+      "pca_y": -0.6578284021994449,
+      "cluster": 1,
+      "count": 26,
+      "avg_funding": 3685469.730769231,
+      "success_rate": 0.11538461538461539
+    },
+    {
+      "market": " Consumers ",
+      "pca_x": -1.116729472963787,
+      "pca_y": 0.038249949618630444,
+      "cluster": 1,
+      "count": 48,
+      "avg_funding": 11878454.604166666,
+      "success_rate": 0.0625
+    },
+    {
+      "market": " Content ",
+      "pca_x": -0.2934108320047377,
+      "pca_y": -1.1119396302070943,
+      "cluster": 1,
+      "count": 66,
+      "avg_funding": 6931965.742424242,
+      "success_rate": 0.10606060606060606
+    },
+    {
+      "market": " Coupons ",
+      "pca_x": -1.2415685712543452,
+      "pca_y": -0.024926394948491463,
+      "cluster": 1,
+      "count": 29,
+      "avg_funding": 2214577.7586206896,
+      "success_rate": 0.06896551724137931
+    },
+    {
+      "market": " Crowdfunding ",
+      "pca_x": -2.320044212811753,
+      "pca_y": 0.4946407358641787,
+      "cluster": 1,
+      "count": 27,
+      "avg_funding": 1951688.0740740742,
+      "success_rate": 0.0
+    },
+    {
+      "market": " Crowdsourcing ",
+      "pca_x": -2.098875176161984,
+      "pca_y": -0.8151829158269296,
+      "cluster": 1,
+      "count": 60,
+      "avg_funding": 6575708.15,
+      "success_rate": 0.03333333333333333
+    },
+    {
+      "market": " Curated Web ",
+      "pca_x": 0.45482060919350603,
+      "pca_y": 1.7254330866548464,
+      "cluster": 2,
+      "count": 1397,
+      "avg_funding": 6270783.638511095,
+      "success_rate": 0.12956335003579098
+    },
+    {
+      "market": " Customer Service ",
+      "pca_x": 0.9565642757910932,
+      "pca_y": -0.6343688278066666,
+      "cluster": 0,
+      "count": 44,
+      "avg_funding": 15094392.704545455,
+      "success_rate": 0.13636363636363635
+    },
+    {
+      "market": " Data Centers ",
+      "pca_x": 2.316056095386793,
+      "pca_y": 0.4979217101245689,
+      "cluster": 0,
+      "count": 22,
+      "avg_funding": 37430029.31818182,
+      "success_rate": 0.13636363636363635
+    },
+    {
+      "market": " Data Visualization ",
+      "pca_x": -1.628207988593145,
+      "pca_y": -0.48851834058377586,
+      "cluster": 1,
+      "count": 23,
+      "avg_funding": 4811962.391304348,
+      "success_rate": 0.0
+    },
+    {
+      "market": " Databases ",
+      "pca_x": 1.492115706925213,
+      "pca_y": -1.5840904916392131,
+      "cluster": 0,
+      "count": 40,
+      "avg_funding": 29094305.0,
+      "success_rate": 0.15
+    },
+    {
+      "market": " Design ",
+      "pca_x": -1.1801276987826117,
+      "pca_y": 0.6281430180171641,
+      "cluster": 1,
+      "count": 134,
+      "avg_funding": 13180259.007462686,
+      "success_rate": 0.04477611940298507
+    },
+    {
+      "market": " Developer APIs ",
+      "pca_x": -1.108768123712488,
+      "pca_y": -1.4695395191579,
+      "cluster": 1,
+      "count": 28,
+      "avg_funding": 6034954.607142857,
+      "success_rate": 0.07142857142857142
+    },
+    {
+      "market": " Digital Media ",
+      "pca_x": -1.6134126862993734,
+      "pca_y": -0.31064992924652973,
+      "cluster": 1,
+      "count": 94,
+      "avg_funding": 7125528.5,
+      "success_rate": 0.0425531914893617
+    },
+    {
+      "market": " E-Commerce ",
+      "pca_x": 0.47604594081166046,
+      "pca_y": 2.089299245858925,
+      "cluster": 2,
+      "count": 1529,
+      "avg_funding": 13602561.637671681,
+      "success_rate": 0.05755395683453238
+    },
+    {
+      "market": " E-Commerce Platforms ",
+      "pca_x": -1.1361750741194425,
+      "pca_y": -0.4297741377808009,
+      "cluster": 1,
+      "count": 22,
+      "avg_funding": 3833015.4545454546,
+      "success_rate": 0.045454545454545456
+    },
+    {
+      "market": " Education ",
+      "pca_x": -0.6154645173039539,
+      "pca_y": 1.4591244585853154,
+      "cluster": 4,
+      "count": 767,
+      "avg_funding": 8168668.308996089,
+      "success_rate": 0.041720990873533245
+    },
+    {
+      "market": " Electronics ",
+      "pca_x": 0.16438377447029487,
+      "pca_y": 0.4349209940440301,
+      "cluster": 4,
+      "count": 39,
+      "avg_funding": 10445517.205128206,
+      "success_rate": 0.02564102564102564
+    },
+    {
+      "market": " Email ",
+      "pca_x": -0.3307065842426613,
+      "pca_y": -0.3957034077364669,
+      "cluster": 1,
+      "count": 40,
+      "avg_funding": 7053816.525,
+      "success_rate": 0.125
+    },
+    {
+      "market": " Employment ",
+      "pca_x": -0.9259680323823233,
+      "pca_y": 0.11340950947046906,
+      "cluster": 1,
+      "count": 24,
+      "avg_funding": 3618536.6666666665,
+      "success_rate": 0.041666666666666664
+    },
+    {
+      "market": " Energy ",
+      "pca_x": 0.4322798263791464,
+      "pca_y": 0.6682333637165904,
+      "cluster": 4,
+      "count": 36,
+      "avg_funding": 21151702.611111112,
+      "success_rate": 0.05555555555555555
+    },
+    {
+      "market": " Enterprise Software ",
+      "pca_x": 2.931529654778326,
+      "pca_y": 0.9246914313877169,
+      "cluster": 2,
+      "count": 1192,
+      "avg_funding": 15595044.646812081,
+      "success_rate": 0.16275167785234898
+    },
+    {
+      "market": " Enterprises ",
+      "pca_x": 0.6744045129361147,
+      "pca_y": -0.5863473448358955,
+      "cluster": 0,
+      "count": 79,
+      "avg_funding": 8122886.746835443,
+      "success_rate": 0.12658227848101267
+    },
+    {
+      "market": " Entertainment ",
+      "pca_x": -1.0988524439088265,
+      "pca_y": 1.426342647339419,
+      "cluster": 4,
+      "count": 211,
+      "avg_funding": 9350060.587677725,
+      "success_rate": 0.037914691943127965
+    },
+    {
+      "market": " Event Management ",
+      "pca_x": -2.2652695043714983,
+      "pca_y": -0.00470176812299108,
+      "cluster": 1,
+      "count": 22,
+      "avg_funding": 11106039.545454545,
+      "success_rate": 0.0
+    },
+    {
+      "market": " Events ",
+      "pca_x": -1.7462127925645512,
+      "pca_y": 0.33901767812576317,
+      "cluster": 1,
+      "count": 64,
+      "avg_funding": 5871610.375,
+      "success_rate": 0.03125
+    },
+    {
+      "market": " Facebook Applications ",
+      "pca_x": -0.5750463276682093,
+      "pca_y": -0.7324047736930894,
+      "cluster": 1,
+      "count": 60,
+      "avg_funding": 3185729.3666666667,
+      "success_rate": 0.15
+    },
+    {
+      "market": " Fashion ",
+      "pca_x": -0.8365199957983307,
+      "pca_y": 1.4455303030521252,
+      "cluster": 4,
+      "count": 344,
+      "avg_funding": 10076816.232558139,
+      "success_rate": 0.029069767441860465
+    },
+    {
+      "market": " File Sharing ",
+      "pca_x": 0.5899200798334124,
+      "pca_y": -0.9167914400796231,
+      "cluster": 0,
+      "count": 34,
+      "avg_funding": 28019030.029411763,
+      "success_rate": 0.08823529411764706
+    },
+    {
+      "market": " Finance ",
+      "pca_x": 0.8574450270329642,
+      "pca_y": 1.1604225621014694,
+      "cluster": 4,
+      "count": 767,
+      "avg_funding": 21409805.516297262,
+      "success_rate": 0.07170795306388526
+    },
+    {
+      "market": " Finance Technology ",
+      "pca_x": -0.9153542575332377,
+      "pca_y": -0.30339063727132165,
+      "cluster": 1,
+      "count": 54,
+      "avg_funding": 10584506.74074074,
+      "success_rate": 0.037037037037037035
+    },
+    {
+      "market": " Financial Services ",
+      "pca_x": -1.1634661177194996,
+      "pca_y": 0.2800987374358312,
+      "cluster": 1,
+      "count": 97,
+      "avg_funding": 15536014.463917525,
+      "success_rate": 0.05154639175257732
+    },
+    {
+      "market": " Fitness ",
+      "pca_x": -1.6146737817254952,
+      "pca_y": 0.2538027466083465,
+      "cluster": 1,
+      "count": 38,
+      "avg_funding": 2926823.6578947366,
+      "success_rate": 0.05263157894736842
+    },
+    {
+      "market": " Food Processing ",
+      "pca_x": -1.0822953206012917,
+      "pca_y": 1.9939264365728981,
+      "cluster": 4,
+      "count": 22,
+      "avg_funding": 55601625.13636363,
+      "success_rate": 0.0
+    },
+    {
+      "market": " Game ",
+      "pca_x": -2.2748927678689657,
+      "pca_y": 0.55947301285829,
+      "cluster": 1,
+      "count": 25,
+      "avg_funding": 6577666.28,
+      "success_rate": 0.04
+    },
+    {
+      "market": " Games ",
+      "pca_x": 0.8634123339252183,
+      "pca_y": 1.6703051519028704,
+      "cluster": 2,
+      "count": 1017,
+      "avg_funding": 7960993.796460177,
+      "success_rate": 0.09636184857423795
+    },
+    {
+      "market": " Hardware ",
+      "pca_x": 1.1078031291305512,
+      "pca_y": -0.43222356931645195,
+      "cluster": 0,
+      "count": 58,
+      "avg_funding": 23939883.79310345,
+      "success_rate": 0.08620689655172414
+    },
+    {
+      "market": " Hardware + Software ",
+      "pca_x": 2.3036946133505563,
+      "pca_y": 1.7996990625183276,
+      "cluster": 2,
+      "count": 1008,
+      "avg_funding": 12195868.020833334,
+      "success_rate": 0.07242063492063493
+    },
+    {
+      "market": " Health Care ",
+      "pca_x": 2.899812351462329,
+      "pca_y": 0.8832903972547164,
+      "cluster": 2,
+      "count": 1129,
+      "avg_funding": 25166606.6465899,
+      "success_rate": 0.05757307351638618
+    },
+    {
+      "market": " Health Care Information Technology ",
+      "pca_x": -0.2977254893476943,
+      "pca_y": -0.5985891508854582,
+      "cluster": 1,
+      "count": 47,
+      "avg_funding": 5449651.936170213,
+      "success_rate": 0.0
+    },
+    {
+      "market": " Health and Wellness ",
+      "pca_x": 0.8466159092242145,
+      "pca_y": 1.8459420808197249,
+      "cluster": 4,
+      "count": 849,
+      "avg_funding": 13828272.80918728,
+      "success_rate": 0.03769140164899882
+    },
+    {
+      "market": " Home Automation ",
+      "pca_x": -0.21712524069595987,
+      "pca_y": -0.3932401438543588,
+      "cluster": 1,
+      "count": 39,
+      "avg_funding": 19807034.615384616,
+      "success_rate": 0.05128205128205128
+    },
+    {
+      "market": " Hospitality ",
+      "pca_x": -0.9690981900566258,
+      "pca_y": 1.865674367710591,
+      "cluster": 4,
+      "count": 421,
+      "avg_funding": 7721469.748218527,
+      "success_rate": 0.028503562945368172
+    },
+    {
+      "market": " Hospitals ",
+      "pca_x": 2.254093306779906,
+      "pca_y": 0.8203020953439246,
+      "cluster": 3,
+      "count": 25,
+      "avg_funding": 106064841.8,
+      "success_rate": 0.08
+    },
+    {
+      "market": " Hotels ",
+      "pca_x": 0.18870644700789285,
+      "pca_y": -1.1727480438907458,
+      "cluster": 1,
+      "count": 35,
+      "avg_funding": 26508166.457142856,
+      "success_rate": 0.08571428571428572
+    },
+    {
+      "market": " Human Resources ",
+      "pca_x": -0.32144735910421174,
+      "pca_y": -0.3897026669162711,
+      "cluster": 1,
+      "count": 50,
+      "avg_funding": 10228527.72,
+      "success_rate": 0.04
+    },
+    {
+      "market": " Information Services ",
+      "pca_x": -1.9710439184001092,
+      "pca_y": 0.9051250110283268,
+      "cluster": 4,
+      "count": 21,
+      "avg_funding": 3580409.9523809524,
+      "success_rate": 0.047619047619047616
+    },
+    {
+      "market": " Information Technology ",
+      "pca_x": 0.2873288213373204,
+      "pca_y": 0.11036093558979572,
+      "cluster": 4,
+      "count": 81,
+      "avg_funding": 11374914.074074075,
+      "success_rate": 0.07407407407407407
+    },
+    {
+      "market": " Internet ",
+      "pca_x": -0.22435580045628709,
+      "pca_y": 0.25073963229249485,
+      "cluster": 4,
+      "count": 212,
+      "avg_funding": 42497479.1509434,
+      "success_rate": 0.08018867924528301
+    },
+    {
+      "market": " Internet Marketing ",
+      "pca_x": -0.7340326825643954,
+      "pca_y": -0.3121697840602274,
+      "cluster": 1,
+      "count": 65,
+      "avg_funding": 4381504.276923077,
+      "success_rate": 0.09230769230769231
+    },
+    {
+      "market": " Internet of Things ",
+      "pca_x": -1.4913447382226002,
+      "pca_y": -0.8536703495568082,
+      "cluster": 1,
+      "count": 66,
+      "avg_funding": 8501308.545454545,
+      "success_rate": 0.015151515151515152
+    },
+    {
+      "market": " Investment Management ",
+      "pca_x": 0.19218508543771576,
+      "pca_y": 1.1458817618495882,
+      "cluster": 4,
+      "count": 21,
+      "avg_funding": 28786418.14285714,
+      "success_rate": 0.047619047619047616
+    },
+    {
+      "market": " Kids ",
+      "pca_x": -2.458219120374646,
+      "pca_y": 0.38294157337756446,
+      "cluster": 1,
+      "count": 31,
+      "avg_funding": 1876087.6129032257,
+      "success_rate": 0.0
+    },
+    {
+      "market": " Lead Generation ",
+      "pca_x": -2.1827520975602708,
+      "pca_y": -0.3966688184287123,
+      "cluster": 1,
+      "count": 22,
+      "avg_funding": 12072774.454545455,
+      "success_rate": 0.045454545454545456
+    },
+    {
+      "market": " Legal ",
+      "pca_x": -0.7653884290740761,
+      "pca_y": -0.2878924934108585,
+      "cluster": 1,
+      "count": 79,
+      "avg_funding": 7762288.734177215,
+      "success_rate": 0.0759493670886076
+    },
+    {
+      "market": " Life Sciences ",
+      "pca_x": -0.35671806434085845,
+      "pca_y": -0.48601223516599873,
+      "cluster": 1,
+      "count": 21,
+      "avg_funding": 12906988.238095239,
+      "success_rate": 0.047619047619047616
+    },
+    {
+      "market": " Lifestyle ",
+      "pca_x": -0.6794754335037638,
+      "pca_y": -0.9795214034728841,
+      "cluster": 1,
+      "count": 31,
+      "avg_funding": 19878837.387096774,
+      "success_rate": 0.0967741935483871
+    },
+    {
+      "market": " Local ",
+      "pca_x": -0.9492714195588123,
+      "pca_y": -1.1192436933192116,
+      "cluster": 1,
+      "count": 41,
+      "avg_funding": 6436284.634146341,
+      "success_rate": 0.07317073170731707
+    },
+    {
+      "market": " Local Businesses ",
+      "pca_x": -0.3820551895117468,
+      "pca_y": 0.8346505315628666,
+      "cluster": 4,
+      "count": 58,
+      "avg_funding": 36135722.70689655,
+      "success_rate": 0.034482758620689655
+    },
+    {
+      "market": " Location Based Services ",
+      "pca_x": -1.0657539393838529,
+      "pca_y": -0.9248143144132064,
+      "cluster": 1,
+      "count": 52,
+      "avg_funding": 6377318.5,
+      "success_rate": 0.1346153846153846
+    },
+    {
+      "market": " Logistics ",
+      "pca_x": -2.2392200841959125,
+      "pca_y": 0.6211998852920823,
+      "cluster": 1,
+      "count": 28,
+      "avg_funding": 11275209.464285715,
+      "success_rate": 0.0
+    },
+    {
+      "market": " Loyalty Programs ",
+      "pca_x": 0.42833755533821843,
+      "pca_y": -2.288326909210761,
+      "cluster": 1,
+      "count": 24,
+      "avg_funding": 9616246.375,
+      "success_rate": 0.0
+    },
+    {
+      "market": " Machine Learning ",
+      "pca_x": -0.9524844584691534,
+      "pca_y": -0.12307768440086986,
+      "cluster": 1,
+      "count": 26,
+      "avg_funding": 2678433.576923077,
+      "success_rate": 0.038461538461538464
+    },
+    {
+      "market": " Manufacturing ",
+      "pca_x": 1.0095272587533841,
+      "pca_y": 2.2667465726471434,
+      "cluster": 4,
+      "count": 654,
+      "avg_funding": 12143228.917431192,
+      "success_rate": 0.03211009174311927
+    },
+    {
+      "market": " Maps ",
+      "pca_x": 0.247652556586984,
+      "pca_y": -0.784761443348111,
+      "cluster": 0,
+      "count": 24,
+      "avg_funding": 8391341.708333334,
+      "success_rate": 0.125
+    },
+    {
+      "market": " Market Research ",
+      "pca_x": -0.06888497911102535,
+      "pca_y": -0.6119700083955207,
+      "cluster": 1,
+      "count": 31,
+      "avg_funding": 9576691.58064516,
+      "success_rate": 0.06451612903225806
+    },
+    {
+      "market": " Marketing Automation ",
+      "pca_x": 1.1789335067468438,
+      "pca_y": -1.680059680553471,
+      "cluster": 0,
+      "count": 46,
+      "avg_funding": 14880920.456521738,
+      "success_rate": 0.043478260869565216
+    },
+    {
+      "market": " Marketplaces ",
+      "pca_x": -2.4876410003032023,
+      "pca_y": 0.07253638834595319,
+      "cluster": 1,
+      "count": 171,
+      "avg_funding": 5047226.935672515,
+      "success_rate": 0.023391812865497075
+    },
+    {
+      "market": " Media ",
+      "pca_x": 0.02996622926028638,
+      "pca_y": 0.07291279313742415,
+      "cluster": 4,
+      "count": 102,
+      "avg_funding": 4078726.6960784313,
+      "success_rate": 0.10784313725490197
+    },
+    {
+      "market": " Medical ",
+      "pca_x": -1.0294672102763662,
+      "pca_y": 1.8279405519148206,
+      "cluster": 4,
+      "count": 249,
+      "avg_funding": 6089900.526104418,
+      "success_rate": 0.04417670682730924
+    },
+    {
+      "market": " Medical Devices ",
+      "pca_x": 1.4561181086826325,
+      "pca_y": 0.4653413057831658,
+      "cluster": 4,
+      "count": 109,
+      "avg_funding": 21693157.082568806,
+      "success_rate": 0.045871559633027525
+    },
+    {
+      "market": " Messaging ",
+      "pca_x": 0.7177070938548127,
+      "pca_y": 0.12658826963659547,
+      "cluster": 0,
+      "count": 259,
+      "avg_funding": 10001263.28957529,
+      "success_rate": 0.13513513513513514
+    },
+    {
+      "market": " Mobile ",
+      "pca_x": 1.7818923826679116,
+      "pca_y": 1.6910108081805793,
+      "cluster": 2,
+      "count": 1702,
+      "avg_funding": 28099498.75851939,
+      "success_rate": 0.10928319623971798
+    },
+    {
+      "market": " Mobile Advertising ",
+      "pca_x": 0.37605098135591397,
+      "pca_y": -1.7901768114920327,
+      "cluster": 0,
+      "count": 28,
+      "avg_funding": 8598122.42857143,
+      "success_rate": 0.10714285714285714
+    },
+    {
+      "market": " Mobile Commerce ",
+      "pca_x": -1.998947977389044,
+      "pca_y": -0.48956957411692464,
+      "cluster": 1,
+      "count": 57,
+      "avg_funding": 8371308.368421053,
+      "success_rate": 0.03508771929824561
+    },
+    {
+      "market": " Mobile Games ",
+      "pca_x": -1.6278019279290372,
+      "pca_y": -0.3256898668258741,
+      "cluster": 1,
+      "count": 47,
+      "avg_funding": 10244167.234042553,
+      "success_rate": 0.0
+    },
+    {
+      "market": " Mobile Payments ",
+      "pca_x": 0.39424294672099425,
+      "pca_y": -0.4562408381305402,
+      "cluster": 0,
+      "count": 55,
+      "avg_funding": 10040943.163636364,
+      "success_rate": 0.09090909090909091
+    },
+    {
+      "market": " Music ",
+      "pca_x": -0.2556374616408182,
+      "pca_y": 0.14470006229011556,
+      "cluster": 1,
+      "count": 241,
+      "avg_funding": 6638026.834024896,
+      "success_rate": 0.0954356846473029
+    },
+    {
+      "market": " Nanotechnology ",
+      "pca_x": 2.030337327429352,
+      "pca_y": -0.24694261826607944,
+      "cluster": 0,
+      "count": 92,
+      "avg_funding": 15051161.97826087,
+      "success_rate": 0.043478260869565216
+    },
+    {
+      "market": " Network Security ",
+      "pca_x": 1.7554361283829345,
+      "pca_y": -0.4497750616710523,
+      "cluster": 3,
+      "count": 25,
+      "avg_funding": 41684558.36,
+      "success_rate": 0.04
+    },
+    {
+      "market": " Networking ",
+      "pca_x": 0.14532495200595677,
+      "pca_y": 0.7942517428795026,
+      "cluster": 4,
+      "count": 162,
+      "avg_funding": 11365708.666666666,
+      "success_rate": 0.1111111111111111
+    },
+    {
+      "market": " News ",
+      "pca_x": -0.06457904349343324,
+      "pca_y": 1.2217344128806071,
+      "cluster": 4,
+      "count": 333,
+      "avg_funding": 7056315.6486486485,
+      "success_rate": 0.08408408408408409
+    },
+    {
+      "market": " Nonprofits ",
+      "pca_x": -1.1581715014381877,
+      "pca_y": 1.1117594117374952,
+      "cluster": 4,
+      "count": 123,
+      "avg_funding": 3331219.9837398375,
+      "success_rate": 0.04065040650406504
+    },
+    {
+      "market": " Online Rental ",
+      "pca_x": -2.614771632070201,
+      "pca_y": 0.6257017743206343,
+      "cluster": 1,
+      "count": 24,
+      "avg_funding": 2413210.625,
+      "success_rate": 0.041666666666666664
+    },
+    {
+      "market": " Online Reservations ",
+      "pca_x": -1.3225566272466722,
+      "pca_y": -0.3620666372098441,
+      "cluster": 1,
+      "count": 22,
+      "avg_funding": 12093997.181818182,
+      "success_rate": 0.045454545454545456
+    },
+    {
+      "market": " Online Shopping ",
+      "pca_x": 1.1057566476459646,
+      "pca_y": -0.2878713877150912,
+      "cluster": 3,
+      "count": 53,
+      "avg_funding": 65341215.47169811,
+      "success_rate": 0.03773584905660377
+    },
+    {
+      "market": " Open Source ",
+      "pca_x": 1.2548617857661253,
+      "pca_y": -1.1040367706162995,
+      "cluster": 0,
+      "count": 25,
+      "avg_funding": 12610732.8,
+      "success_rate": 0.12
+    },
+    {
+      "market": " PaaS ",
+      "pca_x": 0.6740719163177509,
+      "pca_y": -1.1940055644770917,
+      "cluster": 0,
+      "count": 23,
+      "avg_funding": 10638219.869565217,
+      "success_rate": 0.13043478260869565
+    },
+    {
+      "market": " Payments ",
+      "pca_x": 1.3358898908312657,
+      "pca_y": -1.1207897053784917,
+      "cluster": 0,
+      "count": 73,
+      "avg_funding": 22794815.84931507,
+      "success_rate": 0.1506849315068493
+    },
+    {
+      "market": " Peer-to-Peer ",
+      "pca_x": 0.2939796038941048,
+      "pca_y": -1.8773226397719647,
+      "cluster": 1,
+      "count": 31,
+      "avg_funding": 36961754.22580645,
+      "success_rate": 0.0967741935483871
+    },
+    {
+      "market": " Personal Finance ",
+      "pca_x": -0.642048097107256,
+      "pca_y": -1.036869195273973,
+      "cluster": 1,
+      "count": 25,
+      "avg_funding": 18935368.12,
+      "success_rate": 0.0
+    },
+    {
+      "market": " Personalization ",
+      "pca_x": 0.8623829789309166,
+      "pca_y": -0.9074002908498908,
+      "cluster": 0,
+      "count": 23,
+      "avg_funding": 5396461.695652174,
+      "success_rate": 0.08695652173913043
+    },
+    {
+      "market": " Pets ",
+      "pca_x": -0.5397084850401824,
+      "pca_y": 1.6461453297013344,
+      "cluster": 4,
+      "count": 39,
+      "avg_funding": 4839497.717948718,
+      "success_rate": 0.0
+    },
+    {
+      "market": " Pharmaceuticals ",
+      "pca_x": 0.9668173190450032,
+      "pca_y": 0.9665598748290083,
+      "cluster": 4,
+      "count": 71,
+      "avg_funding": 20242036.436619718,
+      "success_rate": 0.07042253521126761
+    },
+    {
+      "market": " Photo Sharing ",
+      "pca_x": -1.5981873188076026,
+      "pca_y": -0.9183667475335139,
+      "cluster": 1,
+      "count": 43,
+      "avg_funding": 2296718.3488372094,
+      "success_rate": 0.13953488372093023
+    },
+    {
+      "market": " Photography ",
+      "pca_x": 0.0635176666324295,
+      "pca_y": 0.12168663516438166,
+      "cluster": 4,
+      "count": 204,
+      "avg_funding": 13428796.073529411,
+      "success_rate": 0.12254901960784313
+    },
+    {
+      "market": " Predictive Analytics ",
+      "pca_x": 1.0461335599939652,
+      "pca_y": -1.8987889244743323,
+      "cluster": 0,
+      "count": 28,
+      "avg_funding": 15928438.642857144,
+      "success_rate": 0.10714285714285714
+    },
+    {
+      "market": " Price Comparison ",
+      "pca_x": -1.112281542890002,
+      "pca_y": -0.2629790396454074,
+      "cluster": 1,
+      "count": 21,
+      "avg_funding": 4252712.238095238,
+      "success_rate": 0.09523809523809523
+    },
+    {
+      "market": " Productivity Software ",
+      "pca_x": -0.5195538641350725,
+      "pca_y": -0.26083823252969235,
+      "cluster": 1,
+      "count": 32,
+      "avg_funding": 3656381.46875,
+      "success_rate": 0.09375
+    },
+    {
+      "market": " Public Relations ",
+      "pca_x": 0.3932665511856305,
+      "pca_y": 1.151651990697738,
+      "cluster": 4,
+      "count": 160,
+      "avg_funding": 7446487.55625,
+      "success_rate": 0.14375
+    },
+    {
+      "market": " Public Transportation ",
+      "pca_x": 0.5173050027876329,
+      "pca_y": 0.4060090095404135,
+      "cluster": 4,
+      "count": 99,
+      "avg_funding": 17000686.545454547,
+      "success_rate": 0.050505050505050504
+    },
+    {
+      "market": " Publishing ",
+      "pca_x": 0.48265542365008324,
+      "pca_y": -1.204525460490357,
+      "cluster": 0,
+      "count": 62,
+      "avg_funding": 15550253.032258065,
+      "success_rate": 0.14516129032258066
+    },
+    {
+      "market": " Real Estate ",
+      "pca_x": -1.3593019237799446,
+      "pca_y": 1.9283945119408377,
+      "cluster": 4,
+      "count": 358,
+      "avg_funding": 11192288.846368715,
+      "success_rate": 0.025139664804469275
+    },
+    {
+      "market": " Real Time ",
+      "pca_x": -0.421813131588433,
+      "pca_y": -0.9245770940059175,
+      "cluster": 1,
+      "count": 41,
+      "avg_funding": 7597620.1707317075,
+      "success_rate": 0.17073170731707318
+    },
+    {
+      "market": " Recruiting ",
+      "pca_x": -1.0956980235365463,
+      "pca_y": -0.40621490631904456,
+      "cluster": 1,
+      "count": 64,
+      "avg_funding": 6626706.265625,
+      "success_rate": 0.078125
+    },
+    {
+      "market": " Renewable Energies ",
+      "pca_x": 0.7708110331592342,
+      "pca_y": 0.7793285935009382,
+      "cluster": 3,
+      "count": 20,
+      "avg_funding": 71713558.25,
+      "success_rate": 0.05
+    },
+    {
+      "market": " Restaurants ",
+      "pca_x": -0.3461203190993128,
+      "pca_y": -0.5755569814680058,
+      "cluster": 1,
+      "count": 53,
+      "avg_funding": 6287956.075471698,
+      "success_rate": 0.03773584905660377
+    },
+    {
+      "market": " Retail ",
+      "pca_x": -1.3313670462654117,
+      "pca_y": 0.47240378743354317,
+      "cluster": 1,
+      "count": 95,
+      "avg_funding": 9021252.115789473,
+      "success_rate": 0.031578947368421054
+    },
+    {
+      "market": " Reviews and Recommendations ",
+      "pca_x": -0.4180992918636446,
+      "pca_y": -0.46582154578266216,
+      "cluster": 1,
+      "count": 58,
+      "avg_funding": 5878102.379310345,
+      "success_rate": 0.08620689655172414
+    },
+    {
+      "market": " SEO ",
+      "pca_x": -0.6492729349891613,
+      "pca_y": -0.10825473328476613,
+      "cluster": 1,
+      "count": 24,
+      "avg_funding": 4182161.75,
+      "success_rate": 0.08333333333333333
+    },
+    {
+      "market": " SaaS ",
+      "pca_x": -0.17570145326391134,
+      "pca_y": -0.4190102625227105,
+      "cluster": 1,
+      "count": 235,
+      "avg_funding": 8389708.017021276,
+      "success_rate": 0.09787234042553192
+    },
+    {
+      "market": " Sales and Marketing ",
+      "pca_x": -0.8144576018286571,
+      "pca_y": -0.5701353025506058,
+      "cluster": 1,
+      "count": 111,
+      "avg_funding": 4962381.234234234,
+      "success_rate": 0.12612612612612611
+    },
+    {
+      "market": " Search ",
+      "pca_x": 0.34093141832974694,
+      "pca_y": 0.17673166547885844,
+      "cluster": 0,
+      "count": 251,
+      "avg_funding": 10384830.398406375,
+      "success_rate": 0.12350597609561753
+    },
+    {
+      "market": " Security ",
+      "pca_x": 2.5611822123147725,
+      "pca_y": 0.2920184947200648,
+      "cluster": 0,
+      "count": 479,
+      "avg_funding": 13679269.043841336,
+      "success_rate": 0.1732776617954071
+    },
+    {
+      "market": " Semiconductors ",
+      "pca_x": 4.433635952888484,
+      "pca_y": -0.07125543747077015,
+      "cluster": 0,
+      "count": 462,
+      "avg_funding": 25018897.303030305,
+      "success_rate": 0.17532467532467533
+    },
+    {
+      "market": " Sensors ",
+      "pca_x": -0.9444389608115653,
+      "pca_y": 0.2929412680362174,
+      "cluster": 1,
+      "count": 21,
+      "avg_funding": 1690952.0476190476,
+      "success_rate": 0.047619047619047616
+    },
+    {
+      "market": " Services ",
+      "pca_x": 0.19755257066628668,
+      "pca_y": 0.5290490870945397,
+      "cluster": 4,
+      "count": 72,
+      "avg_funding": 18163078.930555556,
+      "success_rate": 0.1111111111111111
+    },
+    {
+      "market": " Shopping ",
+      "pca_x": 0.5886103296915449,
+      "pca_y": -0.7625931211374454,
+      "cluster": 0,
+      "count": 57,
+      "avg_funding": 13932627.122807018,
+      "success_rate": 0.15789473684210525
+    },
+    {
+      "market": " Small and Medium Businesses ",
+      "pca_x": -1.372018766878118,
+      "pca_y": -0.01136679405358729,
+      "cluster": 1,
+      "count": 40,
+      "avg_funding": 3055514.3,
+      "success_rate": 0.0
+    },
+    {
+      "market": " Social Commerce ",
+      "pca_x": -1.4572739901249732,
+      "pca_y": -0.3515352788211079,
+      "cluster": 1,
+      "count": 50,
+      "avg_funding": 4299762.32,
+      "success_rate": 0.08
+    },
+    {
+      "market": " Social Games ",
+      "pca_x": -0.8123072249535072,
+      "pca_y": 0.4448916173936763,
+      "cluster": 4,
+      "count": 30,
+      "avg_funding": 1884912.8333333333,
+      "success_rate": 0.03333333333333333
+    },
+    {
+      "market": " Social Media ",
+      "pca_x": -0.39331280089071774,
+      "pca_y": 0.7113634358728086,
+      "cluster": 1,
+      "count": 728,
+      "avg_funding": 4671700.151098901,
+      "success_rate": 0.08791208791208792
+    },
+    {
+      "market": " Social Media Marketing ",
+      "pca_x": -1.0823058552418172,
+      "pca_y": -0.8211944568856347,
+      "cluster": 1,
+      "count": 45,
+      "avg_funding": 4568873.311111111,
+      "success_rate": 0.044444444444444446
+    },
+    {
+      "market": " Social Network Media ",
+      "pca_x": -0.7977529141351709,
+      "pca_y": -0.21564217073520583,
+      "cluster": 1,
+      "count": 150,
+      "avg_funding": 3597472.8666666667,
+      "success_rate": 0.11333333333333333
+    },
+    {
+      "market": " Software ",
+      "pca_x": 3.509238630605726,
+      "pca_y": 5.725279523228048,
+      "cluster": 2,
+      "count": 4242,
+      "avg_funding": 9425988.93281471,
+      "success_rate": 0.10443187175860444
+    },
+    {
+      "market": " Solar ",
+      "pca_x": 5.028074292071955,
+      "pca_y": -2.809335465328384,
+      "cluster": 3,
+      "count": 24,
+      "avg_funding": 132476894.5,
+      "success_rate": 0.125
+    },
+    {
+      "market": " Sports ",
+      "pca_x": -1.0524753520233996,
+      "pca_y": 1.0442314248825815,
+      "cluster": 4,
+      "count": 224,
+      "avg_funding": 6253573.308035715,
+      "success_rate": 0.04017857142857143
+    },
+    {
+      "market": " Startups ",
+      "pca_x": -1.7474884109881974,
+      "pca_y": -0.026816089363941118,
+      "cluster": 1,
+      "count": 122,
+      "avg_funding": 2620869.3114754097,
+      "success_rate": 0.06557377049180328
+    },
+    {
+      "market": " Storage ",
+      "pca_x": 2.70864359195143,
+      "pca_y": -0.7740852675896629,
+      "cluster": 0,
+      "count": 52,
+      "avg_funding": 24127785.192307692,
+      "success_rate": 0.25
+    },
+    {
+      "market": " Technology ",
+      "pca_x": 1.4427704388255669,
+      "pca_y": -0.5578934517357317,
+      "cluster": 3,
+      "count": 231,
+      "avg_funding": 43129010.75757576,
+      "success_rate": 0.05194805194805195
+    },
+    {
+      "market": " Telecommunications ",
+      "pca_x": 0.8129764368846182,
+      "pca_y": 0.9001783302588671,
+      "cluster": 4,
+      "count": 60,
+      "avg_funding": 40682927.78333333,
+      "success_rate": 0.1
+    },
+    {
+      "market": " Television ",
+      "pca_x": 0.9553088868994033,
+      "pca_y": -1.025899811670874,
+      "cluster": 0,
+      "count": 46,
+      "avg_funding": 11485096.52173913,
+      "success_rate": 0.15217391304347827
+    },
+    {
+      "market": " Therapeutics ",
+      "pca_x": 3.1359399896680804,
+      "pca_y": -0.7920989308238706,
+      "cluster": 3,
+      "count": 23,
+      "avg_funding": 37758536.782608695,
+      "success_rate": 0.0
+    },
+    {
+      "market": " Ticketing ",
+      "pca_x": -1.8361207299293474,
+      "pca_y": 0.4195489501492558,
+      "cluster": 1,
+      "count": 27,
+      "avg_funding": 1353114.6666666667,
+      "success_rate": 0.07407407407407407
+    },
+    {
+      "market": " Tracking ",
+      "pca_x": 0.5465591011462959,
+      "pca_y": -1.6623314937093803,
+      "cluster": 0,
+      "count": 31,
+      "avg_funding": 6617679.419354838,
+      "success_rate": 0.16129032258064516
+    },
+    {
+      "market": " Trading ",
+      "pca_x": -0.03562033017848326,
+      "pca_y": -0.40116018570463347,
+      "cluster": 3,
+      "count": 20,
+      "avg_funding": 176040219.7,
+      "success_rate": 0.05
+    },
+    {
+      "market": " Training ",
+      "pca_x": -2.732441373709855,
+      "pca_y": 0.5895108913533386,
+      "cluster": 1,
+      "count": 25,
+      "avg_funding": 2716839.96,
+      "success_rate": 0.04
+    },
+    {
+      "market": " Transportation ",
+      "pca_x": -0.6422790399108486,
+      "pca_y": 1.1949009398897399,
+      "cluster": 4,
+      "count": 149,
+      "avg_funding": 24681338.44966443,
+      "success_rate": 0.020134228187919462
+    },
+    {
+      "market": " Travel ",
+      "pca_x": -0.5772012300537147,
+      "pca_y": 0.5559046440306118,
+      "cluster": 4,
+      "count": 313,
+      "avg_funding": 12648269.539936103,
+      "success_rate": 0.07667731629392971
+    },
+    {
+      "market": " Twitter Applications ",
+      "pca_x": 0.8735629521996064,
+      "pca_y": -0.8806787925600712,
+      "cluster": 0,
+      "count": 29,
+      "avg_funding": 5860919.0,
+      "success_rate": 0.1724137931034483
+    },
+    {
+      "market": " Venture Capital ",
+      "pca_x": -1.4948866052406393,
+      "pca_y": 0.9241104035284011,
+      "cluster": 4,
+      "count": 40,
+      "avg_funding": 6764169.75,
+      "success_rate": 0.05
+    },
+    {
+      "market": " Video ",
+      "pca_x": 1.1169899167096664,
+      "pca_y": -0.5783824360907653,
+      "cluster": 0,
+      "count": 176,
+      "avg_funding": 12706843.443181818,
+      "success_rate": 0.1534090909090909
+    },
+    {
+      "market": " Video Games ",
+      "pca_x": 0.604981083562804,
+      "pca_y": 0.3768540895107813,
+      "cluster": 0,
+      "count": 21,
+      "avg_funding": 7496930.619047619,
+      "success_rate": 0.19047619047619047
+    },
+    {
+      "market": " Video Streaming ",
+      "pca_x": 1.422494697687533,
+      "pca_y": -0.8069519042219134,
+      "cluster": 0,
+      "count": 58,
+      "avg_funding": 17707641.603448275,
+      "success_rate": 0.1724137931034483
+    },
+    {
+      "market": " Virtualization ",
+      "pca_x": 3.0647273270528355,
+      "pca_y": -1.074675668664046,
+      "cluster": 0,
+      "count": 25,
+      "avg_funding": 20575787.04,
+      "success_rate": 0.12
+    },
+    {
+      "market": " VoIP ",
+      "pca_x": 1.7281746421369004,
+      "pca_y": -1.151547660566283,
+      "cluster": 0,
+      "count": 23,
+      "avg_funding": 9209127.0,
+      "success_rate": 0.2608695652173913
+    },
+    {
+      "market": " Web Design ",
+      "pca_x": -0.40649926455918767,
+      "pca_y": -0.21884758314395042,
+      "cluster": 1,
+      "count": 21,
+      "avg_funding": 5825329.047619048,
+      "success_rate": 0.09523809523809523
+    },
+    {
+      "market": " Web Development ",
+      "pca_x": -0.9859059210219443,
+      "pca_y": 0.11143914131108877,
+      "cluster": 1,
+      "count": 90,
+      "avg_funding": 7686759.855555556,
+      "success_rate": 0.08888888888888889
+    },
+    {
+      "market": " Web Hosting ",
+      "pca_x": 3.096917197091299,
+      "pca_y": 0.48821174384288185,
+      "cluster": 0,
+      "count": 404,
+      "avg_funding": 23979450.17821782,
+      "success_rate": 0.19554455445544555
+    },
+    {
+      "market": " Web Tools ",
+      "pca_x": 0.7263891876221998,
+      "pca_y": -1.1564812550967947,
+      "cluster": 0,
+      "count": 41,
+      "avg_funding": 12631065.975609757,
+      "success_rate": 0.17073170731707318
+    },
+    {
+      "market": " Wireless ",
+      "pca_x": 3.5523940069160638,
+      "pca_y": -0.6893646115133356,
+      "cluster": 0,
+      "count": 73,
+      "avg_funding": 45118357.94520548,
+      "success_rate": 0.1917808219178082
+    },
+    {
+      "market": " iOS ",
+      "pca_x": -1.1632074667105226,
+      "pca_y": -0.5329409568567871,
+      "cluster": 1,
+      "count": 39,
+      "avg_funding": 5148227.128205128,
+      "success_rate": 0.05128205128205128
+    },
+    {
+      "market": " iPad ",
+      "pca_x": 0.08720341629918853,
+      "pca_y": 0.6452945953222574,
+      "cluster": 4,
+      "count": 21,
+      "avg_funding": 2202594.238095238,
+      "success_rate": 0.09523809523809523
+    },
+    {
+      "market": " iPhone ",
+      "pca_x": -1.023037833800171,
+      "pca_y": -0.6501509114154569,
+      "cluster": 1,
+      "count": 60,
+      "avg_funding": 3297172.5833333335,
+      "success_rate": 0.16666666666666666
+    }
+  ],
+  "pca_variance": [
+    0.3620353635770332,
+    0.20490119692361788
+  ]
+}

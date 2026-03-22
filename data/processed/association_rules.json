@@ -1,0 +1,391 @@
+[
+  {
+    "antecedents": [
+      "reached:round_B",
+      "rounds:3+"
+    ],
+    "consequents": [
+      "reached:round_C",
+      "status:operating"
+    ],
+    "support": 0.0303,
+    "confidence": 0.4021,
+    "lift": 7.9355
+  },
+  {
+    "antecedents": [
+      "reached:round_C"
+    ],
+    "consequents": [
+      "reached:round_B",
+      "rounds:3+",
+      "status:operating"
+    ],
+    "support": 0.0303,
+    "confidence": 0.454,
+    "lift": 7.5932
+  },
+  {
+    "antecedents": [
+      "reached:round_A",
+      "reached:round_C"
+    ],
+    "consequents": [
+      "reached:round_B",
+      "status:operating"
+    ],
+    "support": 0.0221,
+    "confidence": 0.7025,
+    "lift": 7.1716
+  },
+  {
+    "antecedents": [
+      "reached:round_B"
+    ],
+    "consequents": [
+      "reached:round_A",
+      "reached:round_C",
+      "status:operating"
+    ],
+    "support": 0.0221,
+    "confidence": 0.1754,
+    "lift": 7.1263
+  },
+  {
+    "antecedents": [
+      "reached:round_C",
+      "rounds:3+"
+    ],
+    "consequents": [
+      "reached:round_B",
+      "status:operating"
+    ],
+    "support": 0.0303,
+    "confidence": 0.5999,
+    "lift": 6.1241
+  },
+  {
+    "antecedents": [
+      "funding:10M-100M",
+      "rounds:3+"
+    ],
+    "consequents": [
+      "reached:round_C",
+      "status:operating"
+    ],
+    "support": 0.0294,
+    "confidence": 0.3091,
+    "lift": 6.1007
+  },
+  {
+    "antecedents": [
+      "reached:round_B"
+    ],
+    "consequents": [
+      "reached:round_C",
+      "rounds:3+",
+      "status:operating"
+    ],
+    "support": 0.0303,
+    "confidence": 0.2406,
+    "lift": 6.0904
+  },
+  {
+    "antecedents": [
+      "country:USA",
+      "reached:round_C"
+    ],
+    "consequents": [
+      "funding:10M-100M",
+      "status:acquired"
+    ],
+    "support": 0.0102,
+    "confidence": 0.1934,
+    "lift": 6.0599
+  },
+  {
+    "antecedents": [
+      "reached:round_B"
+    ],
+    "consequents": [
+      "funding:10M-100M",
+      "reached:round_A",
+      "status:acquired"
+    ],
+    "support": 0.0107,
+    "confidence": 0.0846,
+    "lift": 6.0422
+  },
+  {
+    "antecedents": [
+      "reached:round_A",
+      "reached:round_B"
+    ],
+    "consequents": [
+      "reached:round_C",
+      "status:operating"
+    ],
+    "support": 0.0221,
+    "confidence": 0.3019,
+    "lift": 5.9572
+  },
+  {
+    "antecedents": [
+      "reached:round_C"
+    ],
+    "consequents": [
+      "reached:round_A",
+      "reached:round_B",
+      "status:operating"
+    ],
+    "support": 0.0221,
+    "confidence": 0.3309,
+    "lift": 5.7553
+  },
+  {
+    "antecedents": [
+      "reached:round_C"
+    ],
+    "consequents": [
+      "funding:10M-100M",
+      "rounds:3+",
+      "status:operating"
+    ],
+    "support": 0.0294,
+    "confidence": 0.4407,
+    "lift": 5.7538
+  },
+  {
+    "antecedents": [
+      "funding:10M-100M",
+      "reached:round_B"
+    ],
+    "consequents": [
+      "reached:round_C",
+      "status:operating"
+    ],
+    "support": 0.0246,
+    "confidence": 0.2911,
+    "lift": 5.745
+  },
+  {
+    "antecedents": [
+      "funding:10M-100M",
+      "reached:round_B"
+    ],
+    "consequents": [
+      "rounds:3+",
+      "status:acquired"
+    ],
+    "support": 0.0113,
+    "confidence": 0.1334,
+    "lift": 5.7204
+  },
+  {
+    "antecedents": [
+      "reached:round_C"
+    ],
+    "consequents": [
+      "funding:10M-100M",
+      "reached:round_B",
+      "status:operating"
+    ],
+    "support": 0.0246,
+    "confidence": 0.3678,
+    "lift": 5.7046
+  },
+  {
+    "antecedents": [
+      "country:USA",
+      "reached:round_B"
+    ],
+    "consequents": [
+      "rounds:3+",
+      "status:acquired"
+    ],
+    "support": 0.0122,
+    "confidence": 0.133,
+    "lift": 5.7024
+  },
+  {
+    "antecedents": [
+      "reached:round_B"
+    ],
+    "consequents": [
+      "funding:10M-100M",
+      "rounds:3+",
+      "status:acquired"
+    ],
+    "support": 0.0113,
+    "confidence": 0.0893,
+    "lift": 5.6771
+  },
+  {
+    "antecedents": [
+      "reached:round_C"
+    ],
+    "consequents": [
+      "funding:10M-100M",
+      "has:venture",
+      "status:acquired"
+    ],
+    "support": 0.0115,
+    "confidence": 0.1726,
+    "lift": 5.6675
+  },
+  {
+    "antecedents": [
+      "reached:round_C"
+    ],
+    "consequents": [
+      "country:USA",
+      "reached:round_B",
+      "status:operating"
+    ],
+    "support": 0.0258,
+    "confidence": 0.3856,
+    "lift": 5.6568
+  },
+  {
+    "antecedents": [
+      "funding:10M-100M",
+      "reached:round_A"
+    ],
+    "consequents": [
+      "reached:round_B",
+      "status:acquired"
+    ],
+    "support": 0.0107,
+    "confidence": 0.1259,
+    "lift": 5.5944
+  },
+  {
+    "antecedents": [
+      "reached:round_A",
+      "rounds:3+"
+    ],
+    "consequents": [
+      "reached:round_C",
+      "status:operating"
+    ],
+    "support": 0.0242,
+    "confidence": 0.283,
+    "lift": 5.5849
+  },
+  {
+    "antecedents": [
+      "reached:round_C"
+    ],
+    "consequents": [
+      "country:USA",
+      "funding:10M-100M",
+      "status:acquired"
+    ],
+    "support": 0.0102,
+    "confidence": 0.1523,
+    "lift": 5.5692
+  },
+  {
+    "antecedents": [
+      "country:USA",
+      "reached:round_B"
+    ],
+    "consequents": [
+      "reached:round_C",
+      "status:operating"
+    ],
+    "support": 0.0258,
+    "confidence": 0.2814,
+    "lift": 5.5527
+  },
+  {
+    "antecedents": [
+      "has:venture",
+      "reached:round_C"
+    ],
+    "consequents": [
+      "funding:10M-100M",
+      "status:acquired"
+    ],
+    "support": 0.0115,
+    "confidence": 0.1726,
+    "lift": 5.4087
+  },
+  {
+    "antecedents": [
+      "reached:round_C"
+    ],
+    "consequents": [
+      "funding:10M-100M",
+      "status:acquired"
+    ],
+    "support": 0.0115,
+    "confidence": 0.1726,
+    "lift": 5.4087
+  },
+  {
+    "antecedents": [
+      "reached:round_B"
+    ],
+    "consequents": [
+      "funding:10M-100M",
+      "reached:round_C",
+      "status:operating"
+    ],
+    "support": 0.0246,
+    "confidence": 0.1949,
+    "lift": 5.357
+  },
+  {
+    "antecedents": [
+      "reached:round_B"
+    ],
+    "consequents": [
+      "country:USA",
+      "reached:round_C",
+      "status:operating"
+    ],
+    "support": 0.0258,
+    "confidence": 0.2043,
+    "lift": 5.2887
+  },
+  {
+    "antecedents": [
+      "funding:10M-100M",
+      "rounds:3+"
+    ],
+    "consequents": [
+      "reached:round_B",
+      "status:acquired"
+    ],
+    "support": 0.0113,
+    "confidence": 0.1183,
+    "lift": 5.2543
+  },
+  {
+    "antecedents": [
+      "reached:round_C"
+    ],
+    "consequents": [
+      "reached:round_A",
+      "rounds:3+",
+      "status:operating"
+    ],
+    "support": 0.0242,
+    "confidence": 0.3623,
+    "lift": 5.1745
+  },
+  {
+    "antecedents": [
+      "rounds:3+"
+    ],
+    "consequents": [
+      "reached:round_A",
+      "reached:round_C",
+      "status:operating"
+    ],
+    "support": 0.0242,
+    "confidence": 0.1273,
+    "lift": 5.173
+  }
+]

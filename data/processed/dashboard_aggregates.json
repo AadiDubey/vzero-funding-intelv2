@@ -1,0 +1,988 @@
+{
+  "overview": {
+    "total_companies": 40477,
+    "total_funding": 591482831641.0,
+    "total_acquired": 3353,
+    "total_closed": 2146,
+    "total_operating": 34978,
+    "countries": 113,
+    "markets": 736,
+    "success_rate": 0.6097472267685033,
+    "median_funding": 2350000.0,
+    "avg_funding": 17148406.344688624
+  },
+  "by_market": [
+    {
+      "market": " Biotechnology ",
+      "count": 3458,
+      "total_funding": 69468373734.0,
+      "avg_funding": 20089176.903990746,
+      "success_rate": 0.571,
+      "acquired": 180,
+      "closed": 135,
+      "operating": 3143
+    },
+    {
+      "market": " Mobile ",
+      "count": 1702,
+      "total_funding": 47825346887.0,
+      "avg_funding": 28099498.75851939,
+      "success_rate": 0.592,
+      "acquired": 186,
+      "closed": 128,
+      "operating": 1388
+    },
+    {
+      "market": " Software ",
+      "count": 4242,
+      "total_funding": 39985045053.0,
+      "avg_funding": 9425988.93281471,
+      "success_rate": 0.661,
+      "acquired": 443,
+      "closed": 227,
+      "operating": 3572
+    },
+    {
+      "market": " Clean Technology ",
+      "count": 1077,
+      "total_funding": 34513401474.0,
+      "avg_funding": 32045869.520891365,
+      "success_rate": 0.423,
+      "acquired": 52,
+      "closed": 71,
+      "operating": 954
+    },
+    {
+      "market": " Health Care ",
+      "count": 1129,
+      "total_funding": 28413098904.0,
+      "avg_funding": 25166606.6465899,
+      "success_rate": 0.575,
+      "acquired": 65,
+      "closed": 48,
+      "operating": 1016
+    },
+    {
+      "market": " E-Commerce ",
+      "count": 1529,
+      "total_funding": 20798316744.0,
+      "avg_funding": 13602561.637671681,
+      "success_rate": 0.553,
+      "acquired": 88,
+      "closed": 71,
+      "operating": 1370
+    },
+    {
+      "market": " Enterprise Software ",
+      "count": 1192,
+      "total_funding": 18589293219.0,
+      "avg_funding": 15595044.646812081,
+      "success_rate": 0.822,
+      "acquired": 194,
+      "closed": 42,
+      "operating": 956
+    },
+    {
+      "market": " Finance ",
+      "count": 767,
+      "total_funding": 16421320831.0,
+      "avg_funding": 21409805.516297262,
+      "success_rate": 0.625,
+      "acquired": 55,
+      "closed": 33,
+      "operating": 679
+    },
+    {
+      "market": " Hardware + Software ",
+      "count": 1008,
+      "total_funding": 12293434965.0,
+      "avg_funding": 12195868.020833334,
+      "success_rate": 0.579,
+      "acquired": 73,
+      "closed": 53,
+      "operating": 882
+    },
+    {
+      "market": " Advertising ",
+      "count": 943,
+      "total_funding": 11936280123.0,
+      "avg_funding": 12657773.195121951,
+      "success_rate": 0.641,
+      "acquired": 125,
+      "closed": 70,
+      "operating": 748
+    },
+    {
+      "market": " Health and Wellness ",
+      "count": 849,
+      "total_funding": 11740203615.0,
+      "avg_funding": 13828272.80918728,
+      "success_rate": 0.615,
+      "acquired": 32,
+      "closed": 20,
+      "operating": 797
+    },
+    {
+      "market": " Semiconductors ",
+      "count": 462,
+      "total_funding": 11558730554.0,
+      "avg_funding": 25018897.303030305,
+      "success_rate": 0.698,
+      "acquired": 81,
+      "closed": 35,
+      "operating": 346
+    },
+    {
+      "market": " Technology ",
+      "count": 231,
+      "total_funding": 9962801485.0,
+      "avg_funding": 43129010.75757576,
+      "success_rate": 0.857,
+      "acquired": 12,
+      "closed": 2,
+      "operating": 217
+    },
+    {
+      "market": " Web Hosting ",
+      "count": 404,
+      "total_funding": 9687697872.0,
+      "avg_funding": 23979450.17821782,
+      "success_rate": 0.738,
+      "acquired": 79,
+      "closed": 28,
+      "operating": 297
+    },
+    {
+      "market": " Internet ",
+      "count": 212,
+      "total_funding": 9009465580.0,
+      "avg_funding": 42497479.1509434,
+      "success_rate": 0.739,
+      "acquired": 17,
+      "closed": 6,
+      "operating": 189
+    },
+    {
+      "market": " Curated Web ",
+      "count": 1397,
+      "total_funding": 8760284743.0,
+      "avg_funding": 6270783.638511095,
+      "success_rate": 0.481,
+      "acquired": 181,
+      "closed": 195,
+      "operating": 1021
+    },
+    {
+      "market": " Games ",
+      "count": 1017,
+      "total_funding": 8096330691.0,
+      "avg_funding": 7960993.796460177,
+      "success_rate": 0.51,
+      "acquired": 98,
+      "closed": 94,
+      "operating": 825
+    },
+    {
+      "market": " Manufacturing ",
+      "count": 654,
+      "total_funding": 7941671712.0,
+      "avg_funding": 12143228.917431192,
+      "success_rate": 0.618,
+      "acquired": 21,
+      "closed": 13,
+      "operating": 620
+    },
+    {
+      "market": " Analytics ",
+      "count": 563,
+      "total_funding": 7867368497.0,
+      "avg_funding": 13974011.539964477,
+      "success_rate": 0.815,
+      "acquired": 53,
+      "closed": 12,
+      "operating": 498
+    },
+    {
+      "market": " Security ",
+      "count": 479,
+      "total_funding": 6552369872.0,
+      "avg_funding": 13679269.043841336,
+      "success_rate": 0.776,
+      "acquired": 83,
+      "closed": 24,
+      "operating": 372
+    },
+    {
+      "market": " Education ",
+      "count": 767,
+      "total_funding": 6265368593.0,
+      "avg_funding": 8168668.308996089,
+      "success_rate": 0.667,
+      "acquired": 32,
+      "closed": 16,
+      "operating": 719
+    },
+    {
+      "market": " Real Estate ",
+      "count": 358,
+      "total_funding": 4006839407.0,
+      "avg_funding": 11192288.846368715,
+      "success_rate": 0.643,
+      "acquired": 9,
+      "closed": 5,
+      "operating": 344
+    },
+    {
+      "market": " Travel ",
+      "count": 313,
+      "total_funding": 3958908366.0,
+      "avg_funding": 12648269.539936103,
+      "success_rate": 0.615,
+      "acquired": 24,
+      "closed": 15,
+      "operating": 274
+    },
+    {
+      "market": " Transportation ",
+      "count": 149,
+      "total_funding": 3677519429.0,
+      "avg_funding": 24681338.44966443,
+      "success_rate": 0.75,
+      "acquired": 3,
+      "closed": 1,
+      "operating": 145
+    },
+    {
+      "market": " Automotive ",
+      "count": 163,
+      "total_funding": 3548225909.0,
+      "avg_funding": 21768257.110429447,
+      "success_rate": 0.647,
+      "acquired": 11,
+      "closed": 6,
+      "operating": 146
+    },
+    {
+      "market": " Trading ",
+      "count": 20,
+      "total_funding": 3520804394.0,
+      "avg_funding": 176040219.7,
+      "success_rate": 1.0,
+      "acquired": 1,
+      "closed": 0,
+      "operating": 19
+    },
+    {
+      "market": " Fashion ",
+      "count": 344,
+      "total_funding": 3466424784.0,
+      "avg_funding": 10076816.232558139,
+      "success_rate": 0.5,
+      "acquired": 10,
+      "closed": 10,
+      "operating": 324
+    },
+    {
+      "market": " Online Shopping ",
+      "count": 53,
+      "total_funding": 3463084420.0,
+      "avg_funding": 65341215.47169811,
+      "success_rate": 0.4,
+      "acquired": 2,
+      "closed": 3,
+      "operating": 48
+    },
+    {
+      "market": " Social Media ",
+      "count": 728,
+      "total_funding": 3400997710.0,
+      "avg_funding": 4671700.151098901,
+      "success_rate": 0.438,
+      "acquired": 64,
+      "closed": 82,
+      "operating": 582
+    },
+    {
+      "market": " Wireless ",
+      "count": 73,
+      "total_funding": 3293640130.0,
+      "avg_funding": 45118357.94520548,
+      "success_rate": 0.933,
+      "acquired": 14,
+      "closed": 1,
+      "operating": 58
+    },
+    {
+      "market": " Hospitality ",
+      "count": 421,
+      "total_funding": 3250738764.0,
+      "avg_funding": 7721469.748218527,
+      "success_rate": 0.462,
+      "acquired": 12,
+      "closed": 14,
+      "operating": 395
+    },
+    {
+      "market": " Solar ",
+      "count": 24,
+      "total_funding": 3179445468.0,
+      "avg_funding": 132476894.5,
+      "success_rate": 0.75,
+      "acquired": 3,
+      "closed": 1,
+      "operating": 20
+    },
+    {
+      "market": " Consulting ",
+      "count": 452,
+      "total_funding": 2853956100.0,
+      "avg_funding": 6314062.168141593,
+      "success_rate": 0.439,
+      "acquired": 18,
+      "closed": 23,
+      "operating": 411
+    },
+    {
+      "market": " Photography ",
+      "count": 204,
+      "total_funding": 2739474399.0,
+      "avg_funding": 13428796.073529411,
+      "success_rate": 0.781,
+      "acquired": 25,
+      "closed": 7,
+      "operating": 172
+    },
+    {
+      "market": " Hospitals ",
+      "count": 25,
+      "total_funding": 2651621045.0,
+      "avg_funding": 106064841.8,
+      "success_rate": 0.667,
+      "acquired": 2,
+      "closed": 1,
+      "operating": 22
+    },
+    {
+      "market": " Search ",
+      "count": 251,
+      "total_funding": 2606592430.0,
+      "avg_funding": 10384830.398406375,
+      "success_rate": 0.554,
+      "acquired": 31,
+      "closed": 25,
+      "operating": 195
+    },
+    {
+      "market": " Messaging ",
+      "count": 259,
+      "total_funding": 2590327192.0,
+      "avg_funding": 10001263.28957529,
+      "success_rate": 0.547,
+      "acquired": 35,
+      "closed": 29,
+      "operating": 195
+    },
+    {
+      "market": " Communities ",
+      "count": 39,
+      "total_funding": 2548102709.0,
+      "avg_funding": 65335966.897435896,
+      "success_rate": 1.0,
+      "acquired": 4,
+      "closed": 0,
+      "operating": 35
+    },
+    {
+      "market": " Telecommunications ",
+      "count": 60,
+      "total_funding": 2440975667.0,
+      "avg_funding": 40682927.78333333,
+      "success_rate": 0.857,
+      "acquired": 6,
+      "closed": 1,
+      "operating": 53
+    },
+    {
+      "market": " Development Platforms ",
+      "count": 18,
+      "total_funding": 2379135146.0,
+      "avg_funding": 132174174.77777778,
+      "success_rate": 1.0,
+      "acquired": 1,
+      "closed": 0,
+      "operating": 17
+    },
+    {
+      "market": " Medical Devices ",
+      "count": 109,
+      "total_funding": 2364554122.0,
+      "avg_funding": 21693157.082568806,
+      "success_rate": 0.625,
+      "acquired": 5,
+      "closed": 3,
+      "operating": 101
+    },
+    {
+      "market": " News ",
+      "count": 333,
+      "total_funding": 2349753111.0,
+      "avg_funding": 7056315.6486486485,
+      "success_rate": 0.622,
+      "acquired": 28,
+      "closed": 17,
+      "operating": 288
+    },
+    {
+      "market": " Video ",
+      "count": 176,
+      "total_funding": 2236404446.0,
+      "avg_funding": 12706843.443181818,
+      "success_rate": 0.6,
+      "acquired": 27,
+      "closed": 18,
+      "operating": 131
+    },
+    {
+      "market": " Local Businesses ",
+      "count": 58,
+      "total_funding": 2095871917.0,
+      "avg_funding": 36135722.70689655,
+      "success_rate": 0.667,
+      "acquired": 2,
+      "closed": 1,
+      "operating": 55
+    },
+    {
+      "market": " Entertainment ",
+      "count": 211,
+      "total_funding": 1972862784.0,
+      "avg_funding": 9350060.587677725,
+      "success_rate": 0.571,
+      "acquired": 8,
+      "closed": 6,
+      "operating": 197
+    },
+    {
+      "market": " SaaS ",
+      "count": 235,
+      "total_funding": 1971581384.0,
+      "avg_funding": 8389708.017021276,
+      "success_rate": 0.767,
+      "acquired": 23,
+      "closed": 7,
+      "operating": 205
+    },
+    {
+      "market": " Oil and Gas ",
+      "count": 11,
+      "total_funding": 1884180346.0,
+      "avg_funding": 171289122.36363637,
+      "success_rate": 0.0,
+      "acquired": 0,
+      "closed": 0,
+      "operating": 11
+    },
+    {
+      "market": " Cloud Data Services ",
+      "count": 37,
+      "total_funding": 1845177537.0,
+      "avg_funding": 49869663.16216216,
+      "success_rate": 0.571,
+      "acquired": 4,
+      "closed": 3,
+      "operating": 30
+    },
+    {
+      "market": " Networking ",
+      "count": 162,
+      "total_funding": 1841244804.0,
+      "avg_funding": 11365708.666666666,
+      "success_rate": 0.474,
+      "acquired": 18,
+      "closed": 20,
+      "operating": 124
+    },
+    {
+      "market": " Design ",
+      "count": 134,
+      "total_funding": 1766154707.0,
+      "avg_funding": 13180259.007462686,
+      "success_rate": 0.667,
+      "acquired": 6,
+      "closed": 3,
+      "operating": 125
+    }
+  ],
+  "by_country": [
+    {
+      "country_code": "USA",
+      "count": 26546,
+      "total_funding": 442310908179.0,
+      "avg_funding": 16662054.854931064,
+      "success_rate": 0.652
+    },
+    {
+      "country_code": "CHN",
+      "count": 1198,
+      "total_funding": 31842220255.0,
+      "avg_funding": 26579482.6836394,
+      "success_rate": 0.417
+    },
+    {
+      "country_code": "GBR",
+      "count": 2459,
+      "total_funding": 22494220367.0,
+      "avg_funding": 9147710.600650672,
+      "success_rate": 0.474
+    },
+    {
+      "country_code": "IND",
+      "count": 800,
+      "total_funding": 14327053451.0,
+      "avg_funding": 17908816.81375,
+      "success_rate": 0.354
+    },
+    {
+      "country_code": "CAN",
+      "count": 1280,
+      "total_funding": 12527846485.0,
+      "avg_funding": 9787380.06640625,
+      "success_rate": 0.605
+    },
+    {
+      "country_code": "RUS",
+      "count": 199,
+      "total_funding": 8674827983.0,
+      "avg_funding": 43592100.417085424,
+      "success_rate": 0.217
+    },
+    {
+      "country_code": "DEU",
+      "count": 904,
+      "total_funding": 7753718242.0,
+      "avg_funding": 8577121.949115044,
+      "success_rate": 0.621
+    },
+    {
+      "country_code": "ISR",
+      "count": 656,
+      "total_funding": 6218185957.0,
+      "avg_funding": 9478942.007621951,
+      "success_rate": 0.558
+    },
+    {
+      "country_code": "FRA",
+      "count": 788,
+      "total_funding": 4900931989.0,
+      "avg_funding": 6219456.838832487,
+      "success_rate": 0.471
+    },
+    {
+      "country_code": "NLD",
+      "count": 273,
+      "total_funding": 3985504357.0,
+      "avg_funding": 14598917.058608059,
+      "success_rate": 0.5
+    },
+    {
+      "country_code": "ESP",
+      "count": 509,
+      "total_funding": 3632925836.0,
+      "avg_funding": 7137378.852652259,
+      "success_rate": 0.411
+    },
+    {
+      "country_code": "CHE",
+      "count": 202,
+      "total_funding": 2904826500.0,
+      "avg_funding": 14380329.207920792,
+      "success_rate": 0.579
+    },
+    {
+      "country_code": "JPN",
+      "count": 242,
+      "total_funding": 2876207344.0,
+      "avg_funding": 11885154.314049587,
+      "success_rate": 0.571
+    },
+    {
+      "country_code": "SWE",
+      "count": 296,
+      "total_funding": 2810980802.0,
+      "avg_funding": 9496556.763513513,
+      "success_rate": 0.414
+    },
+    {
+      "country_code": "IRL",
+      "count": 278,
+      "total_funding": 2420311528.0,
+      "avg_funding": 8706156.575539568,
+      "success_rate": 0.5
+    },
+    {
+      "country_code": "AUS",
+      "count": 277,
+      "total_funding": 2242743627.0,
+      "avg_funding": 8096547.389891697,
+      "success_rate": 0.48
+    },
+    {
+      "country_code": "BRA",
+      "count": 243,
+      "total_funding": 1967695353.0,
+      "avg_funding": 8097511.740740741,
+      "success_rate": 0.263
+    },
+    {
+      "country_code": "SGP",
+      "count": 267,
+      "total_funding": 1657514660.0,
+      "avg_funding": 6207920.074906367,
+      "success_rate": 0.304
+    },
+    {
+      "country_code": "BEL",
+      "count": 145,
+      "total_funding": 1224427153.0,
+      "avg_funding": 8444325.193103448,
+      "success_rate": 0.529
+    },
+    {
+      "country_code": "MYS",
+      "count": 47,
+      "total_funding": 1218199061.0,
+      "avg_funding": 25919128.95744681,
+      "success_rate": 0.25
+    },
+    {
+      "country_code": "DNK",
+      "count": 177,
+      "total_funding": 1105759802.0,
+      "avg_funding": 6247230.519774011,
+      "success_rate": 0.545
+    },
+    {
+      "country_code": "FIN",
+      "count": 177,
+      "total_funding": 1080353477.0,
+      "avg_funding": 6103691.960451977,
+      "success_rate": 0.579
+    },
+    {
+      "country_code": "ITA",
+      "count": 271,
+      "total_funding": 920765143.0,
+      "avg_funding": 3397657.3542435425,
+      "success_rate": 0.524
+    },
+    {
+      "country_code": "KOR",
+      "count": 205,
+      "total_funding": 871072207.0,
+      "avg_funding": 4249132.7170731705,
+      "success_rate": 0.714
+    },
+    {
+      "country_code": "TWN",
+      "count": 40,
+      "total_funding": 823155389.0,
+      "avg_funding": 20578884.725,
+      "success_rate": 0.0
+    },
+    {
+      "country_code": "NOR",
+      "count": 92,
+      "total_funding": 759695399.0,
+      "avg_funding": 8257558.684782608,
+      "success_rate": 0.5
+    },
+    {
+      "country_code": "BMU",
+      "count": 4,
+      "total_funding": 751666000.0,
+      "avg_funding": 187916500.0,
+      "success_rate": 1.0
+    },
+    {
+      "country_code": "TUR",
+      "count": 116,
+      "total_funding": 707717193.0,
+      "avg_funding": 6101010.2844827585,
+      "success_rate": 0.6
+    },
+    {
+      "country_code": "ARE",
+      "count": 59,
+      "total_funding": 648634250.0,
+      "avg_funding": 10993800.847457627,
+      "success_rate": 0.571
+    },
+    {
+      "country_code": "NZL",
+      "count": 58,
+      "total_funding": 575392212.0,
+      "avg_funding": 9920555.379310345,
+      "success_rate": 0.143
+    }
+  ],
+  "by_year": [
+    {
+      "founded_year": 1995,
+      "count": 192,
+      "total_funding": 5157920595.0,
+      "acquired": 31,
+      "closed": 2,
+      "operating": 159
+    },
+    {
+      "founded_year": 1996,
+      "count": 259,
+      "total_funding": 6337977046.0,
+      "acquired": 39,
+      "closed": 6,
+      "operating": 214
+    },
+    {
+      "founded_year": 1997,
+      "count": 328,
+      "total_funding": 7731369668.0,
+      "acquired": 68,
+      "closed": 8,
+      "operating": 252
+    },
+    {
+      "founded_year": 1998,
+      "count": 383,
+      "total_funding": 10507668019.0,
+      "acquired": 75,
+      "closed": 12,
+      "operating": 296
+    },
+    {
+      "founded_year": 1999,
+      "count": 695,
+      "total_funding": 19561529247.0,
+      "acquired": 162,
+      "closed": 31,
+      "operating": 502
+    },
+    {
+      "founded_year": 2000,
+      "count": 816,
+      "total_funding": 19567263290.0,
+      "acquired": 171,
+      "closed": 35,
+      "operating": 610
+    },
+    {
+      "founded_year": 2001,
+      "count": 675,
+      "total_funding": 19657942953.0,
+      "acquired": 119,
+      "closed": 22,
+      "operating": 534
+    },
+    {
+      "founded_year": 2002,
+      "count": 723,
+      "total_funding": 19678832693.0,
+      "acquired": 120,
+      "closed": 35,
+      "operating": 568
+    },
+    {
+      "founded_year": 2003,
+      "count": 875,
+      "total_funding": 26988180899.0,
+      "acquired": 135,
+      "closed": 57,
+      "operating": 683
+    },
+    {
+      "founded_year": 2004,
+      "count": 1060,
+      "total_funding": 34343835026.0,
+      "acquired": 157,
+      "closed": 68,
+      "operating": 835
+    },
+    {
+      "founded_year": 2005,
+      "count": 1295,
+      "total_funding": 36598200189.0,
+      "acquired": 194,
+      "closed": 99,
+      "operating": 1002
+    },
+    {
+      "founded_year": 2006,
+      "count": 1657,
+      "total_funding": 34972728449.0,
+      "acquired": 230,
+      "closed": 150,
+      "operating": 1277
+    },
+    {
+      "founded_year": 2007,
+      "count": 2116,
+      "total_funding": 47692607688.0,
+      "acquired": 241,
+      "closed": 217,
+      "operating": 1658
+    },
+    {
+      "founded_year": 2008,
+      "count": 2104,
+      "total_funding": 28826071033.0,
+      "acquired": 187,
+      "closed": 186,
+      "operating": 1731
+    },
+    {
+      "founded_year": 2009,
+      "count": 2618,
+      "total_funding": 29206390525.0,
+      "acquired": 206,
+      "closed": 209,
+      "operating": 2203
+    },
+    {
+      "founded_year": 2010,
+      "count": 3267,
+      "total_funding": 25960481007.0,
+      "acquired": 201,
+      "closed": 236,
+      "operating": 2830
+    },
+    {
+      "founded_year": 2011,
+      "count": 4218,
+      "total_funding": 23508103129.0,
+      "acquired": 177,
+      "closed": 197,
+      "operating": 3844
+    },
+    {
+      "founded_year": 2012,
+      "count": 4341,
+      "total_funding": 17719336341.0,
+      "acquired": 96,
+      "closed": 94,
+      "operating": 4151
+    },
+    {
+      "founded_year": 2013,
+      "count": 3180,
+      "total_funding": 7999453644.0,
+      "acquired": 22,
+      "closed": 20,
+      "operating": 3138
+    },
+    {
+      "founded_year": 2014,
+      "count": 1057,
+      "total_funding": 1510367525.0,
+      "acquired": 0,
+      "closed": 1,
+      "operating": 1056
+    }
+  ],
+  "by_stage": [
+    {
+      "stage": "Seed",
+      "companies_reached": 11102,
+      "avg_amount": 859015.755809764,
+      "total_amount": 9536792921.0
+    },
+    {
+      "stage": "Angel",
+      "companies_reached": 2678,
+      "avg_amount": 1032346.0365944735,
+      "total_amount": 2764622686.0
+    },
+    {
+      "stage": "Venture",
+      "companies_reached": 20711,
+      "avg_amount": 16739637.59847424,
+      "total_amount": 346694634302.0
+    },
+    {
+      "stage": "Round A",
+      "companies_reached": 8172,
+      "avg_amount": 6940190.075012237,
+      "total_amount": 56715233293.0
+    },
+    {
+      "stage": "Round B",
+      "companies_reached": 5104,
+      "avg_amount": 13663281.68299373,
+      "total_amount": 69737389710.0
+    },
+    {
+      "stage": "Round C",
+      "companies_reached": 2705,
+      "avg_amount": 21230071.162292052,
+      "total_amount": 57427342494.0
+    },
+    {
+      "stage": "Round D",
+      "companies_reached": 1245,
+      "avg_amount": 28676429.22730924,
+      "total_amount": 35702154388.0
+    },
+    {
+      "stage": "Round E",
+      "companies_reached": 499,
+      "avg_amount": 32909843.98196393,
+      "total_amount": 16422012147.0
+    },
+    {
+      "stage": "Round F",
+      "companies_reached": 168,
+      "avg_amount": 49657435.76785714,
+      "total_amount": 8342449209.0
+    }
+  ],
+  "funding_distribution": [
+    {
+      "bucket": "<100K",
+      "count": 4002,
+      "percentage": 11.6
+    },
+    {
+      "bucket": "100K-500K",
+      "count": 5212,
+      "percentage": 15.1
+    },
+    {
+      "bucket": "500K-1M",
+      "count": 3386,
+      "percentage": 9.8
+    },
+    {
+      "bucket": "1M-5M",
+      "count": 9119,
+      "percentage": 26.4
+    },
+    {
+      "bucket": "5M-10M",
+      "count": 3844,
+      "percentage": 11.1
+    },
+    {
+      "bucket": "10M-50M",
+      "count": 6636,
+      "percentage": 19.2
+    },
+    {
+      "bucket": "50M-100M",
+      "count": 1361,
+      "percentage": 3.9
+    },
+    {
+      "bucket": "100M+",
+      "count": 932,
+      "percentage": 2.7
+    }
+  ]
+}
