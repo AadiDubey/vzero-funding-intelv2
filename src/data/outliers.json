@@ -1,0 +1,830 @@
+{
+  "total_outliers": 2024,
+  "contamination": 0.05,
+  "outlier_avg_funding": 162282356.83992094,
+  "normal_avg_funding": 6840125.384157283,
+  "outliers_by_status": {
+    "operating": 1760,
+    "acquired": 221,
+    "closed": 43
+  },
+  "outliers_by_market": {
+    " Biotechnology ": 277,
+    " Software ": 161,
+    " Clean Technology ": 119,
+    " Health Care ": 118,
+    " Mobile ": 75,
+    " Enterprise Software ": 70,
+    " E-Commerce ": 65,
+    " Advertising ": 57,
+    " Semiconductors ": 54,
+    " Hardware + Software ": 48,
+    " Analytics ": 35,
+    " Technology ": 33,
+    " Finance ": 31,
+    " Security ": 31,
+    " Health and Wellness ": 30
+  },
+  "top_outliers": [
+    {
+      "market": " Analytics ",
+      "country_code": "USA",
+      "funding_total_usd": 949975292.0,
+      "funding_rounds": 12.0,
+      "status": "operating",
+      "outlier_score": -0.20800433983350997
+    },
+    {
+      "market": " Automotive ",
+      "country_code": "USA",
+      "funding_total_usd": 823000000.0,
+      "funding_rounds": 11.0,
+      "status": "operating",
+      "outlier_score": -0.2040975070022919
+    },
+    {
+      "market": " File Sharing ",
+      "country_code": "USA",
+      "funding_total_usd": 564059999.0,
+      "funding_rounds": 12.0,
+      "status": "operating",
+      "outlier_score": -0.2035408969565724
+    },
+    {
+      "market": " E-Commerce ",
+      "country_code": "USA",
+      "funding_total_usd": 516905435.0,
+      "funding_rounds": 11.0,
+      "status": "operating",
+      "outlier_score": -0.20298466337822196
+    },
+    {
+      "market": " Communities ",
+      "country_code": "USA",
+      "funding_total_usd": 2425700000.0,
+      "funding_rounds": 11.0,
+      "status": "operating",
+      "outlier_score": -0.20242880601261404
+    },
+    {
+      "market": " Online Shopping ",
+      "country_code": "IND",
+      "funding_total_usd": 2351140000.0,
+      "funding_rounds": 11.0,
+      "status": "operating",
+      "outlier_score": -0.20242880601261404
+    },
+    {
+      "market": " Construction ",
+      "country_code": "USA",
+      "funding_total_usd": 1045040000.0,
+      "funding_rounds": 13.0,
+      "status": "operating",
+      "outlier_score": -0.19799546024807835
+    },
+    {
+      "market": " Automotive ",
+      "country_code": "USA",
+      "funding_total_usd": 1451000000.0,
+      "funding_rounds": 9.0,
+      "status": "acquired",
+      "outlier_score": -0.19799546024807835
+    },
+    {
+      "market": " E-Commerce ",
+      "country_code": "USA",
+      "funding_total_usd": 934725004.0,
+      "funding_rounds": 10.0,
+      "status": "operating",
+      "outlier_score": -0.19578776976991297
+    },
+    {
+      "market": " Enterprise Software ",
+      "country_code": "NLD",
+      "funding_total_usd": 1371634404.0,
+      "funding_rounds": 9.0,
+      "status": "operating",
+      "outlier_score": -0.19358604598679918
+    },
+    {
+      "market": " Consumer Electronics ",
+      "country_code": "USA",
+      "funding_total_usd": 518799995.0,
+      "funding_rounds": 11.0,
+      "status": "operating",
+      "outlier_score": -0.19193865909059116
+    },
+    {
+      "market": " Peer-to-Peer ",
+      "country_code": "USA",
+      "funding_total_usd": 566199900.0,
+      "funding_rounds": 10.0,
+      "status": "operating",
+      "outlier_score": -0.1908422573598605
+    },
+    {
+      "market": " Manufacturing ",
+      "country_code": "USA",
+      "funding_total_usd": 1567504319.0,
+      "funding_rounds": 8.0,
+      "status": "closed",
+      "outlier_score": -0.19029461260141456
+    },
+    {
+      "market": " Information Technology ",
+      "country_code": "USA",
+      "funding_total_usd": 384410000.0,
+      "funding_rounds": 9.0,
+      "status": "acquired",
+      "outlier_score": -0.18799451098407072
+    },
+    {
+      "market": " Solar ",
+      "country_code": "USA",
+      "funding_total_usd": 845000000.0,
+      "funding_rounds": 9.0,
+      "status": "operating",
+      "outlier_score": -0.18756193985566982
+    },
+    {
+      "market": " Clean Technology ",
+      "country_code": "USA",
+      "funding_total_usd": 307588886.0,
+      "funding_rounds": 11.0,
+      "status": "operating",
+      "outlier_score": -0.1874487923201933
+    },
+    {
+      "market": " Health Care ",
+      "country_code": "USA",
+      "funding_total_usd": 291549979.0,
+      "funding_rounds": 9.0,
+      "status": "operating",
+      "outlier_score": -0.1874487923201933
+    },
+    {
+      "market": " Technology ",
+      "country_code": "USA",
+      "funding_total_usd": 866550786.0,
+      "funding_rounds": 9.0,
+      "status": "operating",
+      "outlier_score": -0.18647145657637132
+    },
+    {
+      "market": " Software ",
+      "country_code": "USA",
+      "funding_total_usd": 290000000.0,
+      "funding_rounds": 10.0,
+      "status": "operating",
+      "outlier_score": -0.18635846204549888
+    },
+    {
+      "market": " Analytics ",
+      "country_code": "USA",
+      "funding_total_usd": 1201000000.0,
+      "funding_rounds": 8.0,
+      "status": "operating",
+      "outlier_score": -0.18592676804173836
+    },
+    {
+      "market": " Software ",
+      "country_code": "USA",
+      "funding_total_usd": 1160166511.0,
+      "funding_rounds": 8.0,
+      "status": "operating",
+      "outlier_score": -0.1837516954539783
+    },
+    {
+      "market": " Finance ",
+      "country_code": "USA",
+      "funding_total_usd": 465363500.0,
+      "funding_rounds": 10.0,
+      "status": "operating",
+      "outlier_score": -0.1837516954539783
+    },
+    {
+      "market": " Cloud Management ",
+      "country_code": "USA",
+      "funding_total_usd": 230099999.0,
+      "funding_rounds": 11.0,
+      "status": "operating",
+      "outlier_score": -0.1830963096927788
+    },
+    {
+      "market": " Hospitality ",
+      "country_code": "DEU",
+      "funding_total_usd": 656663300.0,
+      "funding_rounds": 9.0,
+      "status": "operating",
+      "outlier_score": -0.18212424967405882
+    },
+    {
+      "market": " E-Commerce ",
+      "country_code": "IND",
+      "funding_total_usd": 1062700000.0,
+      "funding_rounds": 8.0,
+      "status": "operating",
+      "outlier_score": -0.1815825014053407
+    },
+    {
+      "market": " Clean Technology ",
+      "country_code": "USA",
+      "funding_total_usd": 458089999.0,
+      "funding_rounds": 10.0,
+      "status": "operating",
+      "outlier_score": -0.17995945410101266
+    },
+    {
+      "market": " Web Hosting ",
+      "country_code": "USA",
+      "funding_total_usd": 565507662.0,
+      "funding_rounds": 8.0,
+      "status": "operating",
+      "outlier_score": -0.17995945410101266
+    },
+    {
+      "market": " Enterprise Software ",
+      "country_code": "USA",
+      "funding_total_usd": 212810884.0,
+      "funding_rounds": 18.0,
+      "status": "operating",
+      "outlier_score": -0.17930716497628818
+    },
+    {
+      "market": " Credit ",
+      "country_code": "USA",
+      "funding_total_usd": 392230000.0,
+      "funding_rounds": 12.0,
+      "status": "operating",
+      "outlier_score": -0.17833969785031634
+    },
+    {
+      "market": " Design ",
+      "country_code": "USA",
+      "funding_total_usd": 336325000.0,
+      "funding_rounds": 11.0,
+      "status": "operating",
+      "outlier_score": -0.1778005092915409
+    },
+    {
+      "market": " Games ",
+      "country_code": "USA",
+      "funding_total_usd": 586974337.0,
+      "funding_rounds": 8.0,
+      "status": "operating",
+      "outlier_score": -0.1772616854169815
+    },
+    {
+      "market": " Solar ",
+      "country_code": "USA",
+      "funding_total_usd": 486600000.0,
+      "funding_rounds": 9.0,
+      "status": "operating",
+      "outlier_score": -0.17672322597998114
+    },
+    {
+      "market": " Fashion ",
+      "country_code": "USA",
+      "funding_total_usd": 214600000.0,
+      "funding_rounds": 10.0,
+      "status": "operating",
+      "outlier_score": -0.17661159921346647
+    },
+    {
+      "market": " Software ",
+      "country_code": "USA",
+      "funding_total_usd": 214208700.0,
+      "funding_rounds": 10.0,
+      "status": "acquired",
+      "outlier_score": -0.17661159921346647
+    },
+    {
+      "market": " Technology ",
+      "country_code": "CHN",
+      "funding_total_usd": 1320000000.0,
+      "funding_rounds": 6.0,
+      "status": "operating",
+      "outlier_score": -0.17618513073404984
+    },
+    {
+      "market": " Personal Finance ",
+      "country_code": "USA",
+      "funding_total_usd": 189900000.0,
+      "funding_rounds": 10.0,
+      "status": "operating",
+      "outlier_score": -0.17553592361448245
+    },
+    {
+      "market": " Health and Wellness ",
+      "country_code": "USA",
+      "funding_total_usd": 2600000000.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.17550395001629737
+    },
+    {
+      "market": " Biotechnology ",
+      "country_code": "USA",
+      "funding_total_usd": 2400000000.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.17550395001629737
+    },
+    {
+      "market": " Trading ",
+      "country_code": "USA",
+      "funding_total_usd": 3500000000.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.17550395001629737
+    },
+    {
+      "market": " Finance ",
+      "country_code": "RUS",
+      "funding_total_usd": 5800000000.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.17550395001629737
+    },
+    {
+      "market": " Biotechnology ",
+      "country_code": "USA",
+      "funding_total_usd": 534305937.0,
+      "funding_rounds": 8.0,
+      "status": "operating",
+      "outlier_score": -0.17511003183026774
+    },
+    {
+      "market": " Consumer Electronics ",
+      "country_code": "USA",
+      "funding_total_usd": 323950000.0,
+      "funding_rounds": 8.0,
+      "status": "operating",
+      "outlier_score": -0.17499863140938965
+    },
+    {
+      "market": " Enterprise Software ",
+      "country_code": "USA",
+      "funding_total_usd": 2000000000.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.17442977224425293
+    },
+    {
+      "market": " Local Businesses ",
+      "country_code": "USA",
+      "funding_total_usd": 1900000000.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.17442977224425293
+    },
+    {
+      "market": " Batteries ",
+      "country_code": "USA",
+      "funding_total_usd": 502860000.0,
+      "funding_rounds": 8.0,
+      "status": "operating",
+      "outlier_score": -0.1740363867370467
+    },
+    {
+      "market": " Oil and Gas ",
+      "country_code": "USA",
+      "funding_total_usd": 1498515340.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.17389322819291586
+    },
+    {
+      "market": " Hospitals ",
+      "country_code": "USA",
+      "funding_total_usd": 1500000000.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.17389322819291586
+    },
+    {
+      "market": " Chemicals ",
+      "country_code": "USA",
+      "funding_total_usd": 417040423.0,
+      "funding_rounds": 10.0,
+      "status": "operating",
+      "outlier_score": -0.17357963950737765
+    },
+    {
+      "market": " Software ",
+      "country_code": "CHN",
+      "funding_total_usd": 876780000.0,
+      "funding_rounds": 6.0,
+      "status": "operating",
+      "outlier_score": -0.1729641934884606
+    },
+    {
+      "market": " Mobile ",
+      "country_code": "USA",
+      "funding_total_usd": 160279779.0,
+      "funding_rounds": 15.0,
+      "status": "acquired",
+      "outlier_score": -0.17231761649467625
+    },
+    {
+      "market": " E-Commerce ",
+      "country_code": "USA",
+      "funding_total_usd": 247226267.0,
+      "funding_rounds": 11.0,
+      "status": "operating",
+      "outlier_score": -0.17189345012124146
+    },
+    {
+      "market": " Storage ",
+      "country_code": "USA",
+      "funding_total_usd": 474856468.0,
+      "funding_rounds": 9.0,
+      "status": "operating",
+      "outlier_score": -0.17189345012124146
+    },
+    {
+      "market": " Network Security ",
+      "country_code": "USA",
+      "funding_total_usd": 823715776.0,
+      "funding_rounds": 6.0,
+      "status": "operating",
+      "outlier_score": -0.17189345012124146
+    },
+    {
+      "market": " Semiconductors ",
+      "country_code": "USA",
+      "funding_total_usd": 247377366.0,
+      "funding_rounds": 8.0,
+      "status": "operating",
+      "outlier_score": -0.17178250101568382
+    },
+    {
+      "market": " Health Care ",
+      "country_code": "USA",
+      "funding_total_usd": 156250914.0,
+      "funding_rounds": 13.0,
+      "status": "operating",
+      "outlier_score": -0.17071335560097967
+    },
+    {
+      "market": " Credit ",
+      "country_code": "USA",
+      "funding_total_usd": 409000000.0,
+      "funding_rounds": 8.0,
+      "status": "operating",
+      "outlier_score": -0.17029004930986036
+    },
+    {
+      "market": " Transportation ",
+      "country_code": "USA",
+      "funding_total_usd": 1507450000.0,
+      "funding_rounds": 6.0,
+      "status": "operating",
+      "outlier_score": -0.16868989971490989
+    },
+    {
+      "market": " Curated Web ",
+      "country_code": "USA",
+      "funding_total_usd": 762500000.0,
+      "funding_rounds": 7.0,
+      "status": "operating",
+      "outlier_score": -0.16868989971490989
+    },
+    {
+      "market": " Semiconductors ",
+      "country_code": "USA",
+      "funding_total_usd": 212528399.0,
+      "funding_rounds": 8.0,
+      "status": "operating",
+      "outlier_score": -0.16857940009626382
+    },
+    {
+      "market": " Clean Technology ",
+      "country_code": "USA",
+      "funding_total_usd": 1200000000.0,
+      "funding_rounds": 1.0,
+      "status": "acquired",
+      "outlier_score": -0.16854770649259743
+    },
+    {
+      "market": " Communications Hardware ",
+      "country_code": "USA",
+      "funding_total_usd": 358929976.0,
+      "funding_rounds": 9.0,
+      "status": "operating",
+      "outlier_score": -0.16549932781769727
+    },
+    {
+      "market": " Health Care ",
+      "country_code": "USA",
+      "funding_total_usd": 335891470.0,
+      "funding_rounds": 9.0,
+      "status": "operating",
+      "outlier_score": -0.1650474983842939
+    },
+    {
+      "market": " P2P Money Transfer ",
+      "country_code": "USA",
+      "funding_total_usd": 590500000.0,
+      "funding_rounds": 7.0,
+      "status": "operating",
+      "outlier_score": -0.16496882393926715
+    },
+    {
+      "market": " Entertainment ",
+      "country_code": "SWE",
+      "funding_total_usd": 537779080.0,
+      "funding_rounds": 7.0,
+      "status": "operating",
+      "outlier_score": -0.16496882393926715
+    },
+    {
+      "market": " Public Transportation ",
+      "country_code": "USA",
+      "funding_total_usd": 283165000.0,
+      "funding_rounds": 7.0,
+      "status": "operating",
+      "outlier_score": -0.1648588464209928
+    },
+    {
+      "market": " Clean Technology ",
+      "country_code": "USA",
+      "funding_total_usd": 520000000.0,
+      "funding_rounds": 6.0,
+      "status": "operating",
+      "outlier_score": -0.16443867887110442
+    },
+    {
+      "market": " Solar ",
+      "country_code": "USA",
+      "funding_total_usd": 301530839.0,
+      "funding_rounds": 9.0,
+      "status": "operating",
+      "outlier_score": -0.16443867887110442
+    },
+    {
+      "market": " Nanotechnology ",
+      "country_code": "GBR",
+      "funding_total_usd": 211725149.0,
+      "funding_rounds": 8.0,
+      "status": "operating",
+      "outlier_score": -0.16432877573694749
+    },
+    {
+      "market": " Technology ",
+      "country_code": "USA",
+      "funding_total_usd": 436180930.0,
+      "funding_rounds": 2.0,
+      "status": "operating",
+      "outlier_score": -0.16421888802318796
+    },
+    {
+      "market": " Cloud Data Services ",
+      "country_code": "USA",
+      "funding_total_usd": 1107215000.0,
+      "funding_rounds": 6.0,
+      "status": "operating",
+      "outlier_score": -0.1639088923705253
+    },
+    {
+      "market": " Wireless ",
+      "country_code": "CAN",
+      "funding_total_usd": 1000000000.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.16376756237123824
+    },
+    {
+      "market": " Internet ",
+      "country_code": "USA",
+      "funding_total_usd": 1050000000.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.16376756237123824
+    },
+    {
+      "market": " Hardware + Software ",
+      "country_code": "USA",
+      "funding_total_usd": 1100000000.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.16376756237123824
+    },
+    {
+      "market": " Content Creators ",
+      "country_code": "USA",
+      "funding_total_usd": 1000000000.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.16376756237123824
+    },
+    {
+      "market": " Photography ",
+      "country_code": "CHN",
+      "funding_total_usd": 706500000.0,
+      "funding_rounds": 5.0,
+      "status": "acquired",
+      "outlier_score": -0.1625511628331332
+    },
+    {
+      "market": " Consumers ",
+      "country_code": "USA",
+      "funding_total_usd": 252303692.0,
+      "funding_rounds": 10.0,
+      "status": "operating",
+      "outlier_score": -0.16187168290820408
+    },
+    {
+      "market": " Health Care ",
+      "country_code": "USA",
+      "funding_total_usd": 357129887.0,
+      "funding_rounds": 8.0,
+      "status": "operating",
+      "outlier_score": -0.16073768971666658
+    },
+    {
+      "market": " Web Hosting ",
+      "country_code": "USA",
+      "funding_total_usd": 221000000.0,
+      "funding_rounds": 7.0,
+      "status": "acquired",
+      "outlier_score": -0.1606283058645479
+    },
+    {
+      "market": " E-Commerce ",
+      "country_code": "USA",
+      "funding_total_usd": 138442109.0,
+      "funding_rounds": 12.0,
+      "status": "operating",
+      "outlier_score": -0.15904774739042937
+    },
+    {
+      "market": " Hardware + Software ",
+      "country_code": "USA",
+      "funding_total_usd": 136515425.0,
+      "funding_rounds": 12.0,
+      "status": "operating",
+      "outlier_score": -0.15904774739042937
+    },
+    {
+      "market": " Clean Technology ",
+      "country_code": "USA",
+      "funding_total_usd": 224514000.0,
+      "funding_rounds": 11.0,
+      "status": "operating",
+      "outlier_score": -0.15870873357901039
+    },
+    {
+      "market": " Human Resources ",
+      "country_code": "USA",
+      "funding_total_usd": 192000000.0,
+      "funding_rounds": 7.0,
+      "status": "operating",
+      "outlier_score": -0.15852160708669294
+    },
+    {
+      "market": " Technology ",
+      "country_code": "USA",
+      "funding_total_usd": 350600000.0,
+      "funding_rounds": 8.0,
+      "status": "operating",
+      "outlier_score": -0.1576572672644394
+    },
+    {
+      "market": " Manufacturing ",
+      "country_code": "USA",
+      "funding_total_usd": 240007997.0,
+      "funding_rounds": 8.0,
+      "status": "operating",
+      "outlier_score": -0.15652939544560707
+    },
+    {
+      "market": " Manufacturing ",
+      "country_code": "USA",
+      "funding_total_usd": 202153075.0,
+      "funding_rounds": 10.0,
+      "status": "operating",
+      "outlier_score": -0.1560049584480513
+    },
+    {
+      "market": " Clean Technology ",
+      "country_code": "USA",
+      "funding_total_usd": 925000000.0,
+      "funding_rounds": 6.0,
+      "status": "acquired",
+      "outlier_score": -0.1554808761573827
+    },
+    {
+      "market": " Manufacturing ",
+      "country_code": "USA",
+      "funding_total_usd": 244789135.0,
+      "funding_rounds": 9.0,
+      "status": "operating",
+      "outlier_score": -0.1554808761573827
+    },
+    {
+      "market": " Advertising ",
+      "country_code": "USA",
+      "funding_total_usd": 1137000000.0,
+      "funding_rounds": 6.0,
+      "status": "operating",
+      "outlier_score": -0.15495714833369267
+    },
+    {
+      "market": " Events ",
+      "country_code": "USA",
+      "funding_total_usd": 199550000.0,
+      "funding_rounds": 9.0,
+      "status": "operating",
+      "outlier_score": -0.15495714833369267
+    },
+    {
+      "market": " Data Security ",
+      "country_code": "USA",
+      "funding_total_usd": 291297000.0,
+      "funding_rounds": 6.0,
+      "status": "operating",
+      "outlier_score": -0.15484857554347842
+    },
+    {
+      "market": " Payments ",
+      "country_code": "SWE",
+      "funding_total_usd": 282074000.0,
+      "funding_rounds": 6.0,
+      "status": "operating",
+      "outlier_score": -0.15484857554347842
+    },
+    {
+      "market": " Web Tools ",
+      "country_code": "CHN",
+      "funding_total_usd": 326000000.0,
+      "funding_rounds": 5.0,
+      "status": "operating",
+      "outlier_score": -0.15455240731391384
+    },
+    {
+      "market": " Biotechnology ",
+      "country_code": "USA",
+      "funding_total_usd": 276263531.0,
+      "funding_rounds": 7.0,
+      "status": "operating",
+      "outlier_score": -0.15443377473723485
+    },
+    {
+      "market": " Mobile ",
+      "country_code": "USA",
+      "funding_total_usd": 149725336.0,
+      "funding_rounds": 11.0,
+      "status": "operating",
+      "outlier_score": -0.15443377473723485
+    },
+    {
+      "market": " Software ",
+      "country_code": "USA",
+      "funding_total_usd": 750000000.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.15429415549451464
+    },
+    {
+      "market": " Networking ",
+      "country_code": "ESP",
+      "funding_total_usd": 743000000.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.15429415549451464
+    },
+    {
+      "market": " Food Processing ",
+      "country_code": "USA",
+      "funding_total_usd": 750000000.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.15429415549451464
+    },
+    {
+      "market": " Financial Services ",
+      "country_code": "USA",
+      "funding_total_usd": 725000000.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.15429415549451464
+    },
+    {
+      "market": " Web Hosting ",
+      "country_code": "USA",
+      "funding_total_usd": 725000000.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.15429415549451464
+    },
+    {
+      "market": " Health and Wellness ",
+      "country_code": "USA",
+      "funding_total_usd": 750000000.0,
+      "funding_rounds": 1.0,
+      "status": "operating",
+      "outlier_score": -0.15429415549451464
+    }
+  ]
+}

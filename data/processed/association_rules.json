@@ -300,7 +300,6 @@
   },
   {
     "antecedents": [
-      "has:venture",
       "reached:round_C"
     ],
     "consequents": [
@@ -313,6 +312,7 @@
   },
   {
     "antecedents": [
+      "has:venture",
       "reached:round_C"
     ],
     "consequents": [

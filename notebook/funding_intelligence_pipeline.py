@@ -464,6 +464,240 @@ for _, rule in status_rules.head(15).iterrows():
     print(f"    Support: {rule['support']:.3f}, Confidence: {rule['confidence']:.3f}, Lift: {rule['lift']:.3f}")
 
 # %% [markdown]
+# ## 4.5. Star Schema Data Warehouse
+# Decomposes the flat Crunchbase data into a proper dimensional model.
+
+# %%
+# --- ETL Log ---
+etl_log = {
+    'steps': [],
+    'data_quality': {}
+}
+
+def log_etl(step, rows_in, rows_out, notes=""):
+    etl_log['steps'].append({
+        'step': step,
+        'rows_in': int(rows_in),
+        'rows_out': int(rows_out),
+        'rows_dropped': int(rows_in - rows_out),
+        'drop_pct': round((rows_in - rows_out) / max(rows_in, 1) * 100, 1),
+        'notes': notes
+    })
+    print(f"  ETL [{step}]: {rows_in} → {rows_out} ({rows_in - rows_out} dropped)")
+
+log_etl("Raw Load", df.shape[0], df.shape[0], "Raw CSV loaded")
+log_etl("Null Drop", df.shape[0], df_clean.shape[0], "Dropped rows missing status/country/market")
+log_etl("Feature Engineering", df_clean.shape[0], df_clean.shape[0], "Added 12 derived features")
+
+# Data quality metrics
+etl_log['data_quality'] = {
+    'total_raw_rows': int(df.shape[0]),
+    'total_clean_rows': int(df_clean.shape[0]),
+    'null_rates': {
+        'status': round(df['status'].isnull().mean() * 100, 1),
+        'country_code': round(df['country_code'].isnull().mean() * 100, 1),
+        'market': round(df['market'].isnull().mean() * 100, 1),
+        'funding_total_usd': round(df['funding_total_usd'].isnull().mean() * 100, 1),
+        'founded_at': round(df['founded_at'].isnull().mean() * 100, 1),
+    },
+    'completeness_score': round((1 - df[['status','country_code','market','funding_total_usd']].isnull().any(axis=1).mean()) * 100, 1),
+}
+
+# %%
+# --- Dimension Tables ---
+
+# dim_market
+dim_market = df_clean[['market']].drop_duplicates().reset_index(drop=True)
+dim_market['market_id'] = dim_market.index + 1
+dim_market = dim_market[['market_id', 'market']]
+print(f"dim_market: {len(dim_market)} rows")
+
+# dim_country
+dim_country = df_clean[['country_code']].drop_duplicates().reset_index(drop=True)
+dim_country['country_id'] = dim_country.index + 1
+# Add state_code if available
+if 'state_code' in df_clean.columns:
+    state_map = df_clean.groupby('country_code')['state_code'].apply(lambda x: x.mode().iloc[0] if len(x.mode()) > 0 else '').to_dict()
+    dim_country['top_state'] = dim_country['country_code'].map(state_map).fillna('')
+dim_country = dim_country[['country_id', 'country_code']]
+print(f"dim_country: {len(dim_country)} rows")
+
+# dim_time
+years = df_clean['founded_year'].dropna().unique()
+dim_time = pd.DataFrame({'year': sorted([int(y) for y in years if y >= 1990])})
+dim_time['time_id'] = dim_time.index + 1
+dim_time['decade'] = (dim_time['year'] // 10) * 10
+dim_time['era'] = dim_time['year'].apply(
+    lambda y: 'Pre-2000' if y < 2000 else '2000-2005' if y < 2005 else '2005-2010' if y < 2010 else '2010+'
+)
+print(f"dim_time: {len(dim_time)} rows")
+
+# dim_stage
+stage_names = ['Seed', 'Angel', 'Venture', 'Round A', 'Round B', 'Round C', 'Round D', 'Round E', 'Round F', 'Round G', 'Round H']
+dim_stage = pd.DataFrame({
+    'stage_id': range(1, len(stage_names) + 1),
+    'stage_name': stage_names,
+    'stage_order': range(1, len(stage_names) + 1),
+})
+print(f"dim_stage: {len(dim_stage)} rows")
+
+# %%
+# --- Fact Table ---
+market_id_map = dim_market.set_index('market')['market_id'].to_dict()
+country_id_map = dim_country.set_index('country_code')['country_id'].to_dict()
+time_id_map = dim_time.set_index('year')['time_id'].to_dict()
+
+fact_startup = df_clean.copy()
+fact_startup['market_id'] = fact_startup['market'].map(market_id_map)
+fact_startup['country_id'] = fact_startup['country_code'].map(country_id_map)
+fact_startup['time_id'] = fact_startup['founded_year'].map(time_id_map)
+fact_startup['status_encoded'] = fact_startup['status'].map({'acquired': 2, 'operating': 1, 'closed': 0}).fillna(-1).astype(int)
+
+print(f"fact_startup: {len(fact_startup)} rows")
+
+# %%
+# --- OLAP Aggregate Cubes ---
+
+# Market × Year cube
+agg_market_year = df_clean[df_clean['founded_year'] >= 1995].groupby(['market', 'founded_year']).agg(
+    total_funding=('funding_total_usd', 'sum'),
+    count=('status', 'size'),
+    avg_funding=('funding_total_usd', 'mean'),
+    acquired=('status', lambda x: int((x == 'acquired').sum())),
+    closed=('status', lambda x: int((x == 'closed').sum())),
+).reset_index()
+agg_market_year['founded_year'] = agg_market_year['founded_year'].astype(int)
+# Filter to top 30 markets
+top_30_markets = df_clean['market'].value_counts().head(30).index.tolist()
+agg_market_year = agg_market_year[agg_market_year['market'].isin(top_30_markets)]
+print(f"agg_market_year: {len(agg_market_year)} rows")
+
+# Country × Stage cube
+round_cols_for_cube = ['seed', 'angel', 'venture', 'round_A', 'round_B', 'round_C', 'round_D', 'round_E', 'round_F']
+country_stage_rows = []
+for _, row in df_clean.iterrows():
+    country = row['country_code']
+    for stage, col in zip(['Seed', 'Angel', 'Venture', 'Round A', 'Round B', 'Round C', 'Round D', 'Round E', 'Round F'],
+                          ['seed', 'angel', 'venture', 'round_A', 'round_B', 'round_C', 'round_D', 'round_E', 'round_F']):
+        if row[col] > 0:
+            country_stage_rows.append({'country_code': country, 'stage': stage, 'amount': float(row[col]), 'status': row['status']})
+
+df_cs = pd.DataFrame(country_stage_rows)
+agg_country_stage = df_cs.groupby(['country_code', 'stage']).agg(
+    total_funding=('amount', 'sum'),
+    count=('status', 'size'),
+    acquired=('status', lambda x: int((x == 'acquired').sum())),
+).reset_index()
+# Filter to top 15 countries
+top_15_countries = df_clean['country_code'].value_counts().head(15).index.tolist()
+agg_country_stage = agg_country_stage[agg_country_stage['country_code'].isin(top_15_countries)]
+print(f"agg_country_stage: {len(agg_country_stage)} rows")
+
+# Market × Country cube
+agg_market_country = df_clean.groupby(['market', 'country_code']).agg(
+    total_funding=('funding_total_usd', 'sum'),
+    count=('status', 'size'),
+    acquired=('status', lambda x: int((x == 'acquired').sum())),
+    closed=('status', lambda x: int((x == 'closed').sum())),
+).reset_index()
+agg_market_country = agg_market_country[
+    (agg_market_country['market'].isin(top_30_markets)) &
+    (agg_market_country['country_code'].isin(top_15_countries))
+]
+print(f"agg_market_country: {len(agg_market_country)} rows")
+
+log_etl("Star Schema", df_clean.shape[0], df_clean.shape[0], f"4 dims, 1 fact, 3 cubes")
+
+# %% [markdown]
+# ## 5.5. DBSCAN Clustering + Outlier Detection
+
+# %%
+from sklearn.cluster import DBSCAN
+from sklearn.ensemble import IsolationForest
+
+# Company-level clustering with DBSCAN
+dbscan_features = ['funding_total_usd', 'funding_rounds', 'funding_age_days', 'time_to_first_funding']
+df_dbscan = df_clean[df_clean['funding_total_usd'] > 0][dbscan_features].fillna(0).copy()
+
+# Log-transform funding for better clustering
+df_dbscan['log_funding'] = np.log10(df_dbscan['funding_total_usd'] + 1)
+dbscan_cols = ['log_funding', 'funding_rounds', 'funding_age_days', 'time_to_first_funding']
+
+scaler_db = SS()
+X_dbscan = scaler_db.fit_transform(df_dbscan[dbscan_cols])
+
+# Run DBSCAN
+dbscan = DBSCAN(eps=0.8, min_samples=10)
+df_dbscan['dbscan_cluster'] = dbscan.fit_predict(X_dbscan)
+
+n_clusters_db = len(set(df_dbscan['dbscan_cluster'])) - (1 if -1 in df_dbscan['dbscan_cluster'].values else 0)
+n_noise = (df_dbscan['dbscan_cluster'] == -1).sum()
+print(f"DBSCAN: {n_clusters_db} clusters, {n_noise} noise points ({n_noise/len(df_dbscan)*100:.1f}%)")
+
+for c in sorted(df_dbscan['dbscan_cluster'].unique()):
+    label = "Noise" if c == -1 else f"Cluster {c}"
+    subset = df_dbscan[df_dbscan['dbscan_cluster'] == c]
+    print(f"  {label}: {len(subset)} companies, median funding: ${subset['funding_total_usd'].median():,.0f}")
+
+# %%
+# PCA for DBSCAN visualization
+pca_db = PCA(n_components=2)
+X_pca_db = pca_db.fit_transform(X_dbscan)
+df_dbscan['pca_x'] = X_pca_db[:, 0]
+df_dbscan['pca_y'] = X_pca_db[:, 1]
+
+# %%
+# Isolation Forest for outlier detection
+iso_forest = IsolationForest(contamination=0.05, random_state=42, n_jobs=-1)
+outlier_features = ['funding_total_usd', 'funding_rounds', 'funding_age_days']
+X_outlier = df_clean[outlier_features].fillna(0).values
+df_clean['outlier_score'] = iso_forest.fit(X_outlier).decision_function(X_outlier)
+df_clean['is_outlier'] = iso_forest.predict(X_outlier) == -1
+
+n_outliers = df_clean['is_outlier'].sum()
+print(f"\nIsolation Forest: {n_outliers} outliers ({n_outliers/len(df_clean)*100:.1f}%)")
+print(f"Outlier avg funding: ${df_clean[df_clean['is_outlier']]['funding_total_usd'].mean():,.0f}")
+print(f"Non-outlier avg funding: ${df_clean[~df_clean['is_outlier']]['funding_total_usd'].mean():,.0f}")
+
+# %% [markdown]
+# ## 6.5. Sector Co-occurrence Network
+
+# %%
+# Parse category_list for co-occurrence
+if 'category_list' in df_clean.columns:
+    from collections import Counter
+    
+    # Parse categories
+    all_categories = Counter()
+    co_occurrences = Counter()
+    
+    for cats_str in df_clean['category_list'].dropna():
+        cats = [c.strip() for c in str(cats_str).split('|') if c.strip()]
+        for c in cats:
+            all_categories[c] += 1
+        for i, c1 in enumerate(cats):
+            for c2 in cats[i+1:]:
+                pair = tuple(sorted([c1, c2]))
+                co_occurrences[pair] += 1
+    
+    # Top 50 categories
+    top_cats = [c for c, _ in all_categories.most_common(50)]
+    
+    # Build nodes and edges
+    network_nodes = [{'id': c, 'count': all_categories[c]} for c in top_cats]
+    network_edges = []
+    for (c1, c2), freq in co_occurrences.most_common(500):
+        if c1 in top_cats and c2 in top_cats and freq >= 5:
+            network_edges.append({'source': c1, 'target': c2, 'weight': freq})
+    
+    print(f"Sector network: {len(network_nodes)} nodes, {len(network_edges)} edges")
+else:
+    network_nodes = []
+    network_edges = []
+    print("category_list column not found — skipping sector network")
+
+
+# %% [markdown]
 # ## 7. Export Results as JSON for Frontend
 
 # %%

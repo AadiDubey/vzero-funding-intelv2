@@ -38,8 +38,10 @@ __pycache__/
 venv/
 .env
 
-# Data (raw — too large for git)
+# Data (raw: too large for git)
 data/raw/
 
 # Keep processed JSON (small, needed for build)
 !data/processed/
+
+.env.local

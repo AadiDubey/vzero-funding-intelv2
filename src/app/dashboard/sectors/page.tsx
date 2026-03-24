@@ -32,7 +32,7 @@ export default function SectorsPage() {
         <SortableTable data={markets} columns={tableColumns} defaultSortKey="total_funding" />
       </Section>
 
-      <Section title="Success Rate by Market" subtitle="Top 25 markets — higher is better">
+      <Section title="Success Rate by Market" subtitle="Top 25 markets :higher is better">
         <div className="rounded-xl bg-[#141414] p-8">
           <div className="h-[500px] w-full">
             <ResponsiveContainer width="100%" height="100%">
@@ -40,7 +40,7 @@ export default function SectorsPage() {
                 <CartesianGrid strokeDasharray="3 3" stroke={CHART_COLORS.grid} horizontal={false} />
                 <XAxis type="number" tick={{ fill: CHART_COLORS.text, fontSize: 11 }} tickFormatter={(v) => `${(v * 100).toFixed(0)}%`} domain={[0, 1]} axisLine={{ stroke: CHART_COLORS.grid }} tickLine={false} />
                 <YAxis type="category" dataKey="market" tick={{ fill: CHART_COLORS.text, fontSize: 11 }} width={110} axisLine={false} tickLine={false} />
-                <Tooltip content={<ChartTooltip />} />
+                <Tooltip content={<ChartTooltip />} cursor={{ fill: "rgba(250,250,250,0.03)" }} />
                 <Bar dataKey="success_rate" fill={CHART_COLORS.brand} name="Success Rate" radius={[0, 4, 4, 0]} />
               </BarChart>
             </ResponsiveContainer>

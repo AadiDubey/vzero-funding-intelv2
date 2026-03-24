@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   title: "Funding Intelligence | VZero Labs",
   description:
     "Global startup funding data, analyzed. Explore trends, predict outcomes, and discover patterns across 54,000+ companies.",
+  icons: { icon: "/favicon.ico" },
   openGraph: {
     title: "Funding Intelligence | VZero Labs",
     description: "Global startup funding data, analyzed.",
@@ -29,7 +30,7 @@ export default function RootLayout({
     <html lang="en" className={`${inter.variable} ${jetbrains.variable}`}>
       <body className="flex min-h-screen flex-col antialiased">
         <Navbar />
-        <main className="flex-1">{children}</main>
+        <main className="flex-1 pt-[68px]">{children}</main>
         <Footer />
       </body>
     </html>

@@ -46,7 +46,7 @@ export default function DashboardPage() {
                 <CartesianGrid strokeDasharray="3 3" stroke={CHART_COLORS.grid} vertical={false} />
                 <XAxis dataKey="year" tick={{ fill: CHART_COLORS.text, fontSize: 11 }} interval={1} axisLine={{ stroke: CHART_COLORS.grid }} tickLine={false} />
                 <YAxis tick={{ fill: CHART_COLORS.text, fontSize: 11 }} axisLine={false} tickLine={false} />
-                <Tooltip content={<ChartTooltip />} />
+                <Tooltip content={<ChartTooltip />} cursor={{ fill: "rgba(250,250,250,0.03)" }} />
                 <Legend wrapperStyle={{ fontSize: 12, color: "#888", paddingTop: 16 }} />
                 <Bar dataKey="operating" stackId="a" fill={STATUS_COLORS.operating} name="Operating" />
                 <Bar dataKey="acquired" stackId="a" fill={STATUS_COLORS.acquired} name="Acquired" />
@@ -65,7 +65,7 @@ export default function DashboardPage() {
                 <CartesianGrid strokeDasharray="3 3" stroke={CHART_COLORS.grid} horizontal={false} />
                 <XAxis type="number" tick={{ fill: CHART_COLORS.text, fontSize: 11 }} tickFormatter={(v) => formatCurrency(v)} axisLine={{ stroke: CHART_COLORS.grid }} tickLine={false} />
                 <YAxis type="category" dataKey="market" tick={{ fill: CHART_COLORS.text, fontSize: 11 }} width={110} axisLine={false} tickLine={false} />
-                <Tooltip content={<ChartTooltip />} />
+                <Tooltip content={<ChartTooltip />} cursor={{ fill: "rgba(250,250,250,0.03)" }} />
                 <Bar dataKey="total_funding" fill={CHART_COLORS.brand} name="Total Funding" radius={[0, 4, 4, 0]} />
               </BarChart>
             </ResponsiveContainer>
@@ -83,7 +83,7 @@ export default function DashboardPage() {
                   <Pie data={statusData} cx="50%" cy="50%" innerRadius={60} outerRadius={100} dataKey="value" nameKey="name" paddingAngle={2} strokeWidth={0}>
                     {statusData.map((entry, i) => (<Cell key={i} fill={entry.color} />))}
                   </Pie>
-                  <Tooltip content={<ChartTooltip />} />
+                  <Tooltip content={<ChartTooltip />} cursor={{ fill: "rgba(250,250,250,0.03)" }} />
                   <Legend wrapperStyle={{ fontSize: 12, color: "#888", paddingTop: 16 }} />
                 </PieChart>
               </ResponsiveContainer>
@@ -97,7 +97,7 @@ export default function DashboardPage() {
                   <CartesianGrid strokeDasharray="3 3" stroke={CHART_COLORS.grid} vertical={false} />
                   <XAxis dataKey="bucket" tick={{ fill: CHART_COLORS.text, fontSize: 10 }} axisLine={{ stroke: CHART_COLORS.grid }} tickLine={false} />
                   <YAxis tick={{ fill: CHART_COLORS.text, fontSize: 11 }} axisLine={false} tickLine={false} />
-                  <Tooltip content={<ChartTooltip />} />
+                  <Tooltip content={<ChartTooltip />} cursor={{ fill: "rgba(250,250,250,0.03)" }} />
                   <Bar dataKey="count" fill={CHART_COLORS.lightMuted} name="Companies" radius={[4, 4, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
@@ -114,7 +114,7 @@ export default function DashboardPage() {
                 <CartesianGrid strokeDasharray="3 3" stroke={CHART_COLORS.grid} vertical={false} />
                 <XAxis dataKey="stage" tick={{ fill: CHART_COLORS.text, fontSize: 11 }} axisLine={{ stroke: CHART_COLORS.grid }} tickLine={false} />
                 <YAxis tick={{ fill: CHART_COLORS.text, fontSize: 11 }} axisLine={false} tickLine={false} />
-                <Tooltip content={<ChartTooltip />} />
+                <Tooltip content={<ChartTooltip />} cursor={{ fill: "rgba(250,250,250,0.03)" }} />
                 <Bar dataKey="companies_reached" fill={CHART_COLORS.brand} name="Companies" radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>

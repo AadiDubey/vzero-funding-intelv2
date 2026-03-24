@@ -31,7 +31,7 @@ function FundingMap({ countries }: { countries: any[] }) {
     return map;
   }, [countries]);
 
-  // Quantile breaks — hard visual tiers instead of smooth curve
+  // Quantile breaks: hard visual tiers instead of smooth curve
   const colorScale = useMemo(() => {
     const sorted = [...countries].sort((a, b) => a.total_funding - b.total_funding);
     const n = sorted.length;
@@ -152,7 +152,7 @@ export default function GeographyPage() {
 
   return (
     <div>
-      <Section title="Geographic Distribution" subtitle="Where startups are founded and funded across 115 countries">
+      <Section title="Geographic Distribution" subtitle={`Where startups are founded and funded across ${(dashboardData as any).overview.countries} countries`}>
         <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
           <KpiCard label="Countries" value={formatNumber(dashboardData.overview.countries)} />
           <KpiCard label="US Share" value={`${usPercent}%`} subtitle="of all companies" />
@@ -161,7 +161,7 @@ export default function GeographyPage() {
         </div>
       </Section>
 
-      <Section title="Global Funding Map" subtitle="Funding concentration by country — scroll to zoom, drag to pan">
+      <Section title="Global Funding Map" subtitle="Funding concentration by country: scroll to zoom, drag to pan">
         <FundingMap countries={countries} />
       </Section>
 
@@ -173,7 +173,7 @@ export default function GeographyPage() {
                 <CartesianGrid strokeDasharray="3 3" stroke={CHART_COLORS.grid} horizontal={false} />
                 <XAxis type="number" tick={{ fill: CHART_COLORS.text, fontSize: 11 }} tickFormatter={(v) => formatCurrency(v)} axisLine={{ stroke: CHART_COLORS.grid }} tickLine={false} />
                 <YAxis type="category" dataKey="name" tick={{ fill: CHART_COLORS.text, fontSize: 11 }} width={90} axisLine={false} tickLine={false} />
-                <Tooltip content={<ChartTooltip />} />
+                <Tooltip content={<ChartTooltip />} cursor={{ fill: "rgba(250,250,250,0.03)" }} />
                 <Bar dataKey="total_funding" fill={CHART_COLORS.brand} name="Total Funding" radius={[0, 4, 4, 0]} />
               </BarChart>
             </ResponsiveContainer>

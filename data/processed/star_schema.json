@@ -1,0 +1,3658 @@
+{
+  "dimensions": {
+    "dim_market": [
+      {
+        "market_id": 1,
+        "market": " News "
+      },
+      {
+        "market_id": 2,
+        "market": " Games "
+      },
+      {
+        "market_id": 3,
+        "market": " Publishing "
+      },
+      {
+        "market_id": 4,
+        "market": " Electronics "
+      },
+      {
+        "market_id": 5,
+        "market": " Tourism "
+      },
+      {
+        "market_id": 6,
+        "market": " Advertising "
+      },
+      {
+        "market_id": 7,
+        "market": " Software "
+      },
+      {
+        "market_id": 8,
+        "market": " E-Commerce "
+      },
+      {
+        "market_id": 9,
+        "market": " Health and Wellness "
+      },
+      {
+        "market_id": 10,
+        "market": " Real Estate "
+      },
+      {
+        "market_id": 11,
+        "market": " Education "
+      },
+      {
+        "market_id": 12,
+        "market": " Search "
+      },
+      {
+        "market_id": 13,
+        "market": " Curated Web "
+      },
+      {
+        "market_id": 14,
+        "market": " Restaurants "
+      },
+      {
+        "market_id": 15,
+        "market": " Media "
+      },
+      {
+        "market_id": 16,
+        "market": " Health Care Information Technology "
+      },
+      {
+        "market_id": 17,
+        "market": " Analytics "
+      },
+      {
+        "market_id": 18,
+        "market": " Fashion "
+      },
+      {
+        "market_id": 19,
+        "market": " Mobility "
+      },
+      {
+        "market_id": 20,
+        "market": " Biotechnology "
+      },
+      {
+        "market_id": 21,
+        "market": " Social Travel "
+      },
+      {
+        "market_id": 22,
+        "market": " Enterprise Software "
+      },
+      {
+        "market_id": 23,
+        "market": " Sports "
+      },
+      {
+        "market_id": 24,
+        "market": " Mobile "
+      },
+      {
+        "market_id": 25,
+        "market": " Pharmaceuticals "
+      },
+      {
+        "market_id": 26,
+        "market": " SaaS "
+      },
+      {
+        "market_id": 27,
+        "market": " Manufacturing "
+      },
+      {
+        "market_id": 28,
+        "market": " Entertainment "
+      },
+      {
+        "market_id": 29,
+        "market": " Travel "
+      },
+      {
+        "market_id": 30,
+        "market": " Designers "
+      },
+      {
+        "market_id": 31,
+        "market": " Finance "
+      },
+      {
+        "market_id": 32,
+        "market": " Lifestyle "
+      },
+      {
+        "market_id": 33,
+        "market": " Chat "
+      },
+      {
+        "market_id": 34,
+        "market": " File Sharing "
+      },
+      {
+        "market_id": 35,
+        "market": " Video Chat "
+      },
+      {
+        "market_id": 36,
+        "market": " Social Media "
+      },
+      {
+        "market_id": 37,
+        "market": " Photography "
+      },
+      {
+        "market_id": 38,
+        "market": " Predictive Analytics "
+      },
+      {
+        "market_id": 39,
+        "market": " Art "
+      },
+      {
+        "market_id": 40,
+        "market": " Big Data "
+      },
+      {
+        "market_id": 41,
+        "market": " Blogging Platforms "
+      },
+      {
+        "market_id": 42,
+        "market": " Hardware + Software "
+      },
+      {
+        "market_id": 43,
+        "market": " Social Fundraising "
+      },
+      {
+        "market_id": 44,
+        "market": " Clean Technology "
+      },
+      {
+        "market_id": 45,
+        "market": " Services "
+      },
+      {
+        "market_id": 46,
+        "market": " Outsourcing "
+      },
+      {
+        "market_id": 47,
+        "market": " Corporate IT "
+      },
+      {
+        "market_id": 48,
+        "market": " Mobile Social "
+      },
+      {
+        "market_id": 49,
+        "market": " Messaging "
+      },
+      {
+        "market_id": 50,
+        "market": " Navigation "
+      },
+      {
+        "market_id": 51,
+        "market": " Transportation "
+      },
+      {
+        "market_id": 52,
+        "market": " Wine And Spirits "
+      },
+      {
+        "market_id": 53,
+        "market": " Maps "
+      },
+      {
+        "market_id": 54,
+        "market": " Consumer Electronics "
+      },
+      {
+        "market_id": 55,
+        "market": " Life Sciences "
+      },
+      {
+        "market_id": 56,
+        "market": " Corporate Training "
+      },
+      {
+        "market_id": 57,
+        "market": " Artificial Intelligence "
+      },
+      {
+        "market_id": 58,
+        "market": " Bitcoin "
+      },
+      {
+        "market_id": 59,
+        "market": " Online Travel "
+      },
+      {
+        "market_id": 60,
+        "market": " Web Development "
+      },
+      {
+        "market_id": 61,
+        "market": " Electronic Health Records "
+      },
+      {
+        "market_id": 62,
+        "market": " Customer Service "
+      },
+      {
+        "market_id": 63,
+        "market": " 3D Printing "
+      },
+      {
+        "market_id": 64,
+        "market": " 3D "
+      },
+      {
+        "market_id": 65,
+        "market": " Drones "
+      },
+      {
+        "market_id": 66,
+        "market": " Physicians "
+      },
+      {
+        "market_id": 67,
+        "market": " Automotive "
+      },
+      {
+        "market_id": 68,
+        "market": " Retail "
+      },
+      {
+        "market_id": 69,
+        "market": " Business Analytics "
+      },
+      {
+        "market_id": 70,
+        "market": " Music "
+      },
+      {
+        "market_id": 71,
+        "market": " Semiconductors "
+      },
+      {
+        "market_id": 72,
+        "market": " Web Hosting "
+      },
+      {
+        "market_id": 73,
+        "market": " Game "
+      },
+      {
+        "market_id": 74,
+        "market": " Developer APIs "
+      },
+      {
+        "market_id": 75,
+        "market": " Human Resources "
+      },
+      {
+        "market_id": 76,
+        "market": " Online Shopping "
+      },
+      {
+        "market_id": 77,
+        "market": " Security "
+      },
+      {
+        "market_id": 78,
+        "market": " Flash Storage "
+      },
+      {
+        "market_id": 79,
+        "market": " Specialty Foods "
+      },
+      {
+        "market_id": 80,
+        "market": " Networking "
+      },
+      {
+        "market_id": 81,
+        "market": " Machine Learning "
+      },
+      {
+        "market_id": 82,
+        "market": " Entrepreneur "
+      },
+      {
+        "market_id": 83,
+        "market": " Commercial Real Estate "
+      },
+      {
+        "market_id": 84,
+        "market": " Promotional "
+      },
+      {
+        "market_id": 85,
+        "market": " Web Design "
+      },
+      {
+        "market_id": 86,
+        "market": " Cloud Computing "
+      },
+      {
+        "market_id": 87,
+        "market": " Kids "
+      },
+      {
+        "market_id": 88,
+        "market": " Interface Design "
+      },
+      {
+        "market_id": 89,
+        "market": " Pets "
+      },
+      {
+        "market_id": 90,
+        "market": " Women "
+      },
+      {
+        "market_id": 91,
+        "market": " Venture Capital "
+      },
+      {
+        "market_id": 92,
+        "market": " Carbon "
+      },
+      {
+        "market_id": 93,
+        "market": " Health Care "
+      },
+      {
+        "market_id": 94,
+        "market": " Career Management "
+      },
+      {
+        "market_id": 95,
+        "market": " Technology "
+      },
+      {
+        "market_id": 96,
+        "market": " Medical "
+      },
+      {
+        "market_id": 97,
+        "market": " Video "
+      },
+      {
+        "market_id": 98,
+        "market": " Distribution "
+      },
+      {
+        "market_id": 99,
+        "market": " Mobile Games "
+      },
+      {
+        "market_id": 100,
+        "market": " Internet Marketing "
+      },
+      {
+        "market_id": 101,
+        "market": " Nanotechnology "
+      },
+      {
+        "market_id": 102,
+        "market": " Small and Medium Businesses "
+      },
+      {
+        "market_id": 103,
+        "market": " SEO "
+      },
+      {
+        "market_id": 104,
+        "market": " Personal Finance "
+      },
+      {
+        "market_id": 105,
+        "market": " Digital Entertainment "
+      },
+      {
+        "market_id": 106,
+        "market": " Virtual Worlds "
+      },
+      {
+        "market_id": 107,
+        "market": " Public Relations "
+      },
+      {
+        "market_id": 108,
+        "market": " Telecommunications "
+      },
+      {
+        "market_id": 109,
+        "market": " Consulting "
+      },
+      {
+        "market_id": 110,
+        "market": " Television "
+      },
+      {
+        "market_id": 111,
+        "market": " Local Businesses "
+      },
+      {
+        "market_id": 112,
+        "market": " Payments "
+      },
+      {
+        "market_id": 113,
+        "market": " Design "
+      },
+      {
+        "market_id": 114,
+        "market": " Mobile Payments "
+      },
+      {
+        "market_id": 115,
+        "market": " Travel & Tourism "
+      },
+      {
+        "market_id": 116,
+        "market": " Hospitality "
+      },
+      {
+        "market_id": 117,
+        "market": " Water Purification "
+      },
+      {
+        "market_id": 118,
+        "market": " Business Productivity "
+      },
+      {
+        "market_id": 119,
+        "market": " Communications Hardware "
+      },
+      {
+        "market_id": 120,
+        "market": " Batteries "
+      },
+      {
+        "market_id": 121,
+        "market": " Advertising Platforms "
+      },
+      {
+        "market_id": 122,
+        "market": " Financial Services "
+      },
+      {
+        "market_id": 123,
+        "market": " Business Services "
+      },
+      {
+        "market_id": 124,
+        "market": " Events "
+      },
+      {
+        "market_id": 125,
+        "market": " Fitness "
+      },
+      {
+        "market_id": 126,
+        "market": " Virtualization "
+      },
+      {
+        "market_id": 127,
+        "market": " Cloud Infrastructure "
+      },
+      {
+        "market_id": 128,
+        "market": " Accounting "
+      },
+      {
+        "market_id": 129,
+        "market": " Sales and Marketing "
+      },
+      {
+        "market_id": 130,
+        "market": " M2M "
+      },
+      {
+        "market_id": 131,
+        "market": " Solar "
+      },
+      {
+        "market_id": 132,
+        "market": " Identity Management "
+      },
+      {
+        "market_id": 133,
+        "market": " Information Security "
+      },
+      {
+        "market_id": 134,
+        "market": " Apps "
+      },
+      {
+        "market_id": 135,
+        "market": " Information Technology "
+      },
+      {
+        "market_id": 136,
+        "market": " Mining Technologies "
+      },
+      {
+        "market_id": 137,
+        "market": " Medical Devices "
+      },
+      {
+        "market_id": 138,
+        "market": " Cloud Management "
+      },
+      {
+        "market_id": 139,
+        "market": " Brand Marketing "
+      },
+      {
+        "market_id": 140,
+        "market": " Nonprofits "
+      },
+      {
+        "market_id": 141,
+        "market": " Recruiting "
+      },
+      {
+        "market_id": 142,
+        "market": " Healthcare Services "
+      },
+      {
+        "market_id": 143,
+        "market": " Internet Radio Market "
+      },
+      {
+        "market_id": 144,
+        "market": " Marketplaces "
+      },
+      {
+        "market_id": 145,
+        "market": " Technical Continuing Education "
+      },
+      {
+        "market_id": 146,
+        "market": " P2P Money Transfer "
+      },
+      {
+        "market_id": 147,
+        "market": " Incentives "
+      },
+      {
+        "market_id": 148,
+        "market": " Gamification "
+      },
+      {
+        "market_id": 149,
+        "market": " Internet of Things "
+      },
+      {
+        "market_id": 150,
+        "market": " Android "
+      },
+      {
+        "market_id": 151,
+        "market": " Semantic Search "
+      },
+      {
+        "market_id": 152,
+        "market": " Marketing Automation "
+      },
+      {
+        "market_id": 153,
+        "market": " Internet "
+      },
+      {
+        "market_id": 154,
+        "market": " Collectibles "
+      },
+      {
+        "market_id": 155,
+        "market": " Task Management "
+      },
+      {
+        "market_id": 156,
+        "market": " Business Intelligence "
+      },
+      {
+        "market_id": 157,
+        "market": " Email "
+      },
+      {
+        "market_id": 158,
+        "market": " Social Network Media "
+      },
+      {
+        "market_id": 159,
+        "market": " Mobile Security "
+      },
+      {
+        "market_id": 160,
+        "market": " Ad Targeting "
+      },
+      {
+        "market_id": 161,
+        "market": " Development Platforms "
+      },
+      {
+        "market_id": 162,
+        "market": " Mass Customization "
+      },
+      {
+        "market_id": 163,
+        "market": " Social Media Advertising "
+      },
+      {
+        "market_id": 164,
+        "market": " Bio-Pharm "
+      },
+      {
+        "market_id": 165,
+        "market": " Semantic Web "
+      },
+      {
+        "market_id": 166,
+        "market": " Collaboration "
+      },
+      {
+        "market_id": 167,
+        "market": " Assisitive Technology "
+      },
+      {
+        "market_id": 168,
+        "market": " Location Based Services "
+      },
+      {
+        "market_id": 169,
+        "market": " Industrial "
+      },
+      {
+        "market_id": 170,
+        "market": " Trusted Networks "
+      },
+      {
+        "market_id": 171,
+        "market": " Data Visualization "
+      },
+      {
+        "market_id": 172,
+        "market": " Enterprise Search "
+      },
+      {
+        "market_id": 173,
+        "market": " Social Buying "
+      },
+      {
+        "market_id": 174,
+        "market": " Optimization "
+      },
+      {
+        "market_id": 175,
+        "market": " Application Platforms "
+      },
+      {
+        "market_id": 176,
+        "market": " Outdoors "
+      },
+      {
+        "market_id": 177,
+        "market": " Lead Generation "
+      },
+      {
+        "market_id": 178,
+        "market": " Computers "
+      },
+      {
+        "market_id": 179,
+        "market": " Real Time "
+      },
+      {
+        "market_id": 180,
+        "market": " Classifieds "
+      },
+      {
+        "market_id": 181,
+        "market": " Local Based Services "
+      },
+      {
+        "market_id": 182,
+        "market": " Creative "
+      },
+      {
+        "market_id": 183,
+        "market": " Search Marketing "
+      },
+      {
+        "market_id": 184,
+        "market": " Auctions "
+      },
+      {
+        "market_id": 185,
+        "market": " Digital Signage "
+      },
+      {
+        "market_id": 186,
+        "market": " RIM "
+      },
+      {
+        "market_id": 187,
+        "market": " Databases "
+      },
+      {
+        "market_id": 188,
+        "market": " Mobile Advertising "
+      },
+      {
+        "market_id": 189,
+        "market": " Displays "
+      },
+      {
+        "market_id": 190,
+        "market": " Digital Media "
+      },
+      {
+        "market_id": 191,
+        "market": " Social Commerce "
+      },
+      {
+        "market_id": 192,
+        "market": " Online Scheduling "
+      },
+      {
+        "market_id": 193,
+        "market": " Hospitals "
+      },
+      {
+        "market_id": 194,
+        "market": " Outdoor Advertising "
+      },
+      {
+        "market_id": 195,
+        "market": " Startups "
+      },
+      {
+        "market_id": 196,
+        "market": " Clean Energy "
+      },
+      {
+        "market_id": 197,
+        "market": " App Marketing "
+      },
+      {
+        "market_id": 198,
+        "market": " Adventure Travel "
+      },
+      {
+        "market_id": 199,
+        "market": " Legal "
+      },
+      {
+        "market_id": 200,
+        "market": " Advice "
+      },
+      {
+        "market_id": 201,
+        "market": " Finance Technology "
+      },
+      {
+        "market_id": 202,
+        "market": " Advertising Exchanges "
+      },
+      {
+        "market_id": 203,
+        "market": " Comparison Shopping "
+      },
+      {
+        "market_id": 204,
+        "market": " Therapeutics "
+      },
+      {
+        "market_id": 205,
+        "market": " Aerospace "
+      },
+      {
+        "market_id": 206,
+        "market": " Consumers "
+      },
+      {
+        "market_id": 207,
+        "market": " Wireless "
+      },
+      {
+        "market_id": 208,
+        "market": " DOD/Military "
+      },
+      {
+        "market_id": 209,
+        "market": " Product Development Services "
+      },
+      {
+        "market_id": 210,
+        "market": " Mobile Analytics "
+      },
+      {
+        "market_id": 211,
+        "market": " Cloud Data Services "
+      },
+      {
+        "market_id": 212,
+        "market": " Journalism "
+      },
+      {
+        "market_id": 213,
+        "market": " Food Processing "
+      },
+      {
+        "market_id": 214,
+        "market": " Privacy "
+      },
+      {
+        "market_id": 215,
+        "market": " Match-Making "
+      },
+      {
+        "market_id": 216,
+        "market": " Business Development "
+      },
+      {
+        "market_id": 217,
+        "market": " Insurance "
+      },
+      {
+        "market_id": 218,
+        "market": " Banking "
+      },
+      {
+        "market_id": 219,
+        "market": " Meeting Software "
+      },
+      {
+        "market_id": 220,
+        "market": " Energy "
+      },
+      {
+        "market_id": 221,
+        "market": " Retail Technology "
+      },
+      {
+        "market_id": 222,
+        "market": " Tablets "
+      },
+      {
+        "market_id": 223,
+        "market": " Gps "
+      },
+      {
+        "market_id": 224,
+        "market": " Twitter Applications "
+      },
+      {
+        "market_id": 225,
+        "market": " Agriculture "
+      },
+      {
+        "market_id": 226,
+        "market": " Social Bookmarking "
+      },
+      {
+        "market_id": 227,
+        "market": " Public Transportation "
+      },
+      {
+        "market_id": 228,
+        "market": " Biomass Power Generation "
+      },
+      {
+        "market_id": 229,
+        "market": " Content Syndication "
+      },
+      {
+        "market_id": 230,
+        "market": " Sensors "
+      },
+      {
+        "market_id": 231,
+        "market": " Coupons "
+      },
+      {
+        "market_id": 232,
+        "market": " iPhone "
+      },
+      {
+        "market_id": 233,
+        "market": " Groceries "
+      },
+      {
+        "market_id": 234,
+        "market": " Personal Branding "
+      },
+      {
+        "market_id": 235,
+        "market": " Cars "
+      },
+      {
+        "market_id": 236,
+        "market": " SMS "
+      },
+      {
+        "market_id": 237,
+        "market": " Weddings "
+      },
+      {
+        "market_id": 238,
+        "market": " Lighting "
+      },
+      {
+        "market_id": 239,
+        "market": " Local Search "
+      },
+      {
+        "market_id": 240,
+        "market": " Computer Vision "
+      },
+      {
+        "market_id": 241,
+        "market": " Craft Beer "
+      },
+      {
+        "market_id": 242,
+        "market": " Credit "
+      },
+      {
+        "market_id": 243,
+        "market": " Cloud Security "
+      },
+      {
+        "market_id": 244,
+        "market": " Crowdsourcing "
+      },
+      {
+        "market_id": 245,
+        "market": " Craigslist Killers "
+      },
+      {
+        "market_id": 246,
+        "market": " Document Management "
+      },
+      {
+        "market_id": 247,
+        "market": " Information Services "
+      },
+      {
+        "market_id": 248,
+        "market": " Construction "
+      },
+      {
+        "market_id": 249,
+        "market": " Product Design "
+      },
+      {
+        "market_id": 250,
+        "market": " Consumer Goods "
+      },
+      {
+        "market_id": 251,
+        "market": " iOS "
+      },
+      {
+        "market_id": 252,
+        "market": " Data Mining "
+      },
+      {
+        "market_id": 253,
+        "market": " Renewable Energies "
+      },
+      {
+        "market_id": 254,
+        "market": " Linux "
+      },
+      {
+        "market_id": 255,
+        "market": " App Stores "
+      },
+      {
+        "market_id": 256,
+        "market": " Open Source "
+      },
+      {
+        "market_id": 257,
+        "market": " Beauty "
+      },
+      {
+        "market_id": 258,
+        "market": " Enterprises "
+      },
+      {
+        "market_id": 259,
+        "market": " Stock Exchanges "
+      },
+      {
+        "market_id": 260,
+        "market": " Financial Exchanges "
+      },
+      {
+        "market_id": 261,
+        "market": " Big Data Analytics "
+      },
+      {
+        "market_id": 262,
+        "market": " Colleges "
+      },
+      {
+        "market_id": 263,
+        "market": " Data Integration "
+      },
+      {
+        "market_id": 264,
+        "market": " College Recruiting "
+      },
+      {
+        "market_id": 265,
+        "market": " Alumni "
+      },
+      {
+        "market_id": 266,
+        "market": " Social Media Monitoring "
+      },
+      {
+        "market_id": 267,
+        "market": " Reviews and Recommendations "
+      },
+      {
+        "market_id": 268,
+        "market": " Broadcasting "
+      },
+      {
+        "market_id": 269,
+        "market": " Nutrition "
+      },
+      {
+        "market_id": 270,
+        "market": " Sustainability "
+      },
+      {
+        "market_id": 271,
+        "market": " Trading "
+      },
+      {
+        "market_id": 272,
+        "market": " Portals "
+      },
+      {
+        "market_id": 273,
+        "market": " Home Automation "
+      },
+      {
+        "market_id": 274,
+        "market": " Communities "
+      },
+      {
+        "market_id": 275,
+        "market": " Graphics "
+      },
+      {
+        "market_id": 276,
+        "market": " Toys "
+      },
+      {
+        "market_id": 277,
+        "market": " Smart Grid "
+      },
+      {
+        "market_id": 278,
+        "market": " Content "
+      },
+      {
+        "market_id": 279,
+        "market": " Logistics "
+      },
+      {
+        "market_id": 280,
+        "market": " Chemicals "
+      },
+      {
+        "market_id": 281,
+        "market": " Robotics "
+      },
+      {
+        "market_id": 282,
+        "market": " Investment Management "
+      },
+      {
+        "market_id": 283,
+        "market": " Handmade "
+      },
+      {
+        "market_id": 284,
+        "market": " Crowdfunding "
+      },
+      {
+        "market_id": 285,
+        "market": " Bioinformatics "
+      },
+      {
+        "market_id": 286,
+        "market": " Non Profit "
+      },
+      {
+        "market_id": 287,
+        "market": " Online Dating "
+      },
+      {
+        "market_id": 288,
+        "market": " Opinions "
+      },
+      {
+        "market_id": 289,
+        "market": " Consumer Internet "
+      },
+      {
+        "market_id": 290,
+        "market": " Oil "
+      },
+      {
+        "market_id": 291,
+        "market": " Reputation "
+      },
+      {
+        "market_id": 292,
+        "market": " Psychology "
+      },
+      {
+        "market_id": 293,
+        "market": " Shopping "
+      },
+      {
+        "market_id": 294,
+        "market": " Subscription Businesses "
+      },
+      {
+        "market_id": 295,
+        "market": " Mobile Software Tools "
+      },
+      {
+        "market_id": 296,
+        "market": " Ticketing "
+      },
+      {
+        "market_id": 297,
+        "market": " Content Creators "
+      },
+      {
+        "market_id": 298,
+        "market": " Enterprise Security "
+      },
+      {
+        "market_id": 299,
+        "market": " Mobile Enterprise "
+      },
+      {
+        "market_id": 300,
+        "market": " Price Comparison "
+      },
+      {
+        "market_id": 301,
+        "market": " Online Rental "
+      },
+      {
+        "market_id": 302,
+        "market": " Hardware "
+      },
+      {
+        "market_id": 303,
+        "market": " Training "
+      },
+      {
+        "market_id": 304,
+        "market": " Alternative Medicine "
+      },
+      {
+        "market_id": 305,
+        "market": " Real Estate Investors "
+      },
+      {
+        "market_id": 306,
+        "market": " Facebook Applications "
+      },
+      {
+        "market_id": 307,
+        "market": " Babies "
+      },
+      {
+        "market_id": 308,
+        "market": " Homeland Security "
+      },
+      {
+        "market_id": 309,
+        "market": " Mobile Devices "
+      },
+      {
+        "market_id": 310,
+        "market": " Developer Tools "
+      },
+      {
+        "market_id": 311,
+        "market": " Loyalty Programs "
+      },
+      {
+        "market_id": 312,
+        "market": " PaaS "
+      },
+      {
+        "market_id": 313,
+        "market": " Application Performance Monitoring "
+      },
+      {
+        "market_id": 314,
+        "market": " Social Media Marketing "
+      },
+      {
+        "market_id": 315,
+        "market": " Genetic Testing "
+      },
+      {
+        "market_id": 316,
+        "market": " Testing "
+      },
+      {
+        "market_id": 317,
+        "market": " User Experience Design "
+      },
+      {
+        "market_id": 318,
+        "market": " Email Marketing "
+      },
+      {
+        "market_id": 319,
+        "market": " Social + Mobile + Local "
+      },
+      {
+        "market_id": 320,
+        "market": " QR Codes "
+      },
+      {
+        "market_id": 321,
+        "market": " Cyber Security "
+      },
+      {
+        "market_id": 322,
+        "market": " CRM "
+      },
+      {
+        "market_id": 323,
+        "market": " Distributed Generation "
+      },
+      {
+        "market_id": 324,
+        "market": " Group Buying "
+      },
+      {
+        "market_id": 325,
+        "market": " Enterprise Application "
+      },
+      {
+        "market_id": 326,
+        "market": " Energy Management "
+      },
+      {
+        "market_id": 327,
+        "market": " Online Video Advertising "
+      },
+      {
+        "market_id": 328,
+        "market": " Browser Extensions "
+      },
+      {
+        "market_id": 329,
+        "market": " Contact Management "
+      },
+      {
+        "market_id": 330,
+        "market": " Angels "
+      },
+      {
+        "market_id": 331,
+        "market": " Online Gaming "
+      },
+      {
+        "market_id": 332,
+        "market": " Deep Information Technology "
+      },
+      {
+        "market_id": 333,
+        "market": " Augmented Reality "
+      },
+      {
+        "market_id": 334,
+        "market": " Universities "
+      },
+      {
+        "market_id": 335,
+        "market": " Defense "
+      },
+      {
+        "market_id": 336,
+        "market": " Mobile Commerce "
+      },
+      {
+        "market_id": 337,
+        "market": " Web Tools "
+      },
+      {
+        "market_id": 338,
+        "market": " Dental "
+      },
+      {
+        "market_id": 339,
+        "market": " Jewelry "
+      },
+      {
+        "market_id": 340,
+        "market": " Video Games "
+      },
+      {
+        "market_id": 341,
+        "market": " Home Decor "
+      },
+      {
+        "market_id": 342,
+        "market": " Identity "
+      },
+      {
+        "market_id": 343,
+        "market": " Diabetes "
+      },
+      {
+        "market_id": 344,
+        "market": " Diagnostics "
+      },
+      {
+        "market_id": 345,
+        "market": " Oil and Gas "
+      },
+      {
+        "market_id": 346,
+        "market": " Logistics Company "
+      },
+      {
+        "market_id": 347,
+        "market": " English-Speaking "
+      },
+      {
+        "market_id": 348,
+        "market": " Knowledge Management "
+      },
+      {
+        "market_id": 349,
+        "market": " Tracking "
+      },
+      {
+        "market_id": 350,
+        "market": " RFID "
+      },
+      {
+        "market_id": 351,
+        "market": " Freelancers "
+      },
+      {
+        "market_id": 352,
+        "market": " E-Commerce Platforms "
+      },
+      {
+        "market_id": 353,
+        "market": " Productivity Software "
+      },
+      {
+        "market_id": 354,
+        "market": " Wholesale "
+      },
+      {
+        "market_id": 355,
+        "market": " Market Research "
+      },
+      {
+        "market_id": 356,
+        "market": " Industrial Automation "
+      },
+      {
+        "market_id": 357,
+        "market": " NFC "
+      },
+      {
+        "market_id": 358,
+        "market": " Content Delivery "
+      },
+      {
+        "market_id": 359,
+        "market": " iPad "
+      },
+      {
+        "market_id": 360,
+        "market": " Guides "
+      },
+      {
+        "market_id": 361,
+        "market": " Monetization "
+      },
+      {
+        "market_id": 362,
+        "market": " Audio "
+      },
+      {
+        "market_id": 363,
+        "market": " Brokers "
+      },
+      {
+        "market_id": 364,
+        "market": " Service Providers "
+      },
+      {
+        "market_id": 365,
+        "market": " Home & Garden "
+      },
+      {
+        "market_id": 366,
+        "market": " Professional Services "
+      },
+      {
+        "market_id": 367,
+        "market": " Web CMS "
+      },
+      {
+        "market_id": 368,
+        "market": " IT Management "
+      },
+      {
+        "market_id": 369,
+        "market": " Natural Resources "
+      },
+      {
+        "market_id": 370,
+        "market": " Neuroscience "
+      },
+      {
+        "market_id": 371,
+        "market": " Local Advertising "
+      },
+      {
+        "market_id": 372,
+        "market": " Creative Industries "
+      },
+      {
+        "market_id": 373,
+        "market": " Film Production "
+      },
+      {
+        "market_id": 374,
+        "market": " Video Conferencing "
+      },
+      {
+        "market_id": 375,
+        "market": " Social Games "
+      },
+      {
+        "market_id": 376,
+        "market": " Minerals "
+      },
+      {
+        "market_id": 377,
+        "market": " Unifed Communications "
+      },
+      {
+        "market_id": 378,
+        "market": " Video Streaming "
+      },
+      {
+        "market_id": 379,
+        "market": " Network Security "
+      },
+      {
+        "market_id": 380,
+        "market": " Direct Marketing "
+      },
+      {
+        "market_id": 381,
+        "market": " Farmers Market "
+      },
+      {
+        "market_id": 382,
+        "market": " Consumer Behavior "
+      },
+      {
+        "market_id": 383,
+        "market": " Language Learning "
+      },
+      {
+        "market_id": 384,
+        "market": " Baby Accessories "
+      },
+      {
+        "market_id": 385,
+        "market": " Parenting "
+      },
+      {
+        "market_id": 386,
+        "market": " Storage "
+      },
+      {
+        "market_id": 387,
+        "market": " Music Services "
+      },
+      {
+        "market_id": 388,
+        "market": " VoIP "
+      },
+      {
+        "market_id": 389,
+        "market": " Consumer Lending "
+      },
+      {
+        "market_id": 390,
+        "market": " Social Search "
+      },
+      {
+        "market_id": 391,
+        "market": " Water "
+      },
+      {
+        "market_id": 392,
+        "market": " MMO Games "
+      },
+      {
+        "market_id": 393,
+        "market": " Peer-to-Peer "
+      },
+      {
+        "market_id": 394,
+        "market": " Organic "
+      },
+      {
+        "market_id": 395,
+        "market": " Project Management "
+      },
+      {
+        "market_id": 396,
+        "market": " Fantasy Sports "
+      },
+      {
+        "market_id": 397,
+        "market": " Risk Management "
+      },
+      {
+        "market_id": 398,
+        "market": " Charity "
+      },
+      {
+        "market_id": 399,
+        "market": " Collaborative Consumption "
+      },
+      {
+        "market_id": 400,
+        "market": " Medical Professionals "
+      },
+      {
+        "market_id": 401,
+        "market": " Data Privacy "
+      },
+      {
+        "market_id": 402,
+        "market": " Film "
+      },
+      {
+        "market_id": 403,
+        "market": " Organic Food "
+      },
+      {
+        "market_id": 404,
+        "market": " Low Bid Auctions "
+      },
+      {
+        "market_id": 405,
+        "market": " Incubators "
+      },
+      {
+        "market_id": 406,
+        "market": " Coworking "
+      },
+      {
+        "market_id": 407,
+        "market": " Gambling "
+      },
+      {
+        "market_id": 408,
+        "market": " Photo Sharing "
+      },
+      {
+        "market_id": 409,
+        "market": " 3D Technology "
+      },
+      {
+        "market_id": 410,
+        "market": " Game Mechanics "
+      },
+      {
+        "market_id": 411,
+        "market": " IT and Cybersecurity "
+      },
+      {
+        "market_id": 412,
+        "market": " Teenagers "
+      },
+      {
+        "market_id": 413,
+        "market": " Mobile Health "
+      },
+      {
+        "market_id": 414,
+        "market": " Cosmetics "
+      },
+      {
+        "market_id": 415,
+        "market": " mHealth "
+      },
+      {
+        "market_id": 416,
+        "market": " Synthetic Biology "
+      },
+      {
+        "market_id": 417,
+        "market": " High Tech "
+      },
+      {
+        "market_id": 418,
+        "market": " B2B "
+      },
+      {
+        "market_id": 419,
+        "market": " Tutoring "
+      },
+      {
+        "market_id": 420,
+        "market": " Enterprise Hardware "
+      },
+      {
+        "market_id": 421,
+        "market": " Office Space "
+      },
+      {
+        "market_id": 422,
+        "market": " Infrastructure "
+      },
+      {
+        "market_id": 423,
+        "market": " Semiconductor Manufacturing Equipment "
+      },
+      {
+        "market_id": 424,
+        "market": " Data Centers "
+      },
+      {
+        "market_id": 425,
+        "market": " Gold "
+      },
+      {
+        "market_id": 426,
+        "market": " Image Recognition "
+      },
+      {
+        "market_id": 427,
+        "market": " General Public Worldwide "
+      },
+      {
+        "market_id": 428,
+        "market": " E-Books "
+      },
+      {
+        "market_id": 429,
+        "market": " Flash Sales "
+      },
+      {
+        "market_id": 430,
+        "market": " Flowers "
+      },
+      {
+        "market_id": 431,
+        "market": " Cooking "
+      },
+      {
+        "market_id": 432,
+        "market": " Coffee "
+      },
+      {
+        "market_id": 433,
+        "market": " Recycling "
+      },
+      {
+        "market_id": 434,
+        "market": " Licensing "
+      },
+      {
+        "market_id": 435,
+        "market": " IaaS "
+      },
+      {
+        "market_id": 436,
+        "market": " Ediscovery "
+      },
+      {
+        "market_id": 437,
+        "market": " Leisure "
+      },
+      {
+        "market_id": 438,
+        "market": " Boating Industry "
+      },
+      {
+        "market_id": 439,
+        "market": " Textiles "
+      },
+      {
+        "market_id": 440,
+        "market": " Proximity Internet "
+      },
+      {
+        "market_id": 441,
+        "market": " Shoes "
+      },
+      {
+        "market_id": 442,
+        "market": " Teachers "
+      },
+      {
+        "market_id": 443,
+        "market": " Textbooks "
+      },
+      {
+        "market_id": 444,
+        "market": " Event Management "
+      },
+      {
+        "market_id": 445,
+        "market": " Tech Field Support "
+      },
+      {
+        "market_id": 446,
+        "market": " Personalization "
+      },
+      {
+        "market_id": 447,
+        "market": " Content Discovery "
+      },
+      {
+        "market_id": 448,
+        "market": " K-12 Education "
+      },
+      {
+        "market_id": 449,
+        "market": " Spas "
+      },
+      {
+        "market_id": 450,
+        "market": " Soccer "
+      },
+      {
+        "market_id": 451,
+        "market": " World Domination "
+      },
+      {
+        "market_id": 452,
+        "market": " Billing "
+      },
+      {
+        "market_id": 453,
+        "market": " Personal Health "
+      },
+      {
+        "market_id": 454,
+        "market": " Text Analytics "
+      },
+      {
+        "market_id": 455,
+        "market": " Private Social Networking "
+      },
+      {
+        "market_id": 456,
+        "market": " Gift Card "
+      },
+      {
+        "market_id": 457,
+        "market": " Moneymaking "
+      },
+      {
+        "market_id": 458,
+        "market": " Intellectual Property "
+      },
+      {
+        "market_id": 459,
+        "market": " Embedded Hardware and Software "
+      },
+      {
+        "market_id": 460,
+        "market": " Emerging Markets "
+      },
+      {
+        "market_id": 461,
+        "market": " Nightlife "
+      },
+      {
+        "market_id": 462,
+        "market": " Local "
+      },
+      {
+        "market_id": 463,
+        "market": " Printing "
+      },
+      {
+        "market_id": 464,
+        "market": " Social Media Platforms "
+      },
+      {
+        "market_id": 465,
+        "market": " Home Renovation "
+      },
+      {
+        "market_id": 466,
+        "market": " Politics "
+      },
+      {
+        "market_id": 467,
+        "market": " Customer Support Tools "
+      },
+      {
+        "market_id": 468,
+        "market": " Bridging Online and Offline "
+      },
+      {
+        "market_id": 469,
+        "market": " Biometrics "
+      },
+      {
+        "market_id": 470,
+        "market": " Celebrity "
+      },
+      {
+        "market_id": 471,
+        "market": " MicroBlogging "
+      },
+      {
+        "market_id": 472,
+        "market": " Social News "
+      },
+      {
+        "market_id": 473,
+        "market": " Rental Housing "
+      },
+      {
+        "market_id": 474,
+        "market": " Lead Management "
+      },
+      {
+        "market_id": 475,
+        "market": " Hotels "
+      },
+      {
+        "market_id": 476,
+        "market": " Utilities "
+      },
+      {
+        "market_id": 477,
+        "market": " In-Flight Entertainment "
+      },
+      {
+        "market_id": 478,
+        "market": " Digital Rights Management "
+      },
+      {
+        "market_id": 479,
+        "market": " Medical Marijuana Patients "
+      },
+      {
+        "market_id": 480,
+        "market": " Social Business "
+      },
+      {
+        "market_id": 481,
+        "market": " Taxis "
+      },
+      {
+        "market_id": 482,
+        "market": " Staffing Firms "
+      },
+      {
+        "market_id": 483,
+        "market": " Health and Insurance "
+      },
+      {
+        "market_id": 484,
+        "market": " Communications Infrastructure "
+      },
+      {
+        "market_id": 485,
+        "market": " Systems "
+      },
+      {
+        "market_id": 486,
+        "market": " Artists Globally "
+      },
+      {
+        "market_id": 487,
+        "market": " All Markets "
+      },
+      {
+        "market_id": 488,
+        "market": " Charter Schools "
+      },
+      {
+        "market_id": 489,
+        "market": " Auto "
+      },
+      {
+        "market_id": 490,
+        "market": " Employment "
+      },
+      {
+        "market_id": 491,
+        "market": " Senior Citizens "
+      },
+      {
+        "market_id": 492,
+        "market": " Parking "
+      },
+      {
+        "market_id": 493,
+        "market": " Oil & Gas "
+      },
+      {
+        "market_id": 494,
+        "market": " Environmental Innovation "
+      },
+      {
+        "market_id": 495,
+        "market": " Shared Services "
+      },
+      {
+        "market_id": 496,
+        "market": " Advanced Materials "
+      },
+      {
+        "market_id": 497,
+        "market": " Motors "
+      },
+      {
+        "market_id": 498,
+        "market": " Distributors "
+      },
+      {
+        "market_id": 499,
+        "market": " Casual Games "
+      },
+      {
+        "market_id": 500,
+        "market": " Entertainment Industry "
+      },
+      {
+        "market_id": 501,
+        "market": " Remediation "
+      },
+      {
+        "market_id": 502,
+        "market": " Mobile Shopping "
+      },
+      {
+        "market_id": 503,
+        "market": " Farming "
+      },
+      {
+        "market_id": 504,
+        "market": " Electrical Distribution "
+      },
+      {
+        "market_id": 505,
+        "market": " Electric Vehicles "
+      },
+      {
+        "market_id": 506,
+        "market": " Sales Automation "
+      },
+      {
+        "market_id": 507,
+        "market": " Sponsorship "
+      },
+      {
+        "market_id": 508,
+        "market": " Intellectual Asset Management "
+      },
+      {
+        "market_id": 509,
+        "market": " iPod Touch "
+      },
+      {
+        "market_id": 510,
+        "market": " Religion "
+      },
+      {
+        "market_id": 511,
+        "market": " Governments "
+      },
+      {
+        "market_id": 512,
+        "market": " Discounts "
+      },
+      {
+        "market_id": 513,
+        "market": " Engineering Firms "
+      },
+      {
+        "market_id": 514,
+        "market": " Interest Graph "
+      },
+      {
+        "market_id": 515,
+        "market": " All Students "
+      },
+      {
+        "market_id": 516,
+        "market": " Google Apps "
+      },
+      {
+        "market_id": 517,
+        "market": " Social Recruiting "
+      },
+      {
+        "market_id": 518,
+        "market": " Nightclubs "
+      },
+      {
+        "market_id": 519,
+        "market": " Forums "
+      },
+      {
+        "market_id": 520,
+        "market": " Fleet Management "
+      },
+      {
+        "market_id": 521,
+        "market": " Windows Phone 7 "
+      },
+      {
+        "market_id": 522,
+        "market": " Performance Marketing "
+      },
+      {
+        "market_id": 523,
+        "market": " Independent Music Labels "
+      },
+      {
+        "market_id": 524,
+        "market": " Educational Games "
+      },
+      {
+        "market_id": 525,
+        "market": " High Schools "
+      },
+      {
+        "market_id": 526,
+        "market": " Green Building "
+      },
+      {
+        "market_id": 527,
+        "market": " WebOS "
+      },
+      {
+        "market_id": 528,
+        "market": " Synchronization "
+      },
+      {
+        "market_id": 529,
+        "market": " Natural Language Processing "
+      },
+      {
+        "market_id": 530,
+        "market": " Procurement "
+      },
+      {
+        "market_id": 531,
+        "market": " Recipes "
+      },
+      {
+        "market_id": 532,
+        "market": " PC Gaming "
+      },
+      {
+        "market_id": 533,
+        "market": " Social CRM "
+      },
+      {
+        "market_id": 534,
+        "market": " Law Enforcement "
+      },
+      {
+        "market_id": 535,
+        "market": " Mobile Coupons "
+      },
+      {
+        "market_id": 536,
+        "market": " Data Security "
+      },
+      {
+        "market_id": 537,
+        "market": " Energy Efficiency "
+      },
+      {
+        "market_id": 538,
+        "market": " Property Management "
+      },
+      {
+        "market_id": 539,
+        "market": " Sex "
+      },
+      {
+        "market_id": 540,
+        "market": " Q&A "
+      },
+      {
+        "market_id": 541,
+        "market": " Virtual Currency "
+      },
+      {
+        "market_id": 542,
+        "market": " Credit Cards "
+      },
+      {
+        "market_id": 543,
+        "market": " Product Search "
+      },
+      {
+        "market_id": 544,
+        "market": " Sporting Goods "
+      },
+      {
+        "market_id": 545,
+        "market": " Civil Engineers "
+      },
+      {
+        "market_id": 546,
+        "market": " Video on Demand "
+      },
+      {
+        "market_id": 547,
+        "market": " Debt Collecting "
+      },
+      {
+        "market_id": 548,
+        "market": " Supply Chain Management "
+      },
+      {
+        "market_id": 549,
+        "market": " Shipping "
+      },
+      {
+        "market_id": 550,
+        "market": " Funeral Industry "
+      },
+      {
+        "market_id": 551,
+        "market": " Indoor Positioning "
+      },
+      {
+        "market_id": 552,
+        "market": " Usability "
+      },
+      {
+        "market_id": 553,
+        "market": " Concerts "
+      },
+      {
+        "market_id": 554,
+        "market": " Music Education "
+      },
+      {
+        "market_id": 555,
+        "market": " Online Reservations "
+      },
+      {
+        "market_id": 556,
+        "market": " Residential Solar "
+      },
+      {
+        "market_id": 557,
+        "market": " Domains "
+      },
+      {
+        "market_id": 558,
+        "market": " Doctors "
+      },
+      {
+        "market_id": 559,
+        "market": " Software Compliance "
+      },
+      {
+        "market_id": 560,
+        "market": " Registrars "
+      },
+      {
+        "market_id": 561,
+        "market": " Film Distribution "
+      },
+      {
+        "market_id": 562,
+        "market": " App Discovery "
+      },
+      {
+        "market_id": 563,
+        "market": " Wealth Management "
+      },
+      {
+        "market_id": 564,
+        "market": " Transaction Processing "
+      },
+      {
+        "market_id": 565,
+        "market": " Translation "
+      },
+      {
+        "market_id": 566,
+        "market": " Freemium "
+      },
+      {
+        "market_id": 567,
+        "market": " Motion Capture "
+      },
+      {
+        "market_id": 568,
+        "market": " Intelligent Systems "
+      },
+      {
+        "market_id": 569,
+        "market": " Heavy Industry "
+      },
+      {
+        "market_id": 570,
+        "market": " Physical Security "
+      },
+      {
+        "market_id": 571,
+        "market": " Virtual Workforces "
+      },
+      {
+        "market_id": 572,
+        "market": " B2B Express Delivery "
+      },
+      {
+        "market_id": 573,
+        "market": " TV Production "
+      },
+      {
+        "market_id": 574,
+        "market": " Green "
+      },
+      {
+        "market_id": 575,
+        "market": " Interior Design "
+      },
+      {
+        "market_id": 576,
+        "market": " New Technologies "
+      },
+      {
+        "market_id": 577,
+        "market": " Skill Assessment "
+      },
+      {
+        "market_id": 578,
+        "market": " Internet TV "
+      },
+      {
+        "market_id": 579,
+        "market": " Point of Sale "
+      },
+      {
+        "market_id": 580,
+        "market": " Social Media Management "
+      },
+      {
+        "market_id": 581,
+        "market": " Unmanned Air Systems "
+      },
+      {
+        "market_id": 582,
+        "market": " Business Information Systems "
+      },
+      {
+        "market_id": 583,
+        "market": " Innovation Management "
+      },
+      {
+        "market_id": 584,
+        "market": " Corporate Wellness "
+      },
+      {
+        "market_id": 585,
+        "market": " Public Safety "
+      },
+      {
+        "market_id": 586,
+        "market": " Commodities "
+      },
+      {
+        "market_id": 587,
+        "market": " Speech Recognition "
+      },
+      {
+        "market_id": 588,
+        "market": " Mobile Emergency&Health "
+      },
+      {
+        "market_id": 589,
+        "market": " Face Recognition "
+      },
+      {
+        "market_id": 590,
+        "market": " Green Consumer Goods "
+      },
+      {
+        "market_id": 591,
+        "market": " ICT "
+      },
+      {
+        "market_id": 592,
+        "market": " Polling "
+      },
+      {
+        "market_id": 593,
+        "market": " Self Development "
+      },
+      {
+        "market_id": 594,
+        "market": " Musical Instruments "
+      },
+      {
+        "market_id": 595,
+        "market": " Career Planning "
+      },
+      {
+        "market_id": 596,
+        "market": " Retirement "
+      },
+      {
+        "market_id": 597,
+        "market": " Enterprise Resource Planning "
+      },
+      {
+        "market_id": 598,
+        "market": " Exercise "
+      },
+      {
+        "market_id": 599,
+        "market": " Animal Feed "
+      },
+      {
+        "market_id": 600,
+        "market": " Specialty Retail "
+      },
+      {
+        "market_id": 601,
+        "market": " Algorithms "
+      },
+      {
+        "market_id": 602,
+        "market": " Web Browsers "
+      },
+      {
+        "market_id": 603,
+        "market": " Presentations "
+      },
+      {
+        "market_id": 604,
+        "market": " Video Processing "
+      },
+      {
+        "market_id": 605,
+        "market": " Swimming "
+      },
+      {
+        "market_id": 606,
+        "market": " Kinect "
+      },
+      {
+        "market_id": 607,
+        "market": " Internet Service Providers "
+      },
+      {
+        "market_id": 608,
+        "market": " Postal and Courier Services "
+      },
+      {
+        "market_id": 609,
+        "market": " Humanitarian "
+      },
+      {
+        "market_id": 610,
+        "market": " Hedge Funds "
+      },
+      {
+        "market_id": 611,
+        "market": " FreetoPlay Gaming "
+      },
+      {
+        "market_id": 612,
+        "market": " Surveys "
+      },
+      {
+        "market_id": 613,
+        "market": " Geospatial "
+      },
+      {
+        "market_id": 614,
+        "market": " Gift Registries "
+      },
+      {
+        "market_id": 615,
+        "market": " Eyewear "
+      },
+      {
+        "market_id": 616,
+        "market": " Employer Benefits Programs "
+      },
+      {
+        "market_id": 617,
+        "market": " Golf Equipment "
+      },
+      {
+        "market_id": 618,
+        "market": " Rapidly Expanding "
+      },
+      {
+        "market_id": 619,
+        "market": " Social Television "
+      },
+      {
+        "market_id": 620,
+        "market": " Racing "
+      },
+      {
+        "market_id": 621,
+        "market": " Local Coupons "
+      },
+      {
+        "market_id": 622,
+        "market": " Comics "
+      },
+      {
+        "market_id": 623,
+        "market": " Mechanical Solutions "
+      },
+      {
+        "market_id": 624,
+        "market": " Online Auctions "
+      },
+      {
+        "market_id": 625,
+        "market": " Commercial Solar "
+      },
+      {
+        "market_id": 626,
+        "market": " Clinical Trials "
+      },
+      {
+        "market_id": 627,
+        "market": " Biotechnology and Semiconductor "
+      },
+      {
+        "market_id": 628,
+        "market": " Bicycles "
+      },
+      {
+        "market_id": 629,
+        "market": " Radical Breakthrough Startups "
+      },
+      {
+        "market_id": 630,
+        "market": " Human Resource Automation "
+      },
+      {
+        "market_id": 631,
+        "market": " Vacation Rentals "
+      },
+      {
+        "market_id": 632,
+        "market": " Smart Building "
+      },
+      {
+        "market_id": 633,
+        "market": " Architecture "
+      },
+      {
+        "market_id": 634,
+        "market": " Visual Search "
+      },
+      {
+        "market_id": 635,
+        "market": " Internet Infrastructure "
+      },
+      {
+        "market_id": 636,
+        "market": " Vertical Search "
+      },
+      {
+        "market_id": 637,
+        "market": " Telephony "
+      },
+      {
+        "market_id": 638,
+        "market": " Visualization "
+      },
+      {
+        "market_id": 639,
+        "market": " Mobile Video "
+      },
+      {
+        "market_id": 640,
+        "market": " Innovation Engineering "
+      },
+      {
+        "market_id": 641,
+        "market": " Virtual Goods "
+      },
+      {
+        "market_id": 642,
+        "market": " Cyber "
+      },
+      {
+        "market_id": 643,
+        "market": " Plumbers "
+      },
+      {
+        "market_id": 644,
+        "market": " Lifestyle Businesses "
+      },
+      {
+        "market_id": 645,
+        "market": " Families "
+      },
+      {
+        "market_id": 646,
+        "market": " Cloud-Based Music "
+      },
+      {
+        "market_id": 647,
+        "market": " Archiving "
+      },
+      {
+        "market_id": 648,
+        "market": " Social Innovation "
+      },
+      {
+        "market_id": 649,
+        "market": " Realtors "
+      },
+      {
+        "market_id": 650,
+        "market": " Offline Businesses "
+      },
+      {
+        "market_id": 651,
+        "market": " Specialty Chemicals "
+      },
+      {
+        "market_id": 652,
+        "market": " Weird Hardware "
+      },
+      {
+        "market_id": 653,
+        "market": " Lasers "
+      },
+      {
+        "market_id": 654,
+        "market": " Governance "
+      },
+      {
+        "market_id": 655,
+        "market": " Lotteries "
+      },
+      {
+        "market_id": 656,
+        "market": " Demographies "
+      },
+      {
+        "market_id": 657,
+        "market": " Certification Test "
+      },
+      {
+        "market_id": 658,
+        "market": " DIY "
+      },
+      {
+        "market_id": 659,
+        "market": " Cosmetic Surgery "
+      },
+      {
+        "market_id": 660,
+        "market": " Energy IT "
+      },
+      {
+        "market_id": 661,
+        "market": " Custom Retail "
+      },
+      {
+        "market_id": 662,
+        "market": " Insurance Companies "
+      },
+      {
+        "market_id": 663,
+        "market": " BPO Services "
+      },
+      {
+        "market_id": 664,
+        "market": " Gift Exchange "
+      },
+      {
+        "market_id": 665,
+        "market": " Homeless Shelter "
+      },
+      {
+        "market_id": 666,
+        "market": " Mac "
+      },
+      {
+        "market_id": 667,
+        "market": " Government Innovation "
+      },
+      {
+        "market_id": 668,
+        "market": " Rehabilitation "
+      },
+      {
+        "market_id": 669,
+        "market": " Sunglasses "
+      },
+      {
+        "market_id": 670,
+        "market": " Gas "
+      },
+      {
+        "market_id": 671,
+        "market": " Cable "
+      },
+      {
+        "market_id": 672,
+        "market": " SNS "
+      },
+      {
+        "market_id": 673,
+        "market": " Senior Health "
+      },
+      {
+        "market_id": 674,
+        "market": " Space Travel "
+      },
+      {
+        "market_id": 675,
+        "market": " Lingerie "
+      },
+      {
+        "market_id": 676,
+        "market": " Renewable Tech "
+      },
+      {
+        "market_id": 677,
+        "market": " Professional Networking "
+      },
+      {
+        "market_id": 678,
+        "market": " Enterprise 2.0 "
+      },
+      {
+        "market_id": 679,
+        "market": " Performing Arts "
+      },
+      {
+        "market_id": 680,
+        "market": " Material Science "
+      },
+      {
+        "market_id": 681,
+        "market": " Advertising Networks "
+      },
+      {
+        "market_id": 682,
+        "market": " Photo Editing "
+      },
+      {
+        "market_id": 683,
+        "market": " Human Computer Interaction "
+      },
+      {
+        "market_id": 684,
+        "market": " Google Glass "
+      },
+      {
+        "market_id": 685,
+        "market": " Home Owners "
+      },
+      {
+        "market_id": 686,
+        "market": " Mobile Infrastructure "
+      },
+      {
+        "market_id": 687,
+        "market": " Data Center Infrastructure "
+      },
+      {
+        "market_id": 688,
+        "market": " Niche Specific "
+      },
+      {
+        "market_id": 689,
+        "market": " Data Center Automation "
+      },
+      {
+        "market_id": 690,
+        "market": " Industrial Energy Efficiency "
+      },
+      {
+        "market_id": 691,
+        "market": " Personal Data "
+      },
+      {
+        "market_id": 692,
+        "market": " Internet Technology "
+      },
+      {
+        "market_id": 693,
+        "market": " Web Presence Management "
+      },
+      {
+        "market_id": 694,
+        "market": " Music Venues "
+      },
+      {
+        "market_id": 695,
+        "market": " Email Newsletters "
+      },
+      {
+        "market_id": 696,
+        "market": " Natural Gas Uses "
+      },
+      {
+        "market_id": 697,
+        "market": " Direct Sales "
+      },
+      {
+        "market_id": 698,
+        "market": " Tea "
+      },
+      {
+        "market_id": 699,
+        "market": " Fraud Detection "
+      },
+      {
+        "market_id": 700,
+        "market": " Self Storage "
+      },
+      {
+        "market_id": 701,
+        "market": " Young Adults "
+      },
+      {
+        "market_id": 702,
+        "market": " Elder Care "
+      },
+      {
+        "market_id": 703,
+        "market": " Dietary Supplements "
+      },
+      {
+        "market_id": 704,
+        "market": " Franchises "
+      },
+      {
+        "market_id": 705,
+        "market": " Writers "
+      },
+      {
+        "market_id": 706,
+        "market": " Social Opinion Platform "
+      },
+      {
+        "market_id": 707,
+        "market": " Contests "
+      },
+      {
+        "market_id": 708,
+        "market": " Early-Stage Technology "
+      },
+      {
+        "market_id": 709,
+        "market": " Enterprise Purchasing "
+      },
+      {
+        "market_id": 710,
+        "market": " Simulation "
+      },
+      {
+        "market_id": 711,
+        "market": " Estimation and Quoting "
+      },
+      {
+        "market_id": 712,
+        "market": " Twin-Tip Skis "
+      },
+      {
+        "market_id": 713,
+        "market": " EBooks "
+      },
+      {
+        "market_id": 714,
+        "market": " Vending and Concessions "
+      },
+      {
+        "market_id": 715,
+        "market": " Lifestyle Products "
+      },
+      {
+        "market_id": 716,
+        "market": " Test and Measurement "
+      },
+      {
+        "market_id": 717,
+        "market": " University Students "
+      },
+      {
+        "market_id": 718,
+        "market": " Social Investing "
+      },
+      {
+        "market_id": 719,
+        "market": " Ventures for Good "
+      },
+      {
+        "market_id": 720,
+        "market": " Baby Boomers "
+      },
+      {
+        "market_id": 721,
+        "market": " Health Services Industry "
+      },
+      {
+        "market_id": 722,
+        "market": " Reading Apps "
+      },
+      {
+        "market_id": 723,
+        "market": " CAD "
+      },
+      {
+        "market_id": 724,
+        "market": " Fuels "
+      },
+      {
+        "market_id": 725,
+        "market": " Social Media Agent "
+      },
+      {
+        "market_id": 726,
+        "market": " Quantitative Marketing "
+      },
+      {
+        "market_id": 727,
+        "market": " Online Identity "
+      },
+      {
+        "market_id": 728,
+        "market": " College Campuses "
+      },
+      {
+        "market_id": 729,
+        "market": " Timeshares "
+      },
+      {
+        "market_id": 730,
+        "market": " Resorts "
+      },
+      {
+        "market_id": 731,
+        "market": " Multi-level Marketing "
+      },
+      {
+        "market_id": 732,
+        "market": " Video Editing "
+      },
+      {
+        "market_id": 733,
+        "market": " Group SMS "
+      },
+      {
+        "market_id": 734,
+        "market": " Service Industries "
+      },
+      {
+        "market_id": 735,
+        "market": " Wind "
+      },
+      {
+        "market_id": 736,
+        "market": " Clean Technology IT "
+      }
+    ],
+    "dim_country": [
+      {
+        "country_id": 1,
+        "country_code": "USA"
+      },
+      {
+        "country_id": 2,
+        "country_code": "EST"
+      },
+      {
+        "country_id": 3,
+        "country_code": "GBR"
+      },
+      {
+        "country_id": 4,
+        "country_code": "ARG"
+      },
+      {
+        "country_id": 5,
+        "country_code": "HKG"
+      },
+      {
+        "country_id": 6,
+        "country_code": "CHL"
+      },
+      {
+        "country_id": 7,
+        "country_code": "DEU"
+      },
+      {
+        "country_id": 8,
+        "country_code": "FRA"
+      },
+      {
+        "country_id": 9,
+        "country_code": "CHN"
+      },
+      {
+        "country_id": 10,
+        "country_code": "CAN"
+      },
+      {
+        "country_id": 11,
+        "country_code": "AUS"
+      },
+      {
+        "country_id": 12,
+        "country_code": "ROM"
+      },
+      {
+        "country_id": 13,
+        "country_code": "NLD"
+      },
+      {
+        "country_id": 14,
+        "country_code": "SWE"
+      },
+      {
+        "country_id": 15,
+        "country_code": "DNK"
+      },
+      {
+        "country_id": 16,
+        "country_code": "IND"
+      },
+      {
+        "country_id": 17,
+        "country_code": "SGP"
+      },
+      {
+        "country_id": 18,
+        "country_code": "IRL"
+      },
+      {
+        "country_id": 19,
+        "country_code": "ITA"
+      },
+      {
+        "country_id": 20,
+        "country_code": "ISR"
+      },
+      {
+        "country_id": 21,
+        "country_code": "ESP"
+      },
+      {
+        "country_id": 22,
+        "country_code": "THA"
+      },
+      {
+        "country_id": 23,
+        "country_code": "RUS"
+      },
+      {
+        "country_id": 24,
+        "country_code": "NZL"
+      },
+      {
+        "country_id": 25,
+        "country_code": "BEL"
+      },
+      {
+        "country_id": 26,
+        "country_code": "CZE"
+      },
+      {
+        "country_id": 27,
+        "country_code": "CHE"
+      },
+      {
+        "country_id": 28,
+        "country_code": "BRA"
+      },
+      {
+        "country_id": 29,
+        "country_code": "HUN"
+      },
+      {
+        "country_id": 30,
+        "country_code": "JPN"
+      },
+      {
+        "country_id": 31,
+        "country_code": "BWA"
+      },
+      {
+        "country_id": 32,
+        "country_code": "KOR"
+      },
+      {
+        "country_id": 33,
+        "country_code": "NGA"
+      },
+      {
+        "country_id": 34,
+        "country_code": "FIN"
+      },
+      {
+        "country_id": 35,
+        "country_code": "TUR"
+      },
+      {
+        "country_id": 36,
+        "country_code": "CRI"
+      },
+      {
+        "country_id": 37,
+        "country_code": "PRT"
+      },
+      {
+        "country_id": 38,
+        "country_code": "TWN"
+      },
+      {
+        "country_id": 39,
+        "country_code": "COL"
+      },
+      {
+        "country_id": 40,
+        "country_code": "NOR"
+      },
+      {
+        "country_id": 41,
+        "country_code": "UKR"
+      },
+      {
+        "country_id": 42,
+        "country_code": "LTU"
+      },
+      {
+        "country_id": 43,
+        "country_code": "ZAF"
+      },
+      {
+        "country_id": 44,
+        "country_code": "AUT"
+      },
+      {
+        "country_id": 45,
+        "country_code": "PHL"
+      },
+      {
+        "country_id": 46,
+        "country_code": "ISL"
+      },
+      {
+        "country_id": 47,
+        "country_code": "BGR"
+      },
+      {
+        "country_id": 48,
+        "country_code": "HRV"
+      },
+      {
+        "country_id": 49,
+        "country_code": "JOR"
+      },
+      {
+        "country_id": 50,
+        "country_code": "VNM"
+      },
+      {
+        "country_id": 51,
+        "country_code": "GHA"
+      },
+      {
+        "country_id": 52,
+        "country_code": "PER"
+      },
+      {
+        "country_id": 53,
+        "country_code": "POL"
+      },
+      {
+        "country_id": 54,
+        "country_code": "IDN"
+      },
+      {
+        "country_id": 55,
+        "country_code": "LVA"
+      },
+      {
+        "country_id": 56,
+        "country_code": "ALB"
+      },
+      {
+        "country_id": 57,
+        "country_code": "UGA"
+      },
+      {
+        "country_id": 58,
+        "country_code": "LBN"
+      },
+      {
+        "country_id": 59,
+        "country_code": "KHM"
+      },
+      {
+        "country_id": 60,
+        "country_code": "GRC"
+      },
+      {
+        "country_id": 61,
+        "country_code": "ARE"
+      },
+      {
+        "country_id": 62,
+        "country_code": "PAK"
+      },
+      {
+        "country_id": 63,
+        "country_code": "EGY"
+      },
+      {
+        "country_id": 64,
+        "country_code": "SVK"
+      },
+      {
+        "country_id": 65,
+        "country_code": "LUX"
+      },
+      {
+        "country_id": 66,
+        "country_code": "MYS"
+      },
+      {
+        "country_id": 67,
+        "country_code": "MEX"
+      },
+      {
+        "country_id": 68,
+        "country_code": "BHS"
+      },
+      {
+        "country_id": 69,
+        "country_code": "ARM"
+      },
+      {
+        "country_id": 70,
+        "country_code": "MDA"
+      },
+      {
+        "country_id": 71,
+        "country_code": "DZA"
+      },
+      {
+        "country_id": 72,
+        "country_code": "TUN"
+      },
+      {
+        "country_id": 73,
+        "country_code": "NIC"
+      },
+      {
+        "country_id": 74,
+        "country_code": "TZA"
+      },
+      {
+        "country_id": 75,
+        "country_code": "CYP"
+      },
+      {
+        "country_id": 76,
+        "country_code": "KEN"
+      },
+      {
+        "country_id": 77,
+        "country_code": "NPL"
+      },
+      {
+        "country_id": 78,
+        "country_code": "BHR"
+      },
+      {
+        "country_id": 79,
+        "country_code": "CMR"
+      },
+      {
+        "country_id": 80,
+        "country_code": "SRB"
+      },
+      {
+        "country_id": 81,
+        "country_code": "SAU"
+      },
+      {
+        "country_id": 82,
+        "country_code": "CYM"
+      },
+      {
+        "country_id": 83,
+        "country_code": "BRN"
+      },
+      {
+        "country_id": 84,
+        "country_code": "SLV"
+      },
+      {
+        "country_id": 85,
+        "country_code": "PAN"
+      },
+      {
+        "country_id": 86,
+        "country_code": "ECU"
+      },
+      {
+        "country_id": 87,
+        "country_code": "MLT"
+      },
+      {
+        "country_id": 88,
+        "country_code": "SVN"
+      },
+      {
+        "country_id": 89,
+        "country_code": "TTO"
+      },
+      {
+        "country_id": 90,
+        "country_code": "MMR"
+      },
+      {
+        "country_id": 91,
+        "country_code": "BGD"
+      },
+      {
+        "country_id": 92,
+        "country_code": "DOM"
+      },
+      {
+        "country_id": 93,
+        "country_code": "BMU"
+      },
+      {
+        "country_id": 94,
+        "country_code": "MAR"
+      },
+      {
+        "country_id": 95,
+        "country_code": "URY"
+      },
+      {
+        "country_id": 96,
+        "country_code": "LIE"
+      },
+      {
+        "country_id": 97,
+        "country_code": "GTM"
+      },
+      {
+        "country_id": 98,
+        "country_code": "AZE"
+      },
+      {
+        "country_id": 99,
+        "country_code": "MCO"
+      },
+      {
+        "country_id": 100,
+        "country_code": "ZWE"
+      },
+      {
+        "country_id": 101,
+        "country_code": "UZB"
+      },
+      {
+        "country_id": 102,
+        "country_code": "OMN"
+      },
+      {
+        "country_id": 103,
+        "country_code": "BLR"
+      },
+      {
+        "country_id": 104,
+        "country_code": "JAM"
+      },
+      {
+        "country_id": 105,
+        "country_code": "KWT"
+      },
+      {
+        "country_id": 106,
+        "country_code": "MUS"
+      },
+      {
+        "country_id": 107,
+        "country_code": "CIV"
+      },
+      {
+        "country_id": 108,
+        "country_code": "SOM"
+      },
+      {
+        "country_id": 109,
+        "country_code": "MKD"
+      },
+      {
+        "country_id": 110,
+        "country_code": "GIB"
+      },
+      {
+        "country_id": 111,
+        "country_code": "SYC"
+      },
+      {
+        "country_id": 112,
+        "country_code": "MAF"
+      },
+      {
+        "country_id": 113,
+        "country_code": "LAO"
+      }
+    ],
+    "dim_time": [
+      {
+        "year": 1990,
+        "time_id": 1,
+        "decade": 1990,
+        "era": "Pre-2000"
+      },
+      {
+        "year": 1991,
+        "time_id": 2,
+        "decade": 1990,
+        "era": "Pre-2000"
+      },
+      {
+        "year": 1992,
+        "time_id": 3,
+        "decade": 1990,
+        "era": "Pre-2000"
+      },
+      {
+        "year": 1993,
+        "time_id": 4,
+        "decade": 1990,
+        "era": "Pre-2000"
+      },
+      {
+        "year": 1994,
+        "time_id": 5,
+        "decade": 1990,
+        "era": "Pre-2000"
+      },
+      {
+        "year": 1995,
+        "time_id": 6,
+        "decade": 1990,
+        "era": "Pre-2000"
+      },
+      {
+        "year": 1996,
+        "time_id": 7,
+        "decade": 1990,
+        "era": "Pre-2000"
+      },
+      {
+        "year": 1997,
+        "time_id": 8,
+        "decade": 1990,
+        "era": "Pre-2000"
+      },
+      {
+        "year": 1998,
+        "time_id": 9,
+        "decade": 1990,
+        "era": "Pre-2000"
+      },
+      {
+        "year": 1999,
+        "time_id": 10,
+        "decade": 1990,
+        "era": "Pre-2000"
+      },
+      {
+        "year": 2000,
+        "time_id": 11,
+        "decade": 2000,
+        "era": "2000-2005"
+      },
+      {
+        "year": 2001,
+        "time_id": 12,
+        "decade": 2000,
+        "era": "2000-2005"
+      },
+      {
+        "year": 2002,
+        "time_id": 13,
+        "decade": 2000,
+        "era": "2000-2005"
+      },
+      {
+        "year": 2003,
+        "time_id": 14,
+        "decade": 2000,
+        "era": "2000-2005"
+      },
+      {
+        "year": 2004,
+        "time_id": 15,
+        "decade": 2000,
+        "era": "2000-2005"
+      },
+      {
+        "year": 2005,
+        "time_id": 16,
+        "decade": 2000,
+        "era": "2005-2010"
+      },
+      {
+        "year": 2006,
+        "time_id": 17,
+        "decade": 2000,
+        "era": "2005-2010"
+      },
+      {
+        "year": 2007,
+        "time_id": 18,
+        "decade": 2000,
+        "era": "2005-2010"
+      },
+      {
+        "year": 2008,
+        "time_id": 19,
+        "decade": 2000,
+        "era": "2005-2010"
+      },
+      {
+        "year": 2009,
+        "time_id": 20,
+        "decade": 2000,
+        "era": "2005-2010"
+      },
+      {
+        "year": 2010,
+        "time_id": 21,
+        "decade": 2010,
+        "era": "2010+"
+      },
+      {
+        "year": 2011,
+        "time_id": 22,
+        "decade": 2010,
+        "era": "2010+"
+      },
+      {
+        "year": 2012,
+        "time_id": 23,
+        "decade": 2010,
+        "era": "2010+"
+      },
+      {
+        "year": 2013,
+        "time_id": 24,
+        "decade": 2010,
+        "era": "2010+"
+      },
+      {
+        "year": 2014,
+        "time_id": 25,
+        "decade": 2010,
+        "era": "2010+"
+      }
+    ],
+    "dim_stage": [
+      {
+        "stage_id": 1,
+        "stage_name": "Seed",
+        "stage_order": 1
+      },
+      {
+        "stage_id": 2,
+        "stage_name": "Angel",
+        "stage_order": 2
+      },
+      {
+        "stage_id": 3,
+        "stage_name": "Venture",
+        "stage_order": 3
+      },
+      {
+        "stage_id": 4,
+        "stage_name": "Round A",
+        "stage_order": 4
+      },
+      {
+        "stage_id": 5,
+        "stage_name": "Round B",
+        "stage_order": 5
+      },
+      {
+        "stage_id": 6,
+        "stage_name": "Round C",
+        "stage_order": 6
+      },
+      {
+        "stage_id": 7,
+        "stage_name": "Round D",
+        "stage_order": 7
+      },
+      {
+        "stage_id": 8,
+        "stage_name": "Round E",
+        "stage_order": 8
+      },
+      {
+        "stage_id": 9,
+        "stage_name": "Round F",
+        "stage_order": 9
+      },
+      {
+        "stage_id": 10,
+        "stage_name": "Round G",
+        "stage_order": 10
+      },
+      {
+        "stage_id": 11,
+        "stage_name": "Round H",
+        "stage_order": 11
+      }
+    ]
+  },
+  "fact_table": {
+    "name": "fact_startup",
+    "rows": 40477,
+    "measures": [
+      "funding_total_usd",
+      "funding_rounds",
+      "seed",
+      "venture",
+      "angel",
+      "round_A",
+      "round_B",
+      "round_C",
+      "round_D",
+      "round_E",
+      "round_F"
+    ],
+    "foreign_keys": [
+      "market_id",
+      "country_id",
+      "time_id"
+    ]
+  },
+  "aggregates": {
+    "market_year": {
+      "rows": 585,
+      "dimensions": [
+        "market",
+        "year"
+      ]
+    },
+    "country_stage": {
+      "rows": 125,
+      "dimensions": [
+        "country",
+        "stage"
+      ]
+    },
+    "market_country": {
+      "rows": 427,
+      "dimensions": [
+        "market",
+        "country"
+      ]
+    }
+  }
+}

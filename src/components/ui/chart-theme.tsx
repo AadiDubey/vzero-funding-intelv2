@@ -3,7 +3,7 @@
 import { formatCurrency, formatNumber } from "@/lib/data";
 
 /*
- * CDS palette — monochromatic + surgical teal.
+ * CDS palette: monochromatic + surgical teal.
  * No rainbow. Cluster differentiation through opacity and value shifts.
  */
 export const CHART_COLORS = {
@@ -24,7 +24,7 @@ export const STATUS_COLORS: Record<string, string> = {
   closed: "#525252",
 };
 
-/* Monochromatic cluster palette — teal at varying opacity + white/gray */
+/* Monochromatic cluster palette: teal at varying opacity + white/gray */
 export const CLUSTER_COLORS = [
   "#1D9E75",
   "rgba(29, 158, 117, 0.55)",

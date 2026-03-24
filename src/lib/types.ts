@@ -104,7 +104,7 @@ export interface AssociationRule {
   lift: number;
 }
 
-// Dashboard aggregate — everything the frontend needs
+// Dashboard aggregate: everything the frontend needs
 export interface DashboardData {
   overview: OverviewStats;
   by_market: MarketData[];

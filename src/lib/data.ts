@@ -1,4 +1,4 @@
-// Data loader — imports precomputed JSON from the Python pipeline
+// Data loader: imports precomputed JSON from the Python pipeline
 // These files live in src/data/ after running the notebook
 
 import type {

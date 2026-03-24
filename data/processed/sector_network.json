@@ -1,0 +1,1431 @@
+{
+  "nodes": [
+    {
+      "id": "Software",
+      "count": 6302
+    },
+    {
+      "id": "Mobile",
+      "count": 3848
+    },
+    {
+      "id": "Biotechnology",
+      "count": 3760
+    },
+    {
+      "id": "E-Commerce",
+      "count": 2810
+    },
+    {
+      "id": "Curated Web",
+      "count": 2506
+    },
+    {
+      "id": "Enterprise Software",
+      "count": 2082
+    },
+    {
+      "id": "Social Media",
+      "count": 2074
+    },
+    {
+      "id": "Advertising",
+      "count": 1905
+    },
+    {
+      "id": "Games",
+      "count": 1741
+    },
+    {
+      "id": "Health Care",
+      "count": 1440
+    },
+    {
+      "id": "Finance",
+      "count": 1353
+    },
+    {
+      "id": "Analytics",
+      "count": 1282
+    },
+    {
+      "id": "Hardware + Software",
+      "count": 1266
+    },
+    {
+      "id": "Clean Technology",
+      "count": 1262
+    },
+    {
+      "id": "Health and Wellness",
+      "count": 1253
+    },
+    {
+      "id": "Education",
+      "count": 1237
+    },
+    {
+      "id": "SaaS",
+      "count": 1100
+    },
+    {
+      "id": "Internet",
+      "count": 808
+    },
+    {
+      "id": "Manufacturing",
+      "count": 775
+    },
+    {
+      "id": "Security",
+      "count": 775
+    },
+    {
+      "id": "Apps",
+      "count": 755
+    },
+    {
+      "id": "Video",
+      "count": 713
+    },
+    {
+      "id": "Fashion",
+      "count": 655
+    },
+    {
+      "id": "Search",
+      "count": 639
+    },
+    {
+      "id": "Consulting",
+      "count": 630
+    },
+    {
+      "id": "Web Hosting",
+      "count": 616
+    },
+    {
+      "id": "Cloud Computing",
+      "count": 607
+    },
+    {
+      "id": "Networking",
+      "count": 606
+    },
+    {
+      "id": "Hospitality",
+      "count": 604
+    },
+    {
+      "id": "Travel",
+      "count": 601
+    },
+    {
+      "id": "Technology",
+      "count": 598
+    },
+    {
+      "id": "News",
+      "count": 595
+    },
+    {
+      "id": "Music",
+      "count": 564
+    },
+    {
+      "id": "Social Network Media",
+      "count": 551
+    },
+    {
+      "id": "Entertainment",
+      "count": 545
+    },
+    {
+      "id": "Sales and Marketing",
+      "count": 537
+    },
+    {
+      "id": "Real Estate",
+      "count": 530
+    },
+    {
+      "id": "Semiconductors",
+      "count": 526
+    },
+    {
+      "id": "Marketplaces",
+      "count": 512
+    },
+    {
+      "id": "Big Data",
+      "count": 508
+    },
+    {
+      "id": "Messaging",
+      "count": 501
+    },
+    {
+      "id": "Sports",
+      "count": 478
+    },
+    {
+      "id": "Media",
+      "count": 453
+    },
+    {
+      "id": "Photography",
+      "count": 453
+    },
+    {
+      "id": "iPhone",
+      "count": 452
+    },
+    {
+      "id": "Medical",
+      "count": 438
+    },
+    {
+      "id": "Android",
+      "count": 427
+    },
+    {
+      "id": "Startups",
+      "count": 417
+    },
+    {
+      "id": "Web Development",
+      "count": 394
+    },
+    {
+      "id": "Retail",
+      "count": 361
+    }
+  ],
+  "edges": [
+    {
+      "source": "SaaS",
+      "target": "Software",
+      "weight": 442
+    },
+    {
+      "source": "Apps",
+      "target": "Mobile",
+      "weight": 417
+    },
+    {
+      "source": "Mobile",
+      "target": "Software",
+      "weight": 356
+    },
+    {
+      "source": "Mobile",
+      "target": "Social Media",
+      "weight": 332
+    },
+    {
+      "source": "Mobile",
+      "target": "iPhone",
+      "weight": 328
+    },
+    {
+      "source": "Android",
+      "target": "Mobile",
+      "weight": 316
+    },
+    {
+      "source": "Advertising",
+      "target": "Mobile",
+      "weight": 277
+    },
+    {
+      "source": "Entertainment",
+      "target": "Games",
+      "weight": 266
+    },
+    {
+      "source": "Enterprise Software",
+      "target": "SaaS",
+      "weight": 261
+    },
+    {
+      "source": "E-Commerce",
+      "target": "Fashion",
+      "weight": 260
+    },
+    {
+      "source": "Curated Web",
+      "target": "Social Media",
+      "weight": 247
+    },
+    {
+      "source": "Android",
+      "target": "iPhone",
+      "weight": 226
+    },
+    {
+      "source": "Analytics",
+      "target": "Big Data",
+      "weight": 225
+    },
+    {
+      "source": "Cloud Computing",
+      "target": "Software",
+      "weight": 218
+    },
+    {
+      "source": "Enterprise Software",
+      "target": "Software",
+      "weight": 215
+    },
+    {
+      "source": "Advertising",
+      "target": "Social Media",
+      "weight": 204
+    },
+    {
+      "source": "Cloud Computing",
+      "target": "Enterprise Software",
+      "weight": 204
+    },
+    {
+      "source": "Social Media",
+      "target": "Social Network Media",
+      "weight": 203
+    },
+    {
+      "source": "Games",
+      "target": "Mobile",
+      "weight": 200
+    },
+    {
+      "source": "Advertising",
+      "target": "Sales and Marketing",
+      "weight": 193
+    },
+    {
+      "source": "Health Care",
+      "target": "Health and Wellness",
+      "weight": 179
+    },
+    {
+      "source": "Social Media",
+      "target": "Software",
+      "weight": 177
+    },
+    {
+      "source": "Biotechnology",
+      "target": "Health Care",
+      "weight": 175
+    },
+    {
+      "source": "Networking",
+      "target": "Social Media",
+      "weight": 173
+    },
+    {
+      "source": "E-Commerce",
+      "target": "Marketplaces",
+      "weight": 171
+    },
+    {
+      "source": "Analytics",
+      "target": "Software",
+      "weight": 171
+    },
+    {
+      "source": "E-Commerce",
+      "target": "Retail",
+      "weight": 166
+    },
+    {
+      "source": "Cloud Computing",
+      "target": "SaaS",
+      "weight": 158
+    },
+    {
+      "source": "Media",
+      "target": "News",
+      "weight": 156
+    },
+    {
+      "source": "Software",
+      "target": "Web Development",
+      "weight": 153
+    },
+    {
+      "source": "Internet",
+      "target": "Mobile",
+      "weight": 151
+    },
+    {
+      "source": "Apps",
+      "target": "Software",
+      "weight": 150
+    },
+    {
+      "source": "E-Commerce",
+      "target": "Mobile",
+      "weight": 146
+    },
+    {
+      "source": "Android",
+      "target": "Apps",
+      "weight": 141
+    },
+    {
+      "source": "Mobile",
+      "target": "SaaS",
+      "weight": 139
+    },
+    {
+      "source": "Apps",
+      "target": "iPhone",
+      "weight": 137
+    },
+    {
+      "source": "Internet",
+      "target": "Software",
+      "weight": 135
+    },
+    {
+      "source": "Software",
+      "target": "Technology",
+      "weight": 131
+    },
+    {
+      "source": "Sales and Marketing",
+      "target": "Software",
+      "weight": 129
+    },
+    {
+      "source": "Curated Web",
+      "target": "Mobile",
+      "weight": 126
+    },
+    {
+      "source": "Analytics",
+      "target": "SaaS",
+      "weight": 126
+    },
+    {
+      "source": "E-Commerce",
+      "target": "Software",
+      "weight": 124
+    },
+    {
+      "source": "Advertising",
+      "target": "Software",
+      "weight": 124
+    },
+    {
+      "source": "Games",
+      "target": "Video",
+      "weight": 124
+    },
+    {
+      "source": "Messaging",
+      "target": "Mobile",
+      "weight": 124
+    },
+    {
+      "source": "Enterprise Software",
+      "target": "Mobile",
+      "weight": 123
+    },
+    {
+      "source": "Finance",
+      "target": "Software",
+      "weight": 122
+    },
+    {
+      "source": "E-Commerce",
+      "target": "Social Media",
+      "weight": 121
+    },
+    {
+      "source": "Sales and Marketing",
+      "target": "Social Media",
+      "weight": 120
+    },
+    {
+      "source": "Photography",
+      "target": "Video",
+      "weight": 117
+    },
+    {
+      "source": "Mobile",
+      "target": "Video",
+      "weight": 115
+    },
+    {
+      "source": "Curated Web",
+      "target": "Internet",
+      "weight": 113
+    },
+    {
+      "source": "Advertising",
+      "target": "Analytics",
+      "weight": 113
+    },
+    {
+      "source": "Health Care",
+      "target": "Medical",
+      "weight": 113
+    },
+    {
+      "source": "Analytics",
+      "target": "Social Media",
+      "weight": 113
+    },
+    {
+      "source": "Advertising",
+      "target": "Video",
+      "weight": 112
+    },
+    {
+      "source": "Games",
+      "target": "Social Media",
+      "weight": 112
+    },
+    {
+      "source": "Big Data",
+      "target": "Software",
+      "weight": 111
+    },
+    {
+      "source": "Mobile",
+      "target": "Networking",
+      "weight": 110
+    },
+    {
+      "source": "Mobile",
+      "target": "Sales and Marketing",
+      "weight": 109
+    },
+    {
+      "source": "Curated Web",
+      "target": "E-Commerce",
+      "weight": 106
+    },
+    {
+      "source": "Advertising",
+      "target": "Media",
+      "weight": 104
+    },
+    {
+      "source": "Advertising",
+      "target": "E-Commerce",
+      "weight": 102
+    },
+    {
+      "source": "Analytics",
+      "target": "Mobile",
+      "weight": 100
+    },
+    {
+      "source": "Apps",
+      "target": "Social Media",
+      "weight": 100
+    },
+    {
+      "source": "E-Commerce",
+      "target": "Internet",
+      "weight": 100
+    },
+    {
+      "source": "Security",
+      "target": "Software",
+      "weight": 98
+    },
+    {
+      "source": "Mobile",
+      "target": "Social Network Media",
+      "weight": 97
+    },
+    {
+      "source": "Mobile",
+      "target": "Technology",
+      "weight": 96
+    },
+    {
+      "source": "Networking",
+      "target": "Software",
+      "weight": 95
+    },
+    {
+      "source": "Mobile",
+      "target": "Web Development",
+      "weight": 94
+    },
+    {
+      "source": "Cloud Computing",
+      "target": "Mobile",
+      "weight": 93
+    },
+    {
+      "source": "Education",
+      "target": "Software",
+      "weight": 92
+    },
+    {
+      "source": "Social Media",
+      "target": "Video",
+      "weight": 90
+    },
+    {
+      "source": "Internet",
+      "target": "Social Media",
+      "weight": 90
+    },
+    {
+      "source": "Software",
+      "target": "Video",
+      "weight": 88
+    },
+    {
+      "source": "Android",
+      "target": "Software",
+      "weight": 86
+    },
+    {
+      "source": "E-Commerce",
+      "target": "SaaS",
+      "weight": 85
+    },
+    {
+      "source": "Mobile",
+      "target": "Photography",
+      "weight": 85
+    },
+    {
+      "source": "Curated Web",
+      "target": "Social Network Media",
+      "weight": 85
+    },
+    {
+      "source": "Networking",
+      "target": "Web Hosting",
+      "weight": 83
+    },
+    {
+      "source": "Mobile",
+      "target": "Music",
+      "weight": 81
+    },
+    {
+      "source": "Finance",
+      "target": "Mobile",
+      "weight": 81
+    },
+    {
+      "source": "Software",
+      "target": "iPhone",
+      "weight": 80
+    },
+    {
+      "source": "Analytics",
+      "target": "Sales and Marketing",
+      "weight": 79
+    },
+    {
+      "source": "SaaS",
+      "target": "Sales and Marketing",
+      "weight": 77
+    },
+    {
+      "source": "Media",
+      "target": "Social Media",
+      "weight": 77
+    },
+    {
+      "source": "Search",
+      "target": "Social Media",
+      "weight": 76
+    },
+    {
+      "source": "Health and Wellness",
+      "target": "Medical",
+      "weight": 76
+    },
+    {
+      "source": "Biotechnology",
+      "target": "Medical",
+      "weight": 76
+    },
+    {
+      "source": "Media",
+      "target": "Video",
+      "weight": 76
+    },
+    {
+      "source": "Entertainment",
+      "target": "Mobile",
+      "weight": 75
+    },
+    {
+      "source": "Games",
+      "target": "Music",
+      "weight": 75
+    },
+    {
+      "source": "Social Media",
+      "target": "iPhone",
+      "weight": 75
+    },
+    {
+      "source": "Advertising",
+      "target": "Internet",
+      "weight": 74
+    },
+    {
+      "source": "SaaS",
+      "target": "Social Media",
+      "weight": 74
+    },
+    {
+      "source": "Curated Web",
+      "target": "Finance",
+      "weight": 74
+    },
+    {
+      "source": "Entertainment",
+      "target": "Social Media",
+      "weight": 73
+    },
+    {
+      "source": "Analytics",
+      "target": "Enterprise Software",
+      "weight": 72
+    },
+    {
+      "source": "Mobile",
+      "target": "Sports",
+      "weight": 72
+    },
+    {
+      "source": "News",
+      "target": "Social Media",
+      "weight": 71
+    },
+    {
+      "source": "Music",
+      "target": "Social Media",
+      "weight": 71
+    },
+    {
+      "source": "Big Data",
+      "target": "Mobile",
+      "weight": 70
+    },
+    {
+      "source": "Curated Web",
+      "target": "Video",
+      "weight": 70
+    },
+    {
+      "source": "Entertainment",
+      "target": "Music",
+      "weight": 70
+    },
+    {
+      "source": "Enterprise Software",
+      "target": "Social Media",
+      "weight": 69
+    },
+    {
+      "source": "Mobile",
+      "target": "Startups",
+      "weight": 68
+    },
+    {
+      "source": "Advertising",
+      "target": "SaaS",
+      "weight": 67
+    },
+    {
+      "source": "Curated Web",
+      "target": "Marketplaces",
+      "weight": 67
+    },
+    {
+      "source": "Games",
+      "target": "Software",
+      "weight": 66
+    },
+    {
+      "source": "Photography",
+      "target": "Social Media",
+      "weight": 65
+    },
+    {
+      "source": "Curated Web",
+      "target": "Networking",
+      "weight": 65
+    },
+    {
+      "source": "Entertainment",
+      "target": "Video",
+      "weight": 64
+    },
+    {
+      "source": "Apps",
+      "target": "Games",
+      "weight": 64
+    },
+    {
+      "source": "Curated Web",
+      "target": "Search",
+      "weight": 63
+    },
+    {
+      "source": "E-Commerce",
+      "target": "Sales and Marketing",
+      "weight": 63
+    },
+    {
+      "source": "Messaging",
+      "target": "Social Media",
+      "weight": 63
+    },
+    {
+      "source": "Cloud Computing",
+      "target": "Web Hosting",
+      "weight": 63
+    },
+    {
+      "source": "Marketplaces",
+      "target": "Mobile",
+      "weight": 63
+    },
+    {
+      "source": "Mobile",
+      "target": "Search",
+      "weight": 63
+    },
+    {
+      "source": "Education",
+      "target": "Mobile",
+      "weight": 62
+    },
+    {
+      "source": "Social Media",
+      "target": "Sports",
+      "weight": 61
+    },
+    {
+      "source": "Fashion",
+      "target": "Retail",
+      "weight": 61
+    },
+    {
+      "source": "Search",
+      "target": "Software",
+      "weight": 61
+    },
+    {
+      "source": "Games",
+      "target": "iPhone",
+      "weight": 61
+    },
+    {
+      "source": "Big Data",
+      "target": "SaaS",
+      "weight": 60
+    },
+    {
+      "source": "Big Data",
+      "target": "Enterprise Software",
+      "weight": 59
+    },
+    {
+      "source": "Health and Wellness",
+      "target": "Mobile",
+      "weight": 59
+    },
+    {
+      "source": "Media",
+      "target": "Mobile",
+      "weight": 59
+    },
+    {
+      "source": "Advertising",
+      "target": "Search",
+      "weight": 59
+    },
+    {
+      "source": "Enterprise Software",
+      "target": "Web Development",
+      "weight": 59
+    },
+    {
+      "source": "Curated Web",
+      "target": "Software",
+      "weight": 58
+    },
+    {
+      "source": "Media",
+      "target": "Software",
+      "weight": 58
+    },
+    {
+      "source": "Advertising",
+      "target": "Curated Web",
+      "weight": 57
+    },
+    {
+      "source": "Curated Web",
+      "target": "Travel",
+      "weight": 56
+    },
+    {
+      "source": "Mobile",
+      "target": "Retail",
+      "weight": 56
+    },
+    {
+      "source": "Software",
+      "target": "Startups",
+      "weight": 56
+    },
+    {
+      "source": "News",
+      "target": "Video",
+      "weight": 55
+    },
+    {
+      "source": "Curated Web",
+      "target": "Education",
+      "weight": 55
+    },
+    {
+      "source": "Curated Web",
+      "target": "Photography",
+      "weight": 55
+    },
+    {
+      "source": "Mobile",
+      "target": "Security",
+      "weight": 55
+    },
+    {
+      "source": "Music",
+      "target": "Video",
+      "weight": 55
+    },
+    {
+      "source": "Hardware + Software",
+      "target": "Mobile",
+      "weight": 55
+    },
+    {
+      "source": "Enterprise Software",
+      "target": "Finance",
+      "weight": 55
+    },
+    {
+      "source": "Mobile",
+      "target": "Travel",
+      "weight": 54
+    },
+    {
+      "source": "Analytics",
+      "target": "E-Commerce",
+      "weight": 53
+    },
+    {
+      "source": "Curated Web",
+      "target": "Music",
+      "weight": 53
+    },
+    {
+      "source": "E-Commerce",
+      "target": "Finance",
+      "weight": 52
+    },
+    {
+      "source": "Social Network Media",
+      "target": "Software",
+      "weight": 51
+    },
+    {
+      "source": "Startups",
+      "target": "Technology",
+      "weight": 51
+    },
+    {
+      "source": "Health Care",
+      "target": "Software",
+      "weight": 50
+    },
+    {
+      "source": "E-Commerce",
+      "target": "Enterprise Software",
+      "weight": 50
+    },
+    {
+      "source": "Advertising",
+      "target": "Big Data",
+      "weight": 50
+    },
+    {
+      "source": "Advertising",
+      "target": "Technology",
+      "weight": 50
+    },
+    {
+      "source": "E-Commerce",
+      "target": "Travel",
+      "weight": 49
+    },
+    {
+      "source": "Social Media",
+      "target": "Travel",
+      "weight": 49
+    },
+    {
+      "source": "SaaS",
+      "target": "Web Development",
+      "weight": 49
+    },
+    {
+      "source": "Hospitality",
+      "target": "Mobile",
+      "weight": 49
+    },
+    {
+      "source": "Android",
+      "target": "Social Media",
+      "weight": 49
+    },
+    {
+      "source": "Advertising",
+      "target": "Games",
+      "weight": 49
+    },
+    {
+      "source": "Education",
+      "target": "Games",
+      "weight": 48
+    },
+    {
+      "source": "Biotechnology",
+      "target": "Health and Wellness",
+      "weight": 48
+    },
+    {
+      "source": "Analytics",
+      "target": "Finance",
+      "weight": 48
+    },
+    {
+      "source": "Enterprise Software",
+      "target": "Sales and Marketing",
+      "weight": 48
+    },
+    {
+      "source": "Android",
+      "target": "Games",
+      "weight": 48
+    },
+    {
+      "source": "Internet",
+      "target": "Sales and Marketing",
+      "weight": 47
+    },
+    {
+      "source": "Apps",
+      "target": "Internet",
+      "weight": 47
+    },
+    {
+      "source": "Health and Wellness",
+      "target": "Software",
+      "weight": 47
+    },
+    {
+      "source": "E-Commerce",
+      "target": "Technology",
+      "weight": 47
+    },
+    {
+      "source": "Advertising",
+      "target": "Apps",
+      "weight": 47
+    },
+    {
+      "source": "Finance",
+      "target": "Startups",
+      "weight": 47
+    },
+    {
+      "source": "Games",
+      "target": "Social Network Media",
+      "weight": 46
+    },
+    {
+      "source": "Enterprise Software",
+      "target": "Networking",
+      "weight": 46
+    },
+    {
+      "source": "Cloud Computing",
+      "target": "Web Development",
+      "weight": 44
+    },
+    {
+      "source": "Fashion",
+      "target": "Social Media",
+      "weight": 44
+    },
+    {
+      "source": "Social Media",
+      "target": "Technology",
+      "weight": 44
+    },
+    {
+      "source": "Social Media",
+      "target": "Startups",
+      "weight": 44
+    },
+    {
+      "source": "E-Commerce",
+      "target": "Startups",
+      "weight": 44
+    },
+    {
+      "source": "Games",
+      "target": "Sports",
+      "weight": 44
+    },
+    {
+      "source": "Retail",
+      "target": "Software",
+      "weight": 43
+    },
+    {
+      "source": "Finance",
+      "target": "Social Media",
+      "weight": 43
+    },
+    {
+      "source": "Big Data",
+      "target": "Cloud Computing",
+      "weight": 43
+    },
+    {
+      "source": "Internet",
+      "target": "SaaS",
+      "weight": 43
+    },
+    {
+      "source": "Enterprise Software",
+      "target": "Internet",
+      "weight": 43
+    },
+    {
+      "source": "Entertainment",
+      "target": "Software",
+      "weight": 42
+    },
+    {
+      "source": "Education",
+      "target": "Internet",
+      "weight": 42
+    },
+    {
+      "source": "Internet",
+      "target": "Technology",
+      "weight": 42
+    },
+    {
+      "source": "Internet",
+      "target": "Video",
+      "weight": 42
+    },
+    {
+      "source": "Networking",
+      "target": "Social Network Media",
+      "weight": 42
+    },
+    {
+      "source": "E-Commerce",
+      "target": "Search",
+      "weight": 42
+    },
+    {
+      "source": "Internet",
+      "target": "Startups",
+      "weight": 41
+    },
+    {
+      "source": "Cloud Computing",
+      "target": "Security",
+      "weight": 41
+    },
+    {
+      "source": "Enterprise Software",
+      "target": "Security",
+      "weight": 41
+    },
+    {
+      "source": "Consulting",
+      "target": "Software",
+      "weight": 41
+    },
+    {
+      "source": "Finance",
+      "target": "SaaS",
+      "weight": 41
+    },
+    {
+      "source": "Big Data",
+      "target": "Social Media",
+      "weight": 41
+    },
+    {
+      "source": "Internet",
+      "target": "Search",
+      "weight": 41
+    },
+    {
+      "source": "Analytics",
+      "target": "Cloud Computing",
+      "weight": 40
+    },
+    {
+      "source": "Internet",
+      "target": "Marketplaces",
+      "weight": 40
+    },
+    {
+      "source": "Curated Web",
+      "target": "Startups",
+      "weight": 40
+    },
+    {
+      "source": "Music",
+      "target": "Software",
+      "weight": 40
+    },
+    {
+      "source": "Curated Web",
+      "target": "Sales and Marketing",
+      "weight": 40
+    },
+    {
+      "source": "Games",
+      "target": "Internet",
+      "weight": 39
+    },
+    {
+      "source": "Education",
+      "target": "Technology",
+      "weight": 39
+    },
+    {
+      "source": "Mobile",
+      "target": "News",
+      "weight": 39
+    },
+    {
+      "source": "Fashion",
+      "target": "Mobile",
+      "weight": 39
+    },
+    {
+      "source": "Entertainment",
+      "target": "Media",
+      "weight": 39
+    },
+    {
+      "source": "Apps",
+      "target": "Education",
+      "weight": 38
+    },
+    {
+      "source": "Education",
+      "target": "Video",
+      "weight": 38
+    },
+    {
+      "source": "Health Care",
+      "target": "Mobile",
+      "weight": 38
+    },
+    {
+      "source": "Curated Web",
+      "target": "Media",
+      "weight": 38
+    },
+    {
+      "source": "Advertising",
+      "target": "Enterprise Software",
+      "weight": 37
+    },
+    {
+      "source": "Marketplaces",
+      "target": "Social Media",
+      "weight": 37
+    },
+    {
+      "source": "Apps",
+      "target": "SaaS",
+      "weight": 37
+    },
+    {
+      "source": "Fashion",
+      "target": "Marketplaces",
+      "weight": 37
+    },
+    {
+      "source": "Finance",
+      "target": "Internet",
+      "weight": 36
+    },
+    {
+      "source": "Curated Web",
+      "target": "News",
+      "weight": 36
+    },
+    {
+      "source": "Big Data",
+      "target": "E-Commerce",
+      "weight": 36
+    },
+    {
+      "source": "Curated Web",
+      "target": "Web Development",
+      "weight": 36
+    },
+    {
+      "source": "Advertising",
+      "target": "Web Development",
+      "weight": 36
+    },
+    {
+      "source": "Analytics",
+      "target": "Search",
+      "weight": 36
+    },
+    {
+      "source": "Advertising",
+      "target": "Startups",
+      "weight": 36
+    },
+    {
+      "source": "Enterprise Software",
+      "target": "Video",
+      "weight": 36
+    },
+    {
+      "source": "News",
+      "target": "Software",
+      "weight": 36
+    },
+    {
+      "source": "E-Commerce",
+      "target": "Web Development",
+      "weight": 36
+    },
+    {
+      "source": "Apps",
+      "target": "Curated Web",
+      "weight": 36
+    },
+    {
+      "source": "Marketplaces",
+      "target": "Software",
+      "weight": 36
+    },
+    {
+      "source": "Software",
+      "target": "Web Hosting",
+      "weight": 35
+    },
+    {
+      "source": "Cloud Computing",
+      "target": "Internet",
+      "weight": 35
+    },
+    {
+      "source": "Apps",
+      "target": "Cloud Computing",
+      "weight": 35
+    },
+    {
+      "source": "Internet",
+      "target": "Networking",
+      "weight": 35
+    },
+    {
+      "source": "Analytics",
+      "target": "Retail",
+      "weight": 35
+    },
+    {
+      "source": "Curated Web",
+      "target": "SaaS",
+      "weight": 35
+    },
+    {
+      "source": "Apps",
+      "target": "Social Network Media",
+      "weight": 35
+    },
+    {
+      "source": "Apps",
+      "target": "Web Development",
+      "weight": 34
+    },
+    {
+      "source": "Curated Web",
+      "target": "Entertainment",
+      "weight": 34
+    },
+    {
+      "source": "Advertising",
+      "target": "News",
+      "weight": 34
+    },
+    {
+      "source": "Apps",
+      "target": "Enterprise Software",
+      "weight": 34
+    },
+    {
+      "source": "Hospitality",
+      "target": "Travel",
+      "weight": 34
+    },
+    {
+      "source": "Curated Web",
+      "target": "Sports",
+      "weight": 34
+    },
+    {
+      "source": "Entertainment",
+      "target": "Sports",
+      "weight": 33
+    },
+    {
+      "source": "Internet",
+      "target": "Social Network Media",
+      "weight": 33
+    },
+    {
+      "source": "Music",
+      "target": "Social Network Media",
+      "weight": 33
+    },
+    {
+      "source": "Cloud Computing",
+      "target": "Networking",
+      "weight": 33
+    },
+    {
+      "source": "Apps",
+      "target": "Entertainment",
+      "weight": 33
+    }
+  ]
+}

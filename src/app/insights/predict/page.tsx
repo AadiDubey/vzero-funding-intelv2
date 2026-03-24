@@ -31,7 +31,7 @@ export default function PredictPage() {
     <div>
       <Section title="Startup Success Prediction" subtitle="Will your startup get acquired or close? Seven classification models trained on 5,500 startup outcomes.">
         <p className="max-w-3xl text-sm font-light leading-relaxed text-surface-400 mb-10">
-          Select a market, country, funding range, and number of rounds below. The model returns the predicted probability of acquisition based on historical patterns from the Crunchbase dataset. This is not financial advice — it&apos;s a statistical lookup based on what happened to similar companies.
+          Select a market, country, funding range, and number of rounds below. The model returns the predicted probability of acquisition based on historical patterns from the Crunchbase dataset. This is not financial advice: it&apos;s a statistical lookup based on what happened to similar companies.
         </p>
         <div className="grid gap-6 lg:grid-cols-2">
           {/* Form */}
@@ -93,7 +93,7 @@ export default function PredictPage() {
         </div>
       </Section>
 
-      <Section title="Model Performance Comparison" subtitle="5-fold cross-validated metrics — seven models from linear to ensemble to instance-based">
+      <Section title="Model Performance Comparison" subtitle="5-fold cross-validated metrics: seven models from linear to ensemble to instance-based">
         <SortableTable
           data={models}
           defaultSortKey="f1"
@@ -123,7 +123,7 @@ export default function PredictPage() {
                 <CartesianGrid strokeDasharray="3 3" stroke={CHART_COLORS.grid} horizontal={false} />
                 <XAxis type="number" tick={{ fill: CHART_COLORS.text, fontSize: 11 }} axisLine={{ stroke: CHART_COLORS.grid }} tickLine={false} />
                 <YAxis type="category" dataKey="label" tick={{ fill: CHART_COLORS.text, fontSize: 11 }} width={160} axisLine={false} tickLine={false} />
-                <Tooltip content={<ChartTooltip />} />
+                <Tooltip content={<ChartTooltip />} cursor={{ fill: "rgba(250,250,250,0.03)" }} />
                 <Bar dataKey="importance" fill={CHART_COLORS.brand} name="Importance" radius={[0, 4, 4, 0]} />
               </BarChart>
             </ResponsiveContainer>
@@ -134,7 +134,7 @@ export default function PredictPage() {
       <Section title="How This Works">
         <div className="max-w-3xl space-y-4 text-sm font-light leading-relaxed text-[#888]">
           <p>The prediction is a pre-computed lookup. We trained seven classifiers on ~5,500 startups that had a definitive outcome (acquired or closed), then selected the best performer by F1 score to generate predictions for every valid combination of market, country, funding bucket, and round count.</p>
-          <p><strong className="font-medium text-surface-50">Why these seven models?</strong> They cover every major paradigm in machine learning. <strong className="font-medium text-surface-50">Logistic Regression</strong> is the linear baseline — interpretable coefficients, calibrated probabilities. <strong className="font-medium text-surface-50">Decision Tree</strong> is a single tree — pure interpretability, shows what splits matter. <strong className="font-medium text-surface-50">Random Forest</strong> averages many trees to reduce variance. <strong className="font-medium text-surface-50">XGBoost</strong> builds trees sequentially, correcting errors — current SOTA for tabular data. <strong className="font-medium text-surface-50">SVM (RBF)</strong> finds a non-linear boundary in kernel space — different inductive bias from trees. <strong className="font-medium text-surface-50">K-Nearest Neighbors</strong> is instance-based — no model at all, just similarity lookup. <strong className="font-medium text-surface-50">Gaussian Naive Bayes</strong> is probabilistic — fast, assumes feature independence, useful as a calibrated baseline.</p>
+          <p><strong className="font-medium text-surface-50">Why these seven models?</strong> They cover every major paradigm in machine learning. <strong className="font-medium text-surface-50">Logistic Regression</strong> is the linear baseline: interpretable coefficients, calibrated probabilities. <strong className="font-medium text-surface-50">Decision Tree</strong> is a single tree: pure interpretability, shows what splits matter. <strong className="font-medium text-surface-50">Random Forest</strong> averages many trees to reduce variance. <strong className="font-medium text-surface-50">XGBoost</strong> builds trees sequentially, correcting errors (current SOTA for tabular data). <strong className="font-medium text-surface-50">SVM (RBF)</strong> finds a non-linear boundary in kernel space; different inductive bias from trees. <strong className="font-medium text-surface-50">K-Nearest Neighbors</strong> is instance-based: no model at all, just similarity lookup. <strong className="font-medium text-surface-50">Gaussian Naive Bayes</strong> is probabilistic: fast, assumes feature independence, useful as a calibrated baseline.</p>
           <p><strong className="font-medium text-surface-50">Accuracy</strong> is the overall correct prediction rate. <strong className="font-medium text-surface-50">Precision</strong> measures how many predicted acquisitions were actually acquired. <strong className="font-medium text-surface-50">Recall</strong> measures how many actual acquisitions the model caught. <strong className="font-medium text-surface-50">F1</strong> is the harmonic mean of precision and recall. <strong className="font-medium text-surface-50">ROC-AUC</strong> measures the model&apos;s ability to distinguish between outcomes across all thresholds.</p>
         </div>
       </Section>

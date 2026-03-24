@@ -37,8 +37,8 @@ export default function PatternsPage() {
     <div>
       <Section title="Funding Patterns" subtitle="Hidden relationships in startup outcomes, surfaced by the Apriori algorithm">
         <div className="max-w-3xl space-y-4 text-sm font-light leading-relaxed text-surface-400 mb-10">
-          <p>Association rule mining finds co-occurrence patterns: if a startup has traits A and B, how often does outcome C follow? These aren&apos;t causal claims — they&apos;re statistical regularities in the data.</p>
-          <p>Each rule has three metrics. <strong className="font-medium text-surface-50">Support</strong> is how common the pattern is overall. <strong className="font-medium text-surface-50">Confidence</strong> is how often the outcome holds given the conditions. <strong className="font-medium text-surface-50">Lift</strong> tells you how much more likely this is than random chance — a lift of 2.0× means twice as likely.</p>
+          <p>Association rule mining finds co-occurrence patterns: if a startup has traits A and B, how often does outcome C follow? These aren&apos;t causal claims: they&apos;re statistical regularities in the data.</p>
+          <p>Each rule has three metrics. <strong className="font-medium text-surface-50">Support</strong> is how common the pattern is overall. <strong className="font-medium text-surface-50">Confidence</strong> is how often the outcome holds given the conditions. <strong className="font-medium text-surface-50">Lift</strong> tells you how much more likely this is than random chance; a lift of 2.0× means twice as likely.</p>
         </div>
 
         {/* Filter */}

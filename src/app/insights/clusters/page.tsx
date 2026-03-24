@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef, useEffect } from "react";
+import { useState, useRef } from "react";
 import { ScatterChart, Scatter, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid, Cell } from "recharts";
 import { Section } from "@/components/ui/section";
 import { CHART_COLORS, CLUSTER_COLORS } from "@/components/ui/chart-theme";
@@ -8,10 +8,10 @@ import clusterData from "@/data/cluster_results.json";
 import { formatCurrency, formatPercent } from "@/lib/data";
 
 const CLUSTER_NAMES: Record<number, { name: string; desc: string }> = {
-  0: { name: "Infrastructure & Deep Tech", desc: "Markets like Analytics, Security, and Semiconductors. Highest success rate (14.5%) — companies here tend to get acquired because they build critical infrastructure that larger players need." },
-  1: { name: "Consumer & Social", desc: "The largest cluster — Social Media, Music, SaaS, Apps. Lower average funding and success rates. High competition, many entrants, winner-take-all dynamics." },
+  0: { name: "Infrastructure & Deep Tech", desc: "Markets like Analytics, Security, and Semiconductors. Highest success rate (14.5%): companies here tend to get acquired because they build critical infrastructure that larger players need." },
+  1: { name: "Consumer & Social", desc: "The largest cluster: Social Media, Music, SaaS, Apps. Lower average funding and success rates. High competition, many entrants, winner-take-all dynamics." },
   2: { name: "Core Tech Heavyweights", desc: "Fewer but massive markets: Software, Biotechnology, Mobile, E-Commerce. High funding, moderate success. These are the flagship VC categories." },
-  3: { name: "Capital-Intensive Giants", desc: "Technology, Online Shopping, Cloud Data Services. By far the highest average funding ($79M) — these markets require massive capital to compete at scale." },
+  3: { name: "Capital-Intensive Giants", desc: "Technology, Online Shopping, Cloud Data Services. By far the highest average funding ($79M); these markets require massive capital to compete at scale." },
   4: { name: "Traditional Sectors", desc: "Health & Wellness, Education, Finance, Manufacturing. Moderate funding but the lowest success rates and fewest rounds. Slower adoption of venture models." },
 };
 
@@ -38,18 +38,11 @@ export default function ClustersPage() {
   const activeMeta = activeCluster !== null ? CLUSTER_NAMES[activeCluster] : null;
   const activeData = activeCluster !== null ? clusters.find((c: any) => c.cluster_id === activeCluster) : null;
 
-  // Scroll to matching card when selecting from chart
-  // useEffect(() => {
-  //   if (activeCluster !== null && cardRefs.current[activeCluster]) {
-  //     cardRefs.current[activeCluster]?.scrollIntoView({ behavior: "smooth", block: "nearest" });
-  //   }
-  // }, [activeCluster]);
-
   return (
     <div>
       <Section title="Market Clusters" subtitle="How 190 startup markets group together based on funding behavior">
         <div className="max-w-3xl space-y-4 text-sm font-light leading-relaxed text-[#888] mb-10">
-          <p>K-Means clustering groups markets by their funding characteristics. The scatter plot uses <strong className="font-medium text-surface-50">PCA</strong> to compress multiple dimensions into two axes. <strong className="font-medium text-surface-50">PC1</strong> (horizontal) captures funding volume — markets on the right raise more capital. <strong className="font-medium text-surface-50">PC2</strong> (vertical) captures success rate and round depth. Together they explain {((pca_variance[0] + pca_variance[1]) * 100).toFixed(1)}% of the total variation.</p>
+          <p>K-Means clustering groups markets by their funding characteristics. The scatter plot uses <strong className="font-medium text-surface-50">PCA</strong> to compress multiple dimensions into two axes. <strong className="font-medium text-surface-50">PC1</strong> (horizontal) captures funding volume: markets on the right raise more capital. <strong className="font-medium text-surface-50">PC2</strong> (vertical) captures success rate and round depth. Together they explain {((pca_variance[0] + pca_variance[1]) * 100).toFixed(1)}% of the total variation.</p>
           <p className="text-[#555]">Click a cluster in the legend or on any dot to explore it.</p>
         </div>
 
@@ -61,12 +54,12 @@ export default function ClustersPage() {
                 <ScatterChart margin={{ top: 20, right: 20, bottom: 20, left: 20 }}>
                   <CartesianGrid strokeDasharray="3 3" stroke={CHART_COLORS.grid} />
                   <XAxis type="number" dataKey="pca_x" name="PC1" tick={{ fill: CHART_COLORS.text, fontSize: 11 }}
-                    label={{ value: `PC1 — Funding Volume (${(pca_variance[0] * 100).toFixed(1)}%)`, fill: CHART_COLORS.text, fontSize: 11, position: "bottom", offset: 0 }}
+                    label={{ value: `Funding Volume (${(pca_variance[0] * 100).toFixed(1)}%)`, fill: CHART_COLORS.text, fontSize: 11, position: "bottom", offset: 0 }}
                     axisLine={{ stroke: CHART_COLORS.grid }} tickLine={false} />
                   <YAxis type="number" dataKey="pca_y" name="PC2" tick={{ fill: CHART_COLORS.text, fontSize: 11 }}
-                    label={{ value: `PC2 — Success & Depth (${(pca_variance[1] * 100).toFixed(1)}%)`, fill: CHART_COLORS.text, fontSize: 11, angle: -90, position: "left" }}
+                    label={{ value: `Success & Depth (${(pca_variance[1] * 100).toFixed(1)}%)`, fill: CHART_COLORS.text, fontSize: 11, angle: -90, position: "left" }}
                     axisLine={false} tickLine={false} />
-                  <Tooltip content={<ClusterTooltip />} />
+                  <Tooltip content={<ClusterTooltip />} cursor={{ fill: "rgba(250,250,250,0.03)" }} />
                   <Scatter
                     data={scatter_points}
                     onClick={(data: any) => {
@@ -168,7 +161,7 @@ export default function ClustersPage() {
         </div>
       </Section>
 
-      {/* Cards section — still there, linked */}
+      {/* Cards section: still there, linked */}
       <Section title="Cluster Profiles" subtitle="All clusters at a glance">
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {clusters.map((c: any) => {
