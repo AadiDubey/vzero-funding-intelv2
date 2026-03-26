@@ -13,7 +13,7 @@ import type {
 // Dashboard aggregates
 export async function getDashboardData(): Promise<DashboardData> {
   const data = await import("@/data/dashboard_aggregates.json");
-  return data.default as DashboardData;
+  return data.default as unknown as DashboardData;
 }
 
 // Classification metrics
