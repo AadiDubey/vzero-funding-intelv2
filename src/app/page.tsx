@@ -14,7 +14,7 @@ export default function Home() {
       <section className="flex flex-1 flex-col items-center justify-center px-8 py-24">
         <img src="/logo-mark.svg" alt="Version.0 Labs" className="h-32 md:h-40 mb-10" />
         <h1 className="max-w-3xl text-center text-4xl font-light tracking-tight text-[#FAFAFA] sm:text-6xl">
-          Funding Intelligence
+          Funding Inteligence
         </h1>
         <p className="mt-6 max-w-lg text-center text-lg font-light text-[#888] leading-relaxed">
           Global startup funding data, analyzed. {stats.companies} companies across {stats.countries} countries.
