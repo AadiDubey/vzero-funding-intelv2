@@ -8,7 +8,7 @@ import clusterData from "@/data/cluster_results.json";
 import { formatCurrency, formatPercent } from "@/lib/data";
 
 const CLUSTER_NAMES: Record<number, { name: string; desc: string }> = {
-  0: { name: "Infrastructure & Deep Tech", desc: "Markets like Analytics, Security, and Semiconductors. Highest success rate (14.5%): companies here tend to get acquired because they build critical infrastructure that larger players need." },
+  0: { name: "Infrastructure & Deep Tech", desc: "Markets like Analytics, Security and Semiconductors. Highest success rate (14.5%): companies here tend to get acquired because they build critical infrastructure that larger players need." },
   1: { name: "Consumer & Social", desc: "The largest cluster: Social Media, Music, SaaS, Apps. Lower average funding and success rates. High competition, many entrants, winner-take-all dynamics." },
   2: { name: "Core Tech Heavyweights", desc: "Fewer but massive markets: Software, Biotechnology, Mobile, E-Commerce. High funding, moderate success. These are the flagship VC categories." },
   3: { name: "Capital-Intensive Giants", desc: "Technology, Online Shopping, Cloud Data Services. By far the highest average funding ($79M); these markets require massive capital to compete at scale." },

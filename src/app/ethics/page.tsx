@@ -23,7 +23,7 @@ export default function EthicsPage() {
             </p>
             <div className="mt-4 space-y-3">
               {[
-                { bias: "Geographic bias", detail: "53% of companies are US-based. Funding ecosystems in Africa, Southeast Asia, and South America are heavily underrepresented. Our geographic maps and country comparisons reflect Crunchbase's coverage, not global reality." },
+                { bias: "Geographic bias", detail: "53% of companies are US-based. Funding ecosystems in Africa, Southeast Asia and South America are heavily underrepresented. Our geographic maps and country comparisons reflect Crunchbase's coverage, not global reality." },
                 { bias: "Survivorship bias", detail: "Companies that never raised venture funding or closed before being tracked aren't in the dataset. The ~41K 'operating' companies are disproportionately VC-backed survivors." },
                 { bias: "Temporal bias", detail: "The dataset covers companies founded through ~2014. Post-2014 funding dynamics (crypto, AI boom, COVID effects) are not represented." },
                 { bias: "Size bias", detail: "Smaller companies and bootstrapped startups are underrepresented. Crunchbase skews toward VC-funded companies, creating a distorted picture of entrepreneurship." },
@@ -46,7 +46,7 @@ export default function EthicsPage() {
               {[
                 { concern: "Self-fulfilling prophecies", detail: "If investors use a tool like this, low-predicted startups may receive less funding, making the prediction true for the wrong reasons. We explicitly state that predictions are statistical correlations, not causal guarantees." },
                 { concern: "Feature encoding bias", detail: "The model encodes market and country as features. This means it can learn and perpetuate geographic and sector biases from historical data, e.g., penalizing companies from underrepresented regions." },
-                { concern: "Transparency", detail: "We show feature importances, model metrics, and confusion matrices. Users can see exactly what the model weighs and where it fails. No black-box predictions." },
+                { concern: "Transparency", detail: "We show feature importances, model metrics and confusion matrices. Users can see exactly what the model weighs and where it fails. No black-box predictions." },
                 { concern: "Not financial advice", detail: "This tool is educational. It should not be used as the sole basis for investment, hiring, or business decisions." },
               ].map((item) => (
                 <div key={item.concern} className="rounded-xl bg-[#141414] p-5">
@@ -77,7 +77,7 @@ export default function EthicsPage() {
           <div>
             <h3 className="text-xs font-medium uppercase tracking-[0.2em] text-[#1D9E75]">Social Impact of BI Tools</h3>
             <p className="mt-4 text-sm font-light leading-relaxed text-[#888]">
-              Business intelligence platforms like this one democratize access to data that was historically available only to venture capital firms with expensive Crunchbase Pro subscriptions. This is broadly positive: students, researchers, and bootstrapped founders can now analyze funding patterns.
+              Business intelligence platforms like this one democratize access to data that was historically available only to venture capital firms with expensive Crunchbase Pro subscriptions. This is broadly positive: students, researchers and bootstrapped founders can now analyze funding patterns.
             </p>
             <p className="mt-3 text-sm font-light leading-relaxed text-[#888]">
               But democratization also means more people can act on the same signals, potentially increasing herd behavior in already-concentrated markets. The concentration of startup funding in a handful of sectors and geographies is a real problem, and tools that surface these patterns could reinforce rather than correct them.

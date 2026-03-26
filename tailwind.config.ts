@@ -23,7 +23,7 @@ const config: Config = {
           950: "#042a20",
         },
         surface: {
-          DEFAULT: "#0A0A0A",
+          DEFAULT: "#000000",
           50: "#FAFAFA",
           100: "#f5f5f5",
           200: "#e5e5e5",
@@ -34,7 +34,7 @@ const config: Config = {
           700: "#404040",
           800: "#262626",
           900: "#171717",
-          950: "#0A0A0A",
+          950: "#000000",
         },
       },
       fontFamily: {

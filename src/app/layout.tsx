@@ -10,7 +10,7 @@ const jetbrains = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" }
 export const metadata: Metadata = {
   title: "Funding Intelligence | VZero Labs",
   description:
-    "Global startup funding data, analyzed. Explore trends, predict outcomes, and discover patterns across 54,000+ companies.",
+    "Global startup funding data, analyzed. Explore trends, predict outcomes and discover patterns across 54,000+ companies.",
   icons: { icon: "/favicon.ico" },
   openGraph: {
     title: "Funding Intelligence | VZero Labs",

@@ -8,10 +8,10 @@ import dashboardData from "@/data/dashboard_aggregates.json";
 import { formatCurrency, formatNumber } from "@/lib/data";
 
 const STAGE_DESCRIPTIONS: Record<string, string> = {
-  "Seed": "The earliest institutional funding. Typically $100K–$2M to validate an idea, build an MVP, and find initial product-market fit.",
+  "Seed": "The earliest institutional funding. Typically $100K–$2M to validate an idea, build an MVP and find initial product-market fit.",
   "Angel": "Pre-institutional capital from individual investors. Usually smaller checks ($25K–$500K) in exchange for equity at the earliest stage.",
   "Round A": "Series A: the first major venture round. Typically $2M–$15M to scale a product that has early traction and a clear market.",
-  "Round B": "Series B: growth capital. Typically $10M–$50M to scale operations, expand the team, and accelerate customer acquisition.",
+  "Round B": "Series B: growth capital. Typically $10M–$50M to scale operations, expand the team and accelerate customer acquisition.",
   "Round C": "Series C: expansion capital. $30M–$100M+ to enter new markets, make acquisitions, or prepare for an eventual IPO.",
   "Round D": "Series D: late-stage funding. Usually $50M–$200M+ for companies approaching profitability or preparing for public listing.",
   "Round E": "Series E and beyond: rare, large rounds for companies that have delayed IPO or need significant capital for global expansion.",

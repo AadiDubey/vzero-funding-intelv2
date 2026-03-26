@@ -3,34 +3,34 @@ import { Section } from "@/components/ui/section";
 export default function MethodologyPage() {
   return (
     <div>
-      <Section title="Methodology" subtitle="Data sources, preprocessing, warehouse design, and model details">
+      <Section title="Methodology" subtitle="Data sources, preprocessing, warehouse design and model details">
         <div className="max-w-3xl space-y-14">
 
           <div>
             <h3 className="text-xs font-medium uppercase tracking-[0.2em] text-[#1D9E75]">Dataset</h3>
             <p className="mt-4 text-sm leading-relaxed text-[#888] font-light">
-              This analysis uses the Crunchbase Startup Investments dataset containing 54,294 companies across 115 countries and 753 markets. The dataset includes company status (operating, acquired, closed), total funding amounts, individual funding round amounts (Seed through Round H), geographic information, and founding dates.
+              This analysis uses the Crunchbase Startup Investments dataset containing 54,294 companies across 113 countries and 753 markets. The dataset includes company status (operating, acquired, closed), total funding amounts, individual funding round amounts (Seed through Round H), geographic information and founding dates.
             </p>
           </div>
 
           <div>
             <h3 className="text-xs font-medium uppercase tracking-[0.2em] text-[#1D9E75]">Data Preprocessing & ETL</h3>
             <p className="mt-4 text-sm leading-relaxed text-[#888] font-light">
-              The ETL pipeline cleans funding amounts (removing formatting artifacts, handling missing values encoded as dashes), drops records with missing status labels (~6,170 rows), engineers 12 derived features (funding_age_days, time_to_first_funding, binary round flags, total_funding_types, highest_round), label-encodes categorical variables, and standardizes numerical features. Data quality metrics are tracked at each step.
+              The ETL pipeline cleans funding amounts (removing formatting artifacts, handling missing values encoded as dashes), drops records with missing status labels (~6,170 rows), engineers 12 derived features (funding_age_days, time_to_first_funding, binary round flags, total_funding_types, highest_round), label-encodes categorical variables and standardizes numerical features. Data quality metrics are tracked at each step.
             </p>
           </div>
 
           <div>
             <h3 className="text-xs font-medium uppercase tracking-[0.2em] text-[#1D9E75]">Star Schema Warehouse</h3>
             <p className="mt-4 text-sm leading-relaxed text-[#888] font-light">
-              The cleaned data is decomposed into a star schema: a central fact_startup table (one row per company, all numeric measures) surrounded by four dimension tables (dim_market, dim_country, dim_time, dim_stage). Three pre-aggregated OLAP cube faces are generated: Market×Year, Country×Stage, and Market×Country. This design enables instant slice-and-dice operations on the frontend.
+              The cleaned data is decomposed into a star schema: a central fact_startup table (one row per company, all numeric measures) surrounded by four dimension tables (dim_market, dim_country, dim_time, dim_stage). Three pre-aggregated OLAP cube faces are generated: Market×Year, Country×Stage and Market×Country. This design enables instant slice-and-dice operations on the frontend.
             </p>
           </div>
 
           <div>
             <h3 className="text-xs font-medium uppercase tracking-[0.2em] text-[#1D9E75]">Classification: Success Prediction</h3>
             <p className="mt-4 text-sm leading-relaxed text-[#888] font-light">
-              Seven classification models predict startup outcome (acquired vs. closed) on ~5,500 labeled samples: Logistic Regression, Decision Tree, Random Forest, XGBoost, SVM (RBF kernel), K-Nearest Neighbors, and Gaussian Naive Bayes. Class imbalance (60:40) is handled with SMOTE oversampling. Models are evaluated via stratified 5-fold cross-validation on accuracy, precision, recall, F1, and ROC-AUC.
+              Seven classification models predict startup outcome (acquired vs. closed) on ~5,500 labeled samples: Logistic Regression, Decision Tree, Random Forest, XGBoost, SVM (RBF kernel), K-Nearest Neighbors and Gaussian Naive Bayes. Class imbalance (60:40) is handled with SMOTE oversampling. Models are evaluated via stratified 5-fold cross-validation on accuracy, precision, recall, F1 and ROC-AUC.
             </p>
           </div>
 

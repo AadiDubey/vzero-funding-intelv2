@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useMemo, useCallback } from "react";
-import dynamic from "next/dynamic";
+import { ComposableMap, Geographies, Geography, ZoomableGroup } from "react-simple-maps";
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid } from "recharts";
 import { Section } from "@/components/ui/section";
 import { KpiCard } from "@/components/ui/kpi-card";
@@ -11,11 +11,6 @@ import dashboardData from "@/data/dashboard_aggregates.json";
 import { formatCurrency, formatNumber, formatPercent } from "@/lib/data";
 import { countryName } from "@/lib/countries";
 import { NUMERIC_TO_ISO3 } from "@/lib/country-ids";
-
-const ComposableMap = dynamic(() => import("react-simple-maps").then((m) => m.ComposableMap), { ssr: false });
-const Geographies = dynamic(() => import("react-simple-maps").then((m) => m.Geographies), { ssr: false });
-const Geography = dynamic(() => import("react-simple-maps").then((m) => m.Geography), { ssr: false });
-const ZoomableGroup = dynamic(() => import("react-simple-maps").then((m) => m.ZoomableGroup), { ssr: false });
 
 const GEO_URL = "/countries-110m.json";
 const GEO_URL_CDN = "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json";

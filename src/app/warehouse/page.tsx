@@ -60,7 +60,7 @@ export default function WarehousePage() {
 
   return (
     <div>
-      <Section title="OLAP Cube Explorer" subtitle="Slice and dice the pre-aggregated data warehouse across market, country, time, and stage dimensions">
+      <Section title="OLAP Cube Explorer" subtitle="Slice and dice the pre-aggregated data warehouse across market, country, time and stage dimensions">
         {!hasData && (
           <div className="rounded-xl bg-[#141414] p-8 text-center mb-8">
             <p className="text-[#888]">Run the updated pipeline to populate the OLAP cube.</p>
@@ -69,7 +69,7 @@ export default function WarehousePage() {
         )}
 
         <p className="max-w-3xl text-sm font-light leading-relaxed text-[#888] mb-10">
-          This is a pre-aggregated OLAP cube built from the star schema. Click a face of the cube to select a slice, then use filters to drill down. Each cell contains total funding, company count, and acquisition counts.
+          This is a pre-aggregated OLAP cube built from the star schema. Click a face of the cube to select a slice, then use filters to drill down. Each cell contains total funding, company count and acquisition counts.
         </p>
 
         {/* Cube + Filters side by side */}

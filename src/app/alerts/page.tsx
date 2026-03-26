@@ -228,7 +228,7 @@ export default function AlertsPage() {
       <Section title="How Alerts Work">
         <div className="max-w-3xl space-y-4 text-sm font-light leading-relaxed text-[#888]">
           <p>In a production Business Intelligence system, alerts are <strong className="font-medium text-surface-50">event-driven</strong>: they trigger automatically when new data enters the warehouse and a KPI crosses a predefined threshold.</p>
-          <p>This demo generates alerts by checking the current dataset against rules: geographic concentration limits, funnel conversion benchmarks, distribution skew ratios, and data quality indicators. Each alert includes the metric name, the expected threshold, and the actual observed value, following the standard BI alerting pattern of <strong className="font-medium text-surface-50">metric → threshold → action</strong>.</p>
+          <p>This demo generates alerts by checking the current dataset against rules: geographic concentration limits, funnel conversion benchmarks, distribution skew ratios and data quality indicators. Each alert includes the metric name, the expected threshold and the actual observed value, following the standard BI alerting pattern of <strong className="font-medium text-surface-50">metric → threshold → action</strong>.</p>
         </div>
       </Section>
     </div>

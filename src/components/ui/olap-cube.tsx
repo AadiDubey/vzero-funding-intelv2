@@ -230,8 +230,8 @@ function CubeFaceEl({ face, active, label, dims, color, style, onClick, size, is
   size: number; isBack?: boolean;
 }) {
   const isActive = active === face;
-  const alpha = isBack ? 0.04 : isActive ? 0.12 : 0.06;
-  const borderAlpha = isBack ? 0.06 : isActive ? 0.35 : 0.1;
+  const alpha = isBack ? 1 : isActive ? 0.12 : 0.06;
+  const borderAlpha = isBack ? 0.08 : isActive ? 0.35 : 0.1;
 
   return (
     <div
@@ -240,8 +240,8 @@ function CubeFaceEl({ face, active, label, dims, color, style, onClick, size, is
       style={{
         ...style,
         width: size, height: size,
-        backgroundColor: `rgba(${hexToRgb(color)}, ${alpha})`,
-        border: `1px solid rgba(${hexToRgb(color)}, ${borderAlpha})`,
+        backgroundColor: isBack ? "rgb(20, 20, 20)" : `rgba(${hexToRgb(color)}, ${alpha})`,
+        border: `1px solid ${isBack ? "rgba(255,255,255,0.04)" : `rgba(${hexToRgb(color)}, ${borderAlpha})`}`,
         borderRadius: 8,
         backfaceVisibility: "hidden",
       }}
