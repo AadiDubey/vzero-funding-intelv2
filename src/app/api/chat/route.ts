@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from "next/server";
+﻿import { NextRequest, NextResponse } from "next/server";
 
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || "";
 const MODELS = ["gemini-2.5-flash-lite", "gemini-2.5-flash", "gemini-2.0-flash-lite"];
@@ -20,7 +20,7 @@ export async function POST(req: NextRequest) {
 
     // Rate limit: simple in-memory check (resets on cold start, fine for demo)
     const now = Date.now();
-    if (globalThis.__lastChatRequest && now - globalThis.__lastChatRequest < 2000) {
+    if ((globalThis as any).__lastChatRequest && now - (globalThis as any).__lastChatRequest < 2000) {
       return NextResponse.json({ error: "Too fast. Wait a moment." }, { status: 429 });
     }
     (globalThis as any).__lastChatRequest = now;
@@ -73,3 +73,4 @@ export async function POST(req: NextRequest) {
     );
   }
 }
+
