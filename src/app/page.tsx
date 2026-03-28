@@ -12,7 +12,7 @@ export default function Home() {
     <div className="flex min-h-[calc(100vh-4rem)] flex-col">
       {/* Hero */}
       <section className="flex flex-1 flex-col items-center justify-center px-8 py-24">
-        <img src="/logo-mark.svg" alt="Version.0 Labs" className="h-32 md:h-40 mb-10" />
+        <img src="/logo-mark.svg" alt="Version.0 Labs" className="h-44 md:h-40 mb-10" />
         <h1 className="max-w-3xl text-center text-4xl font-light tracking-tight text-[#FAFAFA] sm:text-6xl">
           Funding Intelligence
         </h1>

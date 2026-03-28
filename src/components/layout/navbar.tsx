@@ -46,7 +46,7 @@ export function Navbar() {
       <div className="mx-auto flex items-center justify-between px-8 py-5 max-w-[1200px]">
         <Link href="/" className="flex items-center gap-3 shrink-0">
           {/* Replace with <img src="/logo.svg" className="h-8 opacity-90" /> once you have the Figma export */}
-          <img src="/logo.svg" alt="V0 Labs" className="h-8 opacity-90" />
+          <img src="/logo.svg" alt="V0 Labs" className="h-10 opacity-90" />
         </Link>
 
         <nav className="hidden items-center gap-6 lg:flex">
