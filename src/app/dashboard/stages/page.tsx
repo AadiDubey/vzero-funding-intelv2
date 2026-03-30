@@ -32,7 +32,7 @@ export default function StagesPage() {
   const stages = dashboardData.by_stage.map((s: any, i: number) => {
     const prev = i > 0 ? dashboardData.by_stage[i - 1].companies_reached : s.companies_reached;
     const change = i > 0 ? ((s.companies_reached - prev) / prev * 100) : 0;
-    let changeLabel = "—";
+    let changeLabel = "-";
     if (i > 0) {
       changeLabel = change >= 0 ? `+${change.toFixed(0)}%` : `${change.toFixed(0)}%`;
     }

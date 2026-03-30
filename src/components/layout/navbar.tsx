@@ -45,7 +45,6 @@ export function Navbar() {
     <header className="fixed top-0 w-full z-50 bg-[#0A0A0A]/90 backdrop-blur-xl border-b border-white/[0.03]">
       <div className="mx-auto flex items-center justify-between px-8 py-5 max-w-[1200px]">
         <Link href="/" className="flex items-center gap-3 shrink-0">
-          {/* Replace with <img src="/logo.svg" className="h-8 opacity-90" /> once you have the Figma export */}
           <img src="/logo.svg" alt="V0 Labs" className="h-10 opacity-90" />
         </Link>
 
