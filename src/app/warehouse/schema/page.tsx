@@ -22,10 +22,10 @@ export default function SchemaPage() {
             {/* Dimension tables row */}
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 w-full max-w-4xl">
               {[
-                { name: "dim_market", fields: ["market_id (PK)", "market_name"], rows: schema.dimensions?.dim_market?.length || "—" },
-                { name: "dim_country", fields: ["country_id (PK)", "country_code"], rows: schema.dimensions?.dim_country?.length || "—" },
-                { name: "dim_time", fields: ["time_id (PK)", "year", "decade", "era"], rows: schema.dimensions?.dim_time?.length || "—" },
-                { name: "dim_stage", fields: ["stage_id (PK)", "stage_name", "stage_order"], rows: schema.dimensions?.dim_stage?.length || "—" },
+                { name: "dim_market", fields: ["market_id (PK)", "market_name"], rows: schema.dimensions?.dim_market?.length || "-" },
+                { name: "dim_country", fields: ["country_id (PK)", "country_code"], rows: schema.dimensions?.dim_country?.length || "-" },
+                { name: "dim_time", fields: ["time_id (PK)", "year", "decade", "era"], rows: schema.dimensions?.dim_time?.length || "-" },
+                { name: "dim_stage", fields: ["stage_id (PK)", "stage_name", "stage_order"], rows: schema.dimensions?.dim_stage?.length || "-" },
               ].map((dim) => (
                 <div key={dim.name} className="rounded-lg bg-[#1C1B1B] p-4">
                   <h4 className="text-xs font-medium text-[#1D9E75] uppercase tracking-wider">{dim.name}</h4>
@@ -48,7 +48,7 @@ export default function SchemaPage() {
             {/* Fact table */}
             <div className="rounded-lg bg-[#1C1B1B] p-6 w-full max-w-2xl">
               <h4 className="text-sm font-medium text-[#FAFAFA]">fact_startup</h4>
-              <p className="text-xs text-[#555] mt-1">{schema.fact_table?.rows || "—"} rows</p>
+              <p className="text-xs text-[#555] mt-1">{schema.fact_table?.rows || "-"} rows</p>
               <div className="mt-4 grid grid-cols-2 gap-x-8 gap-y-1">
                 <p className="text-xs text-[#888]">market_id (FK)</p>
                 <p className="text-xs text-[#888]">funding_total_usd</p>
